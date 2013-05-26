@@ -1,15 +1,90 @@
-# Descovrir
 
-## Users
-- Types and Goals
-- Processes
-- Relationships and Attributes
+# descovrir
+_Learner-generated algorithmic adaptive learning._
 
-## Modules
-- Types and Uses
-- Processes
-- Relationships and Attributes
+## What descovrir is and is not
 
-## Technology
+Is:
+- Open-source and freely available.
+- Learner-generated modules and assessments.
+- Community-driven and generated.
+- Adaptive to the learner.
+- Flexibly stored.
+- Data-driven.
+- Based on learning science and neuroscience research.
+- Discussion oriented.
 
-## Learning Research
+Is not:
+- A learning management system.
+- A courseware system.
+- A flashcard system.
+- A wiki.
+- Designed for schools or corporate use.
+- Designed rigorously by subject experts.
+- Assessment-oriented.
+- Limited to specific subjects.
+- Designed to exist in isolation.
+
+## Our guiding principles
+
+- Learning should be accessible to everyone at every level.
+- Open-source and user-generated content is the only way to scale.
+- Science and data should guide our decisions; behaviors are more important than opinions.
+- Analytics should be open to everyone.
+- The community can make better decisions than individuals.
+- Small and connected is better than big and monolithic.
+- Minimalism and iteration are key to success.
+- Managing memory is vital to successful learning.
+- Technological design should account for the whole person, not just performance.
+- There is more to learning than information presentation and assessment.
+- The best learners are in control of their learning.
+- There's some truth in everything.
+
+## Who will use it?
+
+### Learners
+### Contributors
+### Mentors
+### Moderators
+### Developers
+
+## An overview of relevant learning science research
+
+
+## How we will structure data
+
+
+## How users will achieve their goals
+
+
+## What technology we will use
+
+- Python
+
+## A plan for development
+
+Split into several sections:
+- Core (API)
+- Contribute
+- Learn
+- Analyze
+- Moderate
+- Mentor
+
+## Licensing
+
+    descovrir, learner-generated algorithmic adaptive learning.
+    Copyright (C) 2013  Kevin Heis and associates
+
+    This program is free software: you can redistribute it and/or modify
+    it under the terms of the GNU Affero General Public License as
+    published by the Free Software Foundation, either version 3 of the
+    License, or (at your option) any later version.
+
+    This program is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU Affero General Public License for more details.
+
+    You should have received a copy of the GNU Affero General Public License
+    along with this program.  If not, see <http://www.gnu.org/licenses/>.
