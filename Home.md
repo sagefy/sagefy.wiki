@@ -70,6 +70,8 @@ Split into several sections:
 - Moderate
 - Mentor
 
+***
+
 ## Licensing
 
     descovrir, learner-generated algorithmic adaptive learning.
