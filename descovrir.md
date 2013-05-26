@@ -1,4 +1,3 @@
-
 # descovrir
 _Learner-generated algorithmic adaptive learning._
 
