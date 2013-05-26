@@ -91,6 +91,46 @@ All contents are licensed under [AGPLv3](https://raw.github.com/heiskr/descovrir
 
 ## An overview of relevant learning science research
 
+- Memory and cognitive load
+- Transfer
+- Practice
+- Deliberation
+- Scaffolding
+- Memory aids
+- Attention
+- Diagnostic assessment
+- Prior knowledge, linking knowledge
+- Learner motivation
+- Relevance
+- Development of expertise
+- Integration and application
+- Social learning
+- Peer feedback
+- Metacognitive skills
+- Strategizing
+- Analysis and reflection
+- Mapping and organization, mental models
+- Prediction
+- Temporal management and pacing
+- Compare and contrast
+- Error management
+- Feedback
+- Articulation and clarity
+- Expectations
+- Learning objectives
+- Learner control and discovery
+- Diversity and inclusion
+- Teaching to learn
+- Contextualization
+- Adaptive expertise
+- Instructional methods
+- Instructional architectures
+- Near-transfer
+- Managing expert overloading
+- Spatialized learning
+- Distractions
+- Problem-solution modeling
+- Evidence and learning statistics (analytics)
 
 ## How we will structure data
 
