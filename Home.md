@@ -1,12 +1,13 @@
-### descovrir
+## descovrir
 
 _Learner-generated algorithmic adaptive learning._
 
 All contents are licensed under [AGPLv3](https://raw.github.com/heiskr/descovrir/master/license.txt).
 
-## What descovrir is and is not
+## Overview
 
-Is:
+### What descovrir is
+
 - Open-source and freely available.
 - Learner-generated modules and assessments.
 - Community-driven and generated.
@@ -16,7 +17,7 @@ Is:
 - Based on learning science and neuroscience research.
 - Discussion oriented.
 
-Is not:
+### What descovrir is not
 - A learning management system.
 - A courseware system.
 - A flashcard system.
@@ -27,7 +28,7 @@ Is not:
 - Limited to specific subjects.
 - Designed to exist in isolation.
 
-## Our guiding principles
+### Guiding principles
 
 - Learning should be accessible to everyone at every level.
 - Open-source and user-generated content is the only way to scale.
@@ -42,13 +43,40 @@ Is not:
 - The best learners are in control of their learning.
 - There's some truth in everything.
 
-## Who will use it?
+### Who will use it?
 
-### Learners
-### Contributors
-### Mentors
-### Moderators
-### Developers
+- **Learners**
+    - Pick a subject
+    - Receive diagnostic assessment
+    - Build prerequisite skills
+    - Get information and practice 
+    - System adapts to time, effort, prior knowledge
+    - Receive feedback, integrate, assess, evaluate, plan, apply, analyze, and reflect
+    - Participate in peer review of qualitative skills
+    - Track progress
+    - Find similar topics
+    - Ask questions and get answers
+    - Discuss subject with other learners and mentors
+    - Teach to learn
+    - Get certification
+    - Review as needed to retain
+- **Contributors**
+    - Share topic knowledge
+    - Upload in multiple formats
+    - Provide practice
+    - Edit, verify, and collaborate content
+    - Describe relationships to other topics
+    - Integrate with other courses/courseware
+- **Mentors**
+    - Assist learners in gaining knowledge
+    - Learn and review by means of teaching
+- **Moderators**
+    - Ensure content and assessment quality remains high
+    - Edit, verify, and collaborate content
+    - Keep community balanced and progressing
+- **Developers**
+    - Build skill-specific functions
+    - Add capabilities to empower instruction, practice, application, and organization
 
 ## An overview of relevant learning science research
 
