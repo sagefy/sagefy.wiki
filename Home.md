@@ -1,6 +1,17 @@
 ## descovrir
-
 _Learner-generated algorithmic adaptive learning._
+
+- Based on learning psychology and neuroscience research.
+- Synthesis of human and machine learning.
+- Learner-generated modules and assessments.
+- Open-source.
+- [Site], [Blog], [Facebook], [Twitter], [Google+]
+
+[Site]: http://descovrir.org
+[Blog]: http://descovrirorg.wordpress.com/
+[Facebook]: http://facebook.com/descovrir
+[Twitter]: http://twitter.com/descovrirorg
+[Google+]: https://plus.google.com/u/102422704401628739470/102422704401628739470
 
 All contents are licensed under [AGPLv3](https://raw.github.com/heiskr/descovrir/master/license.txt).
 
