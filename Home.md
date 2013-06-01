@@ -22,7 +22,20 @@ Currently in research and planning stage; all contents will change dramatically.
   - Who will use it?
 - **[[Survey of learning science research]]**
 - **[[Data structure]]**
+  - Components
+  - Integrations
+  - Clusters
+- **[[User processes]]**
+  - Learner
+  - Contributor
 - **[[Technology]]**
+  - Core
+    - Model attributes and relationships
+  - Learn UI
+  - Contribute UI
+  - Analyze UI
+  - Moderate UI
+  - Mentor UI
 - **[[Development Plan]]**
 
 All contents are licensed under [AGPLv3](https://raw.github.com/heiskr/descovrir/master/license.txt).
