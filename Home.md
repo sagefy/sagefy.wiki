@@ -182,7 +182,9 @@ Currently in research and planning stage; all contents will change dramatically.
 - Describes larger sets of goals and objectives, such as American Sign Language or Japanese Art History
 - May contain application units
 
-* Side note - Six diverse sample subjects for planning examples *
+* * *
+
+*Side note - Six diverse sample subjects for planning examples*
 - Japanese Art History
 - American Sign Language
 - Online Broadcast Journalism
