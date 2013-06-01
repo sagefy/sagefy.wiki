@@ -186,17 +186,48 @@ All contents are licensed under [AGPLv3](https://raw.github.com/heiskr/descovrir
 
 ## What technology we will use
 
-- Python
+- Infrastructure
+    - Server: Chef/Vagrant (easy to build local dev, consistency, scalability)
+    - Python: Num+SciPy, Scikit Learn, NLPT, PyBrain, Web App Frameworks...
+    - Database (MongoDB?)
+    - Memory (Redis?)
+    - ORM
+    - Routing & Controllers (Concurrent?)
+    - Interface (Formatting)
+    - Views (Unique for each UI?)
+- Responsive, as little styling as possible
+- Split into several sections:
+    - Core (API)
+        - API core build first, separate from UIs
+        - Database, Analysis
+    - Contribute UI
+        - Interface for uploading content, practice, and designing application
+        - Developing content relationships
+        - Content feedback and peer review
+    - Learn UI
+        - Primary learner interface
+        - Learner data and progress
+        - Most adaptive UI, language, technology, location...
+    - Analyze UI
+        - Open anonymous statistics
+        - Large-to-small picture
+        - Useful for data scientists and educational scientists
+        - Allows some querying
+    - Moderate UI
+        - Additional interface for moderating discussion, content, conflicts
+        - Promote conflict resolution strategies
+        - Use democracy
+    - Mentor UI
+        - Interface for learning by teaching
+        - Answer learner questions on given topic
+        - Suggest content changes by learner issues
+- Subdomains for each section
+- Keep technology consistent yet separate; one style sheet, one template language etc.
+- Only the Core runs on a web-server, rest are just CDN
 
 ## A plan for development
 
-Split into several sections:
-- Core (API)
-- Contribute
-- Learn
-- Analyze
-- Moderate
-- Mentor
+
 
 ***
 
