@@ -173,6 +173,14 @@ All contents are licensed under [AGPLv3](https://raw.github.com/heiskr/descovrir
 - Describes larger sets of goals and objectives, such as American Sign Language or Japanese Art History
 - May contain application units
 
+### Side note: Six diverse sample subjects for planning examples:
+- Japanese Art History
+- American Sign Language
+- Online Broadcast Journalism
+- Physical Therapy
+- Classical Guitar
+- Statistics
+
 ## How users will achieve their goals
 
 
