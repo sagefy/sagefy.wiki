@@ -1,4 +1,3 @@
-
 ### Components
 - A small learning lesson, may contain about 10-15 minutes of information and 30-60 minutes of practice
 - **Information**
@@ -32,7 +31,7 @@
     - Two integrations
 - Contains information, practice, and application
 
-### Cluster
+### Clusters
 - Defined by a set of components, integrations, applications, and other clusters
 - Describes larger sets of goals and objectives, such as American Sign Language or Japanese Art History
 - May contain application units
