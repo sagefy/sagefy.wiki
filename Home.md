@@ -134,6 +134,14 @@ Currently in research and planning stage; all contents will change dramatically.
 - Problem-solution modeling
 - Evidence and learning statistics (analytics)
 
+- *Bloom's Taxonomy*
+    - Understand
+    - Remember
+    - Analyze
+    - Evaluate
+    - Apply
+    - Create
+
 ## How we will structure data
 
 
