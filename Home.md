@@ -48,6 +48,7 @@ Currently in research and planning stage; all contents will change dramatically.
 - Science and data should guide our decisions; behaviors are more important than opinions.
 - Analytics should be open to everyone.
 - The community can make better decisions than individuals.
+- That said, not all views are equal. Someone has to make a decision.
 - Small and connected is better than big and monolithic.
 - Minimalism and iteration are key to success.
 - Managing memory is vital to successful learning.
