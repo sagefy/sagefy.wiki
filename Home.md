@@ -135,6 +135,44 @@ All contents are licensed under [AGPLv3](https://raw.github.com/heiskr/descovrir
 ## How we will structure data
 
 
+### Components
+- A small learning lesson, may contain about 10-15 minutes of information and 30-60 minutes of practice
+- **Information**
+    - Formatting: Text, Audio, Video, Interactive
+    - Multiple per component: languages, formats, approaches
+    - Motivations: ethos, logos, pathos
+    - Worked examples
+    - Application examples
+- **Practice**
+    - Formats:
+        - Multiple choice
+        - Fill in (pattern, short, long)
+        - Peer review
+        - Concept map
+- **Application**
+    - Proposal
+    - Analysis
+    - Action
+        - Individual, collaborative, team
+    - Evaluation
+    - Review
+    - Reflection
+- **Relationships**
+    - Prerequisite (pre/post)
+    - Corequisite
+
+### Integrations
+- Defined as a relationship between
+    - Two components
+    - A component and an integration
+    - Two integrations
+- Contains information, practice, and application
+
+### Metamodules
+- Defined by a set of components, integrations, applications, and other metamodules
+- Describes larger sets of goals and objectives, such as American Sign Language or Japanese Art History
+- May contain application units
+
 ## How users will achieve their goals
 
 
