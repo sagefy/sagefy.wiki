@@ -13,8 +13,6 @@ _Learner-generated algorithmic adaptive learning._
 [Twitter]: http://twitter.com/descovrirorg
 [Google+]: https://plus.google.com/u/102422704401628739470/102422704401628739470
 
-All contents are licensed under [AGPLv3](https://raw.github.com/heiskr/descovrir/master/license.txt).
-
 Currently in research and planning stage; all contents will change dramatically. Feel free to report issues and make suggestions in the issues tab!
 
 - **[[Overview]]**
@@ -27,9 +25,7 @@ Currently in research and planning stage; all contents will change dramatically.
 - **[[Technology]]**
 - **[[Development Plan]]**
 
-
-
-***
+All contents are licensed under [AGPLv3](https://raw.github.com/heiskr/descovrir/master/license.txt).
 
 ## Licensing
 
