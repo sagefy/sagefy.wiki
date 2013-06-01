@@ -179,8 +179,8 @@ Currently in research and planning stage; all contents will change dramatically.
     - Two integrations
 - Contains information, practice, and application
 
-### Metamodules
-- Defined by a set of components, integrations, applications, and other metamodules
+### Module
+- Defined by a set of components, integrations, applications, and other modules
 - Describes larger sets of goals and objectives, such as American Sign Language or Japanese Art History
 - May contain application units
 
