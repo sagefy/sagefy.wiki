@@ -13,6 +13,9 @@ _Learner-generated algorithmic adaptive learning._
 [Twitter]: http://twitter.com/descovrirorg
 [Google+]: https://plus.google.com/u/102422704401628739470/102422704401628739470
 
+
+## Table of Contents
+
 Currently in research and planning stage; all contents will change dramatically. Feel free to report issues and make suggestions in the issues tab!
 
 - **[[Overview]]**
