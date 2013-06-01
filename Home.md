@@ -29,14 +29,15 @@ Currently in research and planning stage; all contents will change dramatically.
   - Learner
   - Contributor
 - **[[Technology]]**
-  - Core
-    - Model attributes and relationships
+  - Core (Model attributes and relationships)
   - Learn UI
   - Contribute UI
   - Analyze UI
   - Moderate UI
   - Mentor UI
 - **[[Development Plan]]**
+  - Style guide
+  - Requirements and wireframes
 
 All contents are licensed under [AGPLv3](https://raw.github.com/heiskr/descovrir/master/license.txt).
 
