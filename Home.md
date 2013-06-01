@@ -55,6 +55,7 @@ Currently in research and planning stage; all contents will change dramatically.
 - Technological design should account for the whole person, not just performance.
 - There is more to learning than information presentation and assessment.
 - The best learners are in control of their learning.
+- That said, humans are only effective at doing one thing at a time.
 - There's some truth in everything.
 
 ### Who will use it?
