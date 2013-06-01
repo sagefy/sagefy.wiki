@@ -15,6 +15,8 @@ _Learner-generated algorithmic adaptive learning._
 
 All contents are licensed under [AGPLv3](https://raw.github.com/heiskr/descovrir/master/license.txt).
 
+Currently in research and planning stage; all contents will change dramatically. Feel free to report issues and make suggestions in the issues tab!
+
 ## Overview
 
 ### What descovrir is
