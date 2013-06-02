@@ -38,6 +38,7 @@
 - Distractions
 - Problem-solution modeling
 - Evidence and learning statistics (analytics)
+- Managing the choice paradox
 - *Bloom's Taxonomy*
     - Understand
     - Remember
