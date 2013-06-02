@@ -41,6 +41,7 @@ Currently in research and planning stage; all contents will change dramatically.
 - **[[Development Plan]]**
   - Style guide
   - Requirements and wireframes
+- **[[Reference]]**
 
 All contents are licensed under [AGPLv3](https://raw.github.com/heiskr/descovrir/master/license.txt).
 
