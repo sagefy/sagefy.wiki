@@ -1,6 +1,7 @@
 ### Components
-- A small learning lesson, may contain about 10-15 minutes of information and 30-60 minutes of practice
+- A small learning lesson, may contain about five to eight minutes of information and 30-60 minutes of practice to gain proficiency
 - **Learning objectives**
+    - Three to five statements that indicate information, practice, and assessment to include
 - **Information**
     - Formatting: Text, Audio, Video, Interactive
     - Multiple per component: languages, formats, approaches
