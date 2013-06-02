@@ -1,3 +1,5 @@
+![data structure](https://dl.dropboxusercontent.com/u/178965380/data_structure.png)
+
 ### Components
 - A small learning lesson, may contain about five to eight minutes of information and 30-60 minutes of practice to gain proficiency
 - **Learning objectives**
