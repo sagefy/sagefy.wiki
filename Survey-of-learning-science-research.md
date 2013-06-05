@@ -31,7 +31,7 @@
 - Feedback
 - Spatialized learning
 
-## Application (Projects)
+## Application, Projects
 
 - Compare and contrast
 - Teaching to learn
