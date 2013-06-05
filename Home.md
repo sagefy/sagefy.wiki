@@ -31,6 +31,13 @@ Currently in research and planning stage; all contents will change dramatically.
 - **[[User processes]]**
   - Learner
   - Contributor
+- **[[Machine learning application]]**
+  - Data structure
+  - Information
+  - Practice
+  - Application
+  - Integration
+  - Validity
 - **[[Technology]]**
   - Core (Model attributes and relationships)
   - Learn UI
