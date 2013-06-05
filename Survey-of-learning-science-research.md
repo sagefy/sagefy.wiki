@@ -1,44 +1,42 @@
+## Information, Instruction, Presentation
+
 - Memory and cognitive load
+- Attention
+- Prior knowledge, linking knowledge
+- Learner motivation
+- Relevance
+- Mapping and organization, mental models
+- Prediction
+- Articulation and clarity
+- Expectations
+- Learning objectives
+- Diversity and inclusion
+- Instructional methods
+- Instructional architectures
+- Managing expert overloading
+
+## Practice, Assessment
+
 - Transfer
+- Near-transfer
 - Practice
 - Deliberation
 - Scaffolding
 - Memory aids
-- Attention
 - Diagnostic assessment
-- Prior knowledge, linking knowledge
-- Learner motivation
-- Relevance
-- Development of expertise
-- Integration and application
 - Social learning
 - Peer feedback
-- Metacognitive skills
-- Strategizing
-- Analysis and reflection
-- Mapping and organization, mental models
-- Prediction
 - Temporal management and pacing
-- Compare and contrast
 - Error management
 - Feedback
-- Articulation and clarity
-- Expectations
-- Learning objectives
-- Learner control and discovery
-- Diversity and inclusion
-- Teaching to learn
-- Contextualization
-- Adaptive expertise
-- Instructional methods
-- Instructional architectures
-- Near-transfer
-- Managing expert overloading
 - Spatialized learning
-- Distractions
+
+## Application (Projects)
+
+- Compare and contrast
+- Teaching to learn
 - Problem-solution modeling
-- Evidence and learning statistics (analytics)
-- Managing the choice paradox
+- Contextualization
 - *Bloom's Taxonomy*
     - Understand
     - Remember
@@ -46,3 +44,19 @@
     - Evaluate
     - Apply
     - Create
+
+## Integration
+
+- Integration and application
+- Metacognitive skills
+- Strategizing
+- Analysis and reflection
+
+## Expertise
+
+- Development of expertise
+- Learner control and discovery
+- Adaptive expertise
+- Distractions
+- Evidence and learning statistics (analytics)
+- Managing the choice paradox
