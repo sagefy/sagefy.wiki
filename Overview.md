@@ -19,6 +19,7 @@
 - Designed rigorously by subject experts.
 - Assessment-oriented.
 - Limited to specific subjects.
+- Suitable for every subject.
 - Designed to exist in isolation.
 
 ## Guiding principles
