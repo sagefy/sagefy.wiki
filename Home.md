@@ -31,6 +31,9 @@ Currently in research and planning stage; all contents will change dramatically.
 - **[[User processes]]**
   - Learner
   - Contributor
+  - Mentor
+  - Moderator
+  - Developer
 - **[[Machine learning application]]**
   - Data structure
   - Information
