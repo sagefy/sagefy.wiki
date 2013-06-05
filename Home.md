@@ -38,7 +38,7 @@ Currently in research and planning stage; all contents will change dramatically.
   - Application
   - Integration
   - Validity
-  - Cluster quality and prediction
+  - Cluster recommendation
   - Discussion management
 - **[[Technology]]**
   - Core (Model attributes and relationships)
