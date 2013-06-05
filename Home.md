@@ -24,6 +24,11 @@ Currently in research and planning stage; all contents will change dramatically.
   - Guiding principles
   - Who will use it?
 - **[[Survey of learning science research]]**
+  - Information
+  - Practice & Assessment
+  - Application & Projects
+  - Integration
+  - Expertise
 - **[[Data structure]]**
   - Components
   - Integrations
