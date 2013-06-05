@@ -38,6 +38,7 @@ Currently in research and planning stage; all contents will change dramatically.
   - Application
   - Integration
   - Validity
+  - Discussion management
 - **[[Technology]]**
   - Core (Model attributes and relationships)
   - Learn UI
