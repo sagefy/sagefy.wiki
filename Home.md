@@ -18,28 +18,28 @@ _Learner-generated algorithmic adaptive learning._
 
 Currently in research and planning stage; all contents will change dramatically. Feel free to report issues and make suggestions in the issues tab!
 
-- **[[Overview]]**
+- **[[Overview]]** - 85%
   - What descovrir is
   - What descovrir is not
   - Guiding principles
   - Who will use it?
-- **[[Survey of learning science research]]**
+- **[[Survey of learning science research]]** - 10%
   - Information
   - Practice & Assessment
   - Application & Projects
   - Integration
   - Expertise
-- **[[Data structure]]**
+- **[[Data structure]]** - 20%
   - Components
   - Integrations
   - Clusters
-- **[[User processes]]**
+- **[[User processes]]** - 10%
   - Learner
   - Contributor
   - Mentor
   - Moderator
   - Developer
-- **[[Machine learning application]]**
+- **[[Machine learning application]]** - 1%
   - Data structure
   - Information
   - Practice
@@ -48,17 +48,17 @@ Currently in research and planning stage; all contents will change dramatically.
   - Validity
   - Cluster recommendation
   - Discussion management
-- **[[Technology]]**
+- **[[Technology]]** - 5%
   - Core (Model attributes and relationships)
   - Learn UI
   - Contribute UI
   - Analyze UI
   - Moderate UI
   - Mentor UI
-- **[[Development Plan]]**
+- **[[Development Plan]]** - 1%
   - Style guide
   - Requirements and wireframes
-- **[[Reference]]**
+- **[[Reference]]** - 1%
 
 All contents are licensed under [AGPLv3](https://raw.github.com/heiskr/descovrir/master/license.txt).
 
