@@ -1,5 +1,4 @@
-descovrir
-=========
+## descovrir
 _Learner-generated algorithmic adaptive learning._
 
 - Based on learning psychology and neuroscience research.
