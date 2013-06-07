@@ -33,3 +33,5 @@
     - Vote on modules, instructions, and assessments
 20. Review recommendations for other clusters
 21. Continue to practice components, integrations, and applications
+
+### Example of a learner 8-day, 3hr/day, course
