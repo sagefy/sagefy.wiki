@@ -1,42 +1,148 @@
+## Diagnostic
+- Administer diagnostic assessment
+- Diagnose weak or missing component skills
+- Remediate prerequisite knowledge
+- Identify and provide an appropriate level of challenge
+
 ## Information, Instruction, Presentation
 
 - Memory and cognitive load
-- Attention
-- Prior knowledge, linking knowledge
-- Learner motivation
-- Relevance
+- **Attention**
+  - Focus student attention on the keys of the task
+- **Prior knowledge**
+  - Provide prompts to relevant knowledge
+- **Organization**
+  - Explicitly link new material to previous material
+  - Show where analogies break down
+  - Make connections among concepts explicit
+  - Provide a concept map of knowledge organization
+  - Design tasks to most appropriate knowledge organization
+  - Use contrasting and boundary cases to highlight organizing features
+  - Have learners work with multiple organizing structures
+  - Have learners provide their own concept map, sorting
+- **Learner motivation**
+  - Identify and reward values
+  - Show passion and enthusiasm for the discipline
+- **Relevance**
+  - Allow self-assessment of prior knowledge
+  - Provide opportunities for self-assessment
+  - Use analogies and examples to everyday knowledge
+  - Connect material to learners’ interest (tagging?)
+  - Provide real-world tasks
 - Mapping and organization, mental models
-- Prediction
-- Articulation and clarity
-- Expectations
+- **Prediction**
+  - Have learners brainstorming and concept map
+  - Have learners reason based on prior knowledge
+  - Have learners take and test predictions based on prior knowledge
+    - Have learners justify their reasoning
+  - Check students' understanding of the task
+- **Articulation and clarity**
+  - Highlight conditions of applicability
+  - Explicitly identify discipline-specific conventions
+  - Be more explicit than you think may be necessary
+- **Expectations**
+  - Articulate expectations
+  - Provide heuristics
+  - Identify expected prior knowledge
+  - Show students what you do not want
+  - Help students set realistic expectations
 - Learning objectives
+  - Be more explicit about course goals
+  - Use the learning objectives to establish the course climate
 - Diversity and inclusion
+  - Examine your assumptions about students
+  - Be mindful of low-ability cues
+  - Model inclusive language, behavior, and attitudes
+  - Use multiple and diverse examples
+  - Make sure course content does not marginalize students
+  - Set up processes to get feedback on the climate
+  - Anticipate and prepare for potentially sensitive issues
 - Instructional methods
 - Instructional architectures
+  - Explore available educational materials
 - Managing expert overloading
+  - Push past own expertise blind-spot
+  - Have an intermediate level decompose tasks
+  - Talk with colleagues
+  - Enlist the help of an outsider
+  - Constrain the scope of the task
+
 
 ## Practice, Assessment
 
+- Provide early opportunities for success
+- Give early, performance-based assessments
+- Give practice to increase fluency
+- Conduct a prior knowledge assessment to target challenge level
+
+* * *
+
 - Transfer
+  - Align objectives, assessment, and instruction
+  - Practice > Observed Perfomance > Feedback > Practice
 - Near-transfer
 - Practice
+  - Build in multiple opportunities for practice
 - Deliberation
 - Scaffolding
+  - Building scaffolding into assignments
 - Memory aids
 - Diagnostic assessment
 - Social learning
 - Peer feedback
 - Temporal management and pacing
-- Error management
+- **Error management**
+  - Observe patterns of errors
+  - Provide (multiple) opportunities to correct errors
+  - Monitor for errors in knowledge organization
+  - Provide isolated practice of weak skills
+  - Look for patterns of error
+  - Make uncertainty safe
 - Feedback
+  - Provide targeted feedback
+  - Prioritize your feedback
 - Spatialized learning
+  - Allow sufficient time
 
 ## Application, Projects
 
+- Provide rubrics
+- Use a rubric to specify performance criteria
+- Provide perfomance criteria with the assignment
+- Provide opportunities for learners to reflect on their knowledge
+- Balance strengths and weaknesses in your feedback
+- Design frequent opportunities to give feedback
+- Provide feedback at the group level
+- Provide real-time feedback at the group level
+- Incorporate peer feedback
+- Resist a single right answer
+- Incorporate evidence into performance and grading criteria
+- Do not ask individuals to speak for entire group
+- Reduce anonymity
+- Establish and reinfornce ground ruls for interactions
+- Address tensions early
+- Turn discord and tension into a learning opportunity
+- Facilitate active listening
+- Provide simple heuristics for self-correction
+- Have students do guided self-assessments
+- Require students to reflect on and annotate their work
+- Use peer review & reader response
+
+
+* * *
+
 - Compare and contrast
+  - Explicitly highlight deep features
+  - Use comparisons to help students identify deep features
+  - Discuss conditions of applicability
 - Teaching to learn
+  - Demonstrate the relevance of higher-level skills to future professional lives
+  - Ask students to generalize larger principles
 - Problem-solution modeling
 - Contextualization
+  - Give students to apply skills in diverse contexts
+  - Specify context and ask students to identify relevant skills or knowledge
+  - Specify skills and knowledge and ask students to identify contexts in which they apply
 - *Bloom's Taxonomy*
     - Understand
     - Remember
@@ -47,12 +153,39 @@
 
 ## Integration
 
+- Explicitly include integration in performance criteria
+- Refine your goals and criteria as course progresses
+- Cycle of self learning: Assess > Evaluate > Plan > Apply > Monitor > Reflect
+
+* * *
+
 - Integration and application
+  - Provide organizational structure of the course, repeatedly (you are here)
 - Metacognitive skills
+  - Address student's beliefs about learning directly
+  - Broaden student's understanding of learning
 - Strategizing
+  - Describe effective learning strategies
+  - Give examples or models of target performance
+  - Have students implement a plan that you provide
+  - Have students create their own plan
+  - Make planning the central goal of the assignment
+  - Present multiple strategies
+  - Create assignments that focus on strategizing rather than implementation
 - Analysis and reflection
+  - Require students to specify how they used the feedback in subsequent work
 
 ## Expertise
+
+- Provide flexibility and control
+- Set expectations about practice
+- Prompt students to analyze the effectiveness of their study skills
+- Provide activities that require students to reflect on their performances
+- Model your metacognitive processes
+- Scaffold students in their metacognitive processes
+- Concept maps, rubrics, learning objectives, ground rules, exam wrappers, reader response & peer review
+
+***
 
 - Development of expertise
 - Learner control and discovery
