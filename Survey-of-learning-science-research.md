@@ -96,6 +96,27 @@
 
 * * *
 
+- Support deliberate practice -- assign tasks that are just outside the performers competence and focus on specific gaps in their knowledge and skills (Clark Ch 1)
+- Offer explanatory feedback -- inform learns not only of the correctness of their responses but of the reason behind a correct or incorrect response (Clark Ch 10)
+- Manage cognitive load -- avoid physical activities that add extraneous processing load that interferes with productive mental processing leading to learning (Clark Ch 10)
+- Distribute practice throughout -- space exercises throughout the course and lesson rather than all in one place (Clark Ch 10)
+- Consider part or whole task practice -- assign practice on subtasks that can be learned independently of a full task or on simplified whole tasks that must be learned in content of the entire task (Clark Ch 12 + 13)
+- Build automatcity -- use drill and practice when fast error-free responses are needed (Clark Ch 10)
+- Promote elaborative rehearsal -- design practice exercises that promote deep learning; avoid regurgitation exercises (Clark Ch 10)
+- Encourage mastery goal achievement -- help learners record and review their progress over time, rather than focus on the outcomes of others (Clark Ch 16)
+- For near-transfer learning emulate the application environment in look and response requirements of examples and exercises (Clark Ch 11 + 12)
+- Use operational simulations -- provide step-by-step simulations for near-transfer tasks that are unsafe or impractical to practice (Clark Ch 12)
+- Use conceptual simulations -- provide simulations that model a real-world system or process to build knowledge and skills for far-transfer leraning (Clark Ch 12)
+- Use training wheels -- limit device functionality during early practice with operational simulations (Clark Ch 6)
+- Apply power law of practice -- greatest learning gains occur during the first few practice assignments; assign the amount of practice based on task performance criticality (Clark Ch 10)
+- Offer memory support and aids -- provide external sources of reference to facts and steps to guide practice and performance (Clark Ch 6)
+- Include self-explanation questions -- help learners to process demonstrations and graphics by asking questions about them (Clark Ch 10)
+- Use problem-centered designs -- Center learning opportunities around relevant problems for far-transfer learning of participants with some background experience (Clark Ch 13)
+- Provide diagnostic tests - offer learners opportunities to assess their progress throughout the learning event (Clark Ch 14)
+- Encourage productive attributions -- encourage learners to attribute success and failure to controllable causes such as effort (Clark Ch 16)
+
+* * *
+
 - Transfer
   - Align objectives, assessment, and instruction
   - Practice > Observed Perfomance > Feedback > Practice
