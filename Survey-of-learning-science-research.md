@@ -9,8 +9,12 @@
 - Memory and cognitive load
 - **Attention**
   - Focus student attention on the keys of the task
+  - Optimize mental capacity -- maintain energy levels by managing the physical environment, minimizing fatigue, and promoting accountability for learning (Clark Ch7)
+  - Signal attention -- use cues in text, graphics, and audio to direct learner attention to important content (Clark Ch7)
+  - Allow pacing control -- allow learners to move through the content at their own rate (Clark, Ch 6)
 - **Prior knowledge**
   - Provide prompts to relevant knowledge
+  - Activate relevant prior knowledge -- use an activity, previews, and advance organizers to help learners bring relevant knowledge into working memory (Clark Ch8)
 - **Organization**
   - Explicitly link new material to previous material
   - Show where analogies break down
@@ -20,15 +24,21 @@
   - Use contrasting and boundary cases to highlight organizing features
   - Have learners work with multiple organizing structures
   - Have learners provide their own concept map, sorting
+  - Use pre-training to organize content -- teach relevant concepts prior to teaching process tages or taks steps (Clark Ch 6)
 - **Learner motivation**
   - Identify and reward values
   - Show passion and enthusiasm for the discipline
+  - Include learning agents -- use agents to provide explanations or engage in question-answer dialogs in e-learning (Clark Ch 9)
 - **Relevance**
   - Allow self-assessment of prior knowledge
   - Provide opportunities for self-assessment
   - Use analogies and examples to everyday knowledge
   - Connect material to learners’ interest (tagging?)
   - Provide real-world tasks
+  - Make relevance obvious -- use a demonstration, scenario, or problem to make the application of new knowledge obvious from the start (Clark, Ch16)
+  - Build situational interest -- write or speak with well-organized, concrete language that engages learners (Clark Ch 16)
+  - Maintain coherence -- avoid words or stories that are not directly related to the instructional objectsive (Clark Ch6+8)
+  - Include analogies -- model the features or functions of the new content with illustrations from a different content domain (Clark Ch 9)
 - **Prediction**
   - Have learners brainstorming and concept map
   - Have learners reason based on prior knowledge
@@ -47,6 +57,7 @@
 - **Learning objectives**
   - Be more explicit about course goals
   - Use the learning objectives to establish the course climate
+  - Present learning objectives -- provide a clear statement of expected out comes (Clark Ch7&14)
 - **Diversity and inclusion**
   - Examine your assumptions about students
   - Be mindful of low-ability cues
@@ -55,6 +66,7 @@
   - Make sure course content does not marginalize students
   - Set up processes to get feedback on the climate
   - Anticipate and prepare for potentially sensitive issues
+  - Use conversational language and learning agents and include instructor point of view (Clark Ch 9)
 - Instructional methods
 - Instructional architectures
   - Explore available educational materials
@@ -64,7 +76,15 @@
   - Talk with colleagues
   - Enlist the help of an outsider
   - Constrain the scope of the task
-
+- **Graphics**
+  - Use graphics -- use relevant visuals to present content (Clark Ch 9)
+  - Keep text and graphics contiguous - align text close to the visual display it describes (Clark Ch 6)
+- **Audio**
+  - Explain complex visuals with words presented in audio rather than text (Clark Ch 6)
+  - Avoid redundancy -- avoid presenting words in text and audio that repeats the text (Clark Ch 6)
+- Include worked examples -- provide demonstrations to illustrate task performance (Clark Ch 9)
+- Vary the context - use examples that have diverse surface features but similar deep structure to promote far-transfer learning (Clark Ch 12)
+- Include process content -- teach how systems work to promote far-transfer learning (Clark Ch 9)
 
 ## Practice, Assessment
 
@@ -72,6 +92,7 @@
 - Give early, performance-based assessments
 - Give practice to increase fluency
 - Conduct a prior knowledge assessment to target challenge level
+- Maximize limited instructional time and ensure accurate references by providing learners with notes or working aids that summarize the core lesson content (Clark Ch 10)
 
 * * *
 
