@@ -29,13 +29,11 @@
   - Use analogies and examples to everyday knowledge
   - Connect material to learners’ interest (tagging?)
   - Provide real-world tasks
-- Mapping and organization, mental models
 - **Prediction**
   - Have learners brainstorming and concept map
   - Have learners reason based on prior knowledge
   - Have learners take and test predictions based on prior knowledge
     - Have learners justify their reasoning
-  - Check students' understanding of the task
 - **Articulation and clarity**
   - Highlight conditions of applicability
   - Explicitly identify discipline-specific conventions
@@ -46,10 +44,10 @@
   - Identify expected prior knowledge
   - Show students what you do not want
   - Help students set realistic expectations
-- Learning objectives
+- **Learning objectives**
   - Be more explicit about course goals
   - Use the learning objectives to establish the course climate
-- Diversity and inclusion
+- **Diversity and inclusion**
   - Examine your assumptions about students
   - Be mindful of low-ability cues
   - Model inclusive language, behavior, and attitudes
@@ -60,7 +58,7 @@
 - Instructional methods
 - Instructional architectures
   - Explore available educational materials
-- Managing expert overloading
+- **Managing expert overloading**
   - Push past own expertise blind-spot
   - Have an intermediate level decompose tasks
   - Talk with colleagues
@@ -127,7 +125,7 @@
 - Have students do guided self-assessments
 - Require students to reflect on and annotate their work
 - Use peer review & reader response
-
+- Check students' understanding of the task
 
 * * *
 
@@ -144,14 +142,26 @@
   - Specify context and ask students to identify relevant skills or knowledge
   - Specify skills and knowledge and ask students to identify contexts in which they apply
 - *Bloom's Taxonomy*
-    - Understand
-    - Remember
-    - Analyze
-    - Evaluate
-    - Apply
-    - Create
+  - Understand
+  - Remember
+  - Analyze
+  - Evaluate
+  - Apply
+  - Create
+- Analysis and reflection
+  - Require students to specify how they used the feedback in subsequent work
+- Strategizing
+  - Describe effective learning strategies
+  - Give examples or models of target performance
+  - Have students implement a plan that you provide
+  - Have students create their own plan
+  - Make planning the central goal of the assignment
+  - Present multiple strategies
+  - Create assignments that focus on strategizing rather than implementation
 
 ## Integration
+
+_Also see practice._
 
 - Explicitly include integration in performance criteria
 - Refine your goals and criteria as course progresses
@@ -161,19 +171,8 @@
 
 - Integration and application
   - Provide organizational structure of the course, repeatedly (you are here)
-- Metacognitive skills
-  - Address student's beliefs about learning directly
-  - Broaden student's understanding of learning
-- Strategizing
-  - Describe effective learning strategies
-  - Give examples or models of target performance
-  - Have students implement a plan that you provide
-  - Have students create their own plan
-  - Make planning the central goal of the assignment
-  - Present multiple strategies
-  - Create assignments that focus on strategizing rather than implementation
-- Analysis and reflection
-  - Require students to specify how they used the feedback in subsequent work
+
+## Social and discussion
 
 ## Expertise
 
@@ -193,3 +192,6 @@
 - Distractions
 - Evidence and learning statistics (analytics)
 - Managing the choice paradox
+- Metacognitive skills
+  - Address student's beliefs about learning directly
+  - Broaden student's understanding of learning
