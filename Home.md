@@ -23,12 +23,6 @@ Currently in research and planning stage; all contents will change dramatically.
   - What descovrir is not
   - Guiding principles
   - Who will use it?
-- **[[Survey of learning science research]]** - 10%
-  - Information
-  - Practice & Assessment
-  - Application & Projects
-  - Integration
-  - Expertise
 - **[[Data structure]]** - 20%
   - Components
   - Integrations
@@ -39,6 +33,12 @@ Currently in research and planning stage; all contents will change dramatically.
   - Mentor
   - Moderator
   - Developer
+- **[[Survey of learning science research]]** - 10%
+  - Information
+  - Practice & Assessment
+  - Application & Projects
+  - Integration
+  - Expertise
 - **[[Machine learning application]]** - 1%
   - Data structure
   - Information
