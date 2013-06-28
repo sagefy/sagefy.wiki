@@ -26,7 +26,7 @@ Currently in research and planning stage; all contents will change dramatically.
 - **[[Data structure]]** - 20%
   - Components
   - Integrations
-  - Clusters
+  - Modules
 - **[[User processes]]** - 10%
   - Learner
   - Contributor
@@ -46,7 +46,7 @@ Currently in research and planning stage; all contents will change dramatically.
   - Application
   - Integration
   - Validity
-  - Cluster recommendation
+  - Module recommendation
   - Discussion management
 - **[[Technology]]** - 5%
   - Core (Model attributes and relationships)
