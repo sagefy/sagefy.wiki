@@ -1,4 +1,5 @@
 ## User Research and Experience
+- _100 Things Every Designer Needs to Know About People_ by Weinschenk
 
 ## Learning Science
 
