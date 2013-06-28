@@ -5,8 +5,8 @@
 *  *  *
 
 1. Define subject or skill
-2. Search for cluster pertaining to subject
-3. Subscribe to cluster
+2. Search for module pertaining to subject
+3. Subscribe to module
 4. Take initial assessment of skills
 5. Review map to acquiring skill
 6. Receive first instruction set from a component module
@@ -26,12 +26,12 @@
 16. Reflect on application experience
 17. Acquire application modules
     - Add modules
-18. Acquire clusters
+18. Acquire modules
     - Analyze own progress
     - Analyze self versus other skills
-19. Acquire targeted cluster
+19. Acquire targeted module
     - Vote on modules, instructions, and assessments
-20. Review recommendations for other clusters
+20. Review recommendations for other modules
 21. Continue to practice components, integrations, and applications
 
 ### Example of a learner 8-day, 3hr/day, course
