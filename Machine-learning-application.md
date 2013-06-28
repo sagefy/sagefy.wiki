@@ -4,5 +4,5 @@
 ## Application
 ## Integration
 ## Validity
-## Cluster recommendation
+## Module recommendation
 ## Discussion management
