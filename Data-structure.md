@@ -5,7 +5,7 @@
 - **Learning objectives**
     - Three to five statements that indicate information, practice, and assessment to include
 - **Information**
-    - Formatting: Text, Audio, Video, Interactive
+    - Formatting: Text, Audio, Slideshow, Slideshow+Audio, Video, Interactive
     - Multiple per component: languages, formats, approaches
     - Motivations: ethos, logos, pathos
     - Worked examples
