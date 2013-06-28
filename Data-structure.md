@@ -35,8 +35,8 @@
     - Two integrations
 - Contains information, practice, and application
 
-### Clusters
-- Defined by a set of components, integrations, applications, and other clusters
+### Modules
+- Defined by a set of components, integrations, applications, and other modules
 - Describes larger sets of goals and objectives, such as American Sign Language or Japanese Art History
 - May contain application units
 
