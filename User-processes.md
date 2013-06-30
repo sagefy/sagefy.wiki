@@ -69,6 +69,7 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
         - During this time, Dalton does not receive feedback on the questions he answers, but the answers adjust in difficulty to determine what Dalton is likely to know and not know.
         - At the end, Dalton is notified the diagnostic assessment is complete.
 - Dalton receives a schema to review for the module (10 minutes).
+    - ![Alt text](https://dl.dropboxusercontent.com/u/178965380/asl_map.png)
     - This schema essentially looks like a tree, where the trunk is the Short Introduction to ASL module.
         - There are three components on introducing ASL, one component on sign parameters, five components on fingerspelling, and three components on basic greetings.
         - The three components on introducing ASL comprise of a submodule within the Short Introduction to ASL module.
@@ -134,7 +135,6 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
 #### Day 7, Sunday
 
 - Review
-- Integration Greetings
 - Application Project
     - Instruction
     - Take action
