@@ -10,6 +10,29 @@
     - Routing & Controllers (Concurrent?)
     - Interface (Formatting)
     - Views (Unique for each UI?)
+    - Deployment
+    - Local development
+        - Development data
+    - Documentation
+    - Version control
+    - Package management
+    - Machine learning
+    - Continuous integration
+    - Test suites
+    - Monitoring
+    - Analytics
+    - Email
+    - Account management
+    - Blogging
+    - Support and feedback
+    - Social
+    - User research
+    - Cloud storage
+    - CDN
+    - Versioning
+    - Events
+    - Queues
+    - Configuration
 - Responsive, as little styling as possible
 - Split into several sections:
     - Core (API)
