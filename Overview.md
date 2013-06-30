@@ -17,7 +17,7 @@
 - A wiki.
 - Designed for schools or corporate use.
 - Designed rigorously by subject experts.
-- Assessment-oriented.
+- Certification-oriented.
 - Limited to specific subjects.
 - Suitable for every subject.
 - Designed to exist in isolation.
@@ -28,10 +28,9 @@
 - Open-source and user-generated content is the only way to scale.
 - Science and data should guide our decisions; behaviors are more important than opinions.
 - Analytics should be open to everyone.
-- The community can make better decisions than individuals.
-- That said, not all views are equal. Someone has to make a decision.
+- Consensus can make better decisions than individual opinions.
 - Small and connected is better than big and monolithic.
-- Minimalism and iteration are key to success.
+- Minimalism and iteration are keys to success.
 - Managing memory is vital to successful learning.
 - Technological design should account for the whole person, not just performance.
 - There is more to learning than information presentation and assessment.
