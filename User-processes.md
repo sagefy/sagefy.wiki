@@ -88,7 +88,7 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
     - Dalton can ask questions at any time about the instruction, practice, or the component, or even the entire module. He can connect with others who are working on the same things as him and he can even talk to learners who completed the module already.
     - Near the end of his practice, he receives a short writing assignment. He receives a rubric of what to include in the writing. Once he completes this assignment, he is asked to review three other learner's response to the same question.
         - Once his own writing has been graded, he receives his score and comments from other learners.
-    - He later decides after thirty minutes, Dalton has demonstrated proficiency with the component. He receives a bronze badge on the component, which will be upgraded after successful review sessions in the future.
+    - After thirty minutes, Dalton has demonstrated proficiency with the component. He receives a bronze badge on the component, which will be upgraded after successful review sessions in the future.
     - Dalton ends his experience with Descovrir for today.
 
 #### Day 2, Tuesday
