@@ -137,8 +137,12 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
 - Review
 - Application Project
     - Instruction
+    - Assess
+    - Evaluate
+    - Plan
     - Take action
     - Certify action
+    - Analyze
     - Reflect
 - Assessment
 - Acquire Module
