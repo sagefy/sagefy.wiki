@@ -1,9 +1,6 @@
 ## Learners
 
-- Training on how to use platform
-
-*  *  *
-
+0. Training on how to use platform
 1. Define subject or skill
 2. Search for module pertaining to subject
 3. Subscribe to module
@@ -35,3 +32,61 @@
 21. Continue to practice components, integrations, and applications
 
 ### Example of a learner 8-day, 3hr/day, course
+Dalton wants to learn a little American Sign Language. He's not sure if he wants to commit all the way, so he first wants to start with a learning module that lasts a few days. This course will involve a basic overview of ASL, sign parameters, fingerspelling letters and numbers, and a few basic greetings. He plans to spend about two to three hours a day over the course of one week.
+
+We'll be going over his journey to demonstrate the process of using Descovrir from the learner's perspective. This is not exact, but a vision that will update as development ensues.
+
+### Day 1, Monday
+
+- _Dalton shows up at Descovrir_, having a vague idea of what he is looking for: a short, basic introduction to ASL.
+- Dalton _signs up_ for an account with Descovrir. He receives an introduction email. (5 minutes)
+    - If Dalton doesn't start engaging with the site within a few days, he starts to receive emails about the benefits of using Descovrir, and some popular modules.
+- Dalton, a new Descovrir user, elects to take a _short introduction to using Descovrir_. (20 minutes)
+    - Dalton is first presented with empty courses page, and a message inviting him to either find a course or take a walk through.
+    - The introduction covers:
+        - The data structure and organization of Descovrir.
+        - Various principles of the platform (learner generated, artificially intelligent).
+        - Types of presentations, practice questions, and application projects.
+        - A walkthrough of various interface components.
+    - First, Dalton is presented with the learning objectives of the introduction.
+    - Dalton is then presented with a various types of presentations: videos, text, and slideshows with audio.
+    - As Dalton takes the introduction, he is asked questions throughout to confirm his understanding of the way the platform works.
+    - At the end, Dalton takes a short assessment, and passes gloriously.
+    - Dalton receives a trophy for completing the introduction to Descovrir, which shows up on his achievements page.
+    - Dalton is then returned to his courses page, which shows a message encouraging him to find a course to get started.
+- _Dalton finds a suitable learning module_. (10 minutes)
+    - First, he uses the module search tool to find his course.
+    - On entering "american sign language", a few different modules show up.
+    - Dalton sees the third choice, "Short Introduction to American Sign Language". It's well reviewed by other learners, and it's estimated to take 12-14 hours to complete based on prior student performance. He can also see what components make up the module.
+    - He then clicks "Add to My Courses", and he is taken to his courses page.
+    - He sees his selection, "Short Introduction to American Sign Language".
+    - Dalton also receives an email, confirm his subscription to the course, and a few recommendations to engage him further.
+- Dalton takes a _diagnostic assessment_. (30 minutes)
+    - Dalton is asked a series of questions to ensure he has the prior knowledge needed for the course.
+        - These questions start near the course material's level of difficulty, and gradually adjust as Dalton answers questions.
+        - These questions are the same as the practice questions for the prerequisites components and modules.
+        - The questions vary in form a great deal; some take seconds to answer, others require a few minutes. Some are multiple choice. One near the end is a peer assessment question, which takes a few minutes to receive the result. He is asked to review three other students' work after providing his own response.
+        - During this time, Dalton does not receive feedback on the questions he answers, but the answers adjust in difficulty to determine what Dalton is likely to know and not know.
+        - At the end, Dalton is notified the diagnostic assessment is complete.
+- Dalton receives a schema to review for the module (10 minutes).
+    - This schema essentially looks like a tree, where the trunk is the Short Introduction to ASL module.
+        - There are three components on introducing ASL, one component on sign parameters, five components on fingerspelling, and three components on basic greetings.
+        - The three components on introducing ASL comprise of a submodule within the Short Introduction to ASL module.
+        - Integrations connect the components together. Some components have set prerequisites of other components.
+        - The integrations web together to link up to the trunk.
+    - The assessment found Dalton could use a little practice with American greetings. This shows up as a prerequisite component to the basic greeting component. It's not a component explicitly within the course, but it serves as a prerequisite.
+    - Dalton can look at this schema and review his progress at any time from the courses page.
+- Dalton starts right away with the first introducing ASL module (30 minutes).
+    - After closing the schema, Dalton is presented with a choice: to either start with the first introducting ASL component, or start with the first fingerspelling comonent, or to start on the American greetings component. He selects the introducing ASL component.
+    - First, Dalton receives the learning objectives of this first ASL component. It covers what ASL is, what it consists of, and why its important to learn. He receives them in text.
+        - Dalton can pull up the learning objectives at any time while working on this component.
+    - Dalton then watches a video covering what ASL is, a definition of the term.
+    - Dalton then receives three practice questions to check his understanding of the definition of ASL.
+    - Descovrir automatically adjusts the questions based on his performance and past performance of other learners to keep the course moving at just the right rate.
+    - As Dalton answers incorrectly, he receives feedback explaining the right answer.
+    - Dalton continues to receive information and practice for the other learning objectives.
+    - Dalton can ask questions at any time about the instruction, practice, or the component, or even the entire module. He can connect with others who are working on the same things as him and he can even talk to learners who completed the module already.
+    - Near the end of his practice, he receives a short writing assignment. He receives a rubric of what to include in the writing. Once he completes this assignment, he is asked to review three other learner's response to the same question.
+        - Once his own writing has been graded, he receives his score and comments from other learners.
+    - He later decides after thirty minutes, Dalton has demonstrated proficiency with the component. He receives a bronze badge on the component, which will be upgraded after successful review sessions in the future.
+    - Dalton ends his experience with Descovrir for today.
