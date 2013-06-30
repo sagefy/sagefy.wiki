@@ -31,7 +31,7 @@
 20. Review recommendations for other modules
 21. Continue to practice components, integrations, and applications
 
-### Example of a learner 8-day, 3hr/day, course
+### Example of a short course
 Dalton wants to learn a little American Sign Language. He's not sure if he wants to commit all the way, so he first wants to start with a learning module that lasts a few days. This course will involve a basic overview of ASL, sign parameters, fingerspelling letters and numbers, and a few basic greetings. He plans to spend about two to three hours a day over the course of one week.
 
 We'll be going over his journey to demonstrate the process of using Descovrir from the learner's perspective. This is not exact, but a vision that will update as development ensues. The example subject, American Sign Language, may not be reflective of a real learner experience or the curriculum required to learn the subject; it merely serves as an example.
