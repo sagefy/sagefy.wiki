@@ -1,35 +1,35 @@
 ## Learners
 
-0. Training on how to use platform
-1. Define subject or skill
-2. Search for module pertaining to subject
-3. Subscribe to module
-4. Take initial assessment of skills
-5. Review map to acquiring skill
-6. Receive first instruction set from a component module
-7. Practice with component module
-    - Evaluate other's answers in practices and assessments
-    - Ask questions on instructions, assessments, and modules
-8. Acquire component module
+- Training on how to use platform
+- Define subject or skill
+- Search for module pertaining to subject
+- Subscribe to module
+- Take initial assessment of skills
+- Review map to acquiring skill
+- Receive first instruction set from a component
+- Practice with component
+    - Evaluate other's answers in practices
+    - Ask questions on instructions, practices, and modules
+- Acquire component
     - Create new instructions
-9. Acquire more component modules
-10. Receive first instruction set from an integration module
-11. Practice with integration module
-12. Acquire integration modules
+- Acquire more component modules
+- Receive first instruction set from an integration
+- Practice with integration
+- Acquire integration modules
     - Create assessments and practices
-13. Receive instruction from application module
-14. Take action from application module
-15. Certify action from application module
-16. Reflect on application experience
-17. Acquire application modules
+- Receive instruction from application
+- Take action from application
+- Certify action from application
+- Reflect on application experience
+- Acquire application modules
     - Add modules
-18. Acquire modules
+- Acquire modules
     - Analyze own progress
     - Analyze self versus other skills
-19. Acquire targeted module
+- Acquire targeted module
     - Vote on modules, instructions, and assessments
-20. Review recommendations for other modules
-21. Continue to practice components, integrations, and applications
+- Review recommendations for other modules
+- Continue to practice components, integrations, and applications
 
 ### Example of a short course
 Dalton wants to learn a little American Sign Language. He's not sure if he wants to commit all the way, so he first wants to start with a learning module that lasts a few days. This course will involve a basic overview of ASL, sign parameters, fingerspelling letters and numbers, and a few basic greetings. He plans to spend about two to three hours a day over the course of one week.
@@ -94,41 +94,55 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
 #### Day 2, Tuesday
 
 - Review
+    - Analyze own progress
 - American Greetings
 - Intro to ASL II: History
+- Intro to ASL III: Organization
 
 #### Day 3, Wednesday
 
 - Review
-- Intro to ASL III: Organization
 - Sign Parameters
 - Fingerspelling I
+- Fingerspelling II
+- Integration FS I and FSII
 
 #### Day 4, Thursday
 
 - Review
-- Fingerspelling I
-- Fingerspelling II
+- Integration FS I and FSII
 - Fingerspelling III
+- Integration FSI, FSII, FSIII
+- Fingerspelling IV
 
 #### Day 5, Friday
 
 - Review
-- Fingerspelling IV
 - Basic Greetings I
+- Create a practice for Greetings I
+- Integration FSI - FSIV
+- Fingerspelling V
 
 #### Day 6, Saturday
 
 - Review
-- Fingerspelling V
 - Basic Greetings II
+- Integration FSI - FSV
+- Create instructions for FSII
+- Basic Greetings III
 
 #### Day 7, Sunday
 
 - Review
-- Basic Greetings III
+- Integration Greetings
 - Application Project
+    - Instruction
+    - Take action
+    - Certify action
+    - Reflect
 - Assessment
+- Acquire Module
+    - Vote on modules, instructions, and assessments
 
 #### One week later...
 
