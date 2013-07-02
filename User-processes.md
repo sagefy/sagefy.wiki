@@ -189,3 +189,4 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
 - Reminders
 - Review sessions
 - Recommendations
+- Moderation, Contributing, Mentorship
