@@ -27,13 +27,12 @@ Currently in research and planning stage; all contents will change dramatically.
   - Components
   - Integrations
   - Modules
-- **[[User processes]]** - 10%
+- **[[User processes]]** - 15%
   - Learner
   - Contributor
   - Mentor
   - Moderator
-  - Developer
-- **[[Survey of learning science research]]** - 10%
+- **[[Survey of learning science research]]** - 5%
   - Information
   - Practice & Assessment
   - Application & Projects
@@ -48,7 +47,7 @@ Currently in research and planning stage; all contents will change dramatically.
   - Validity
   - Module recommendation
   - Discussion management
-- **[[Technology]]** - 5%
+- **[[Technology]]** - 1%
   - Core (Model attributes and relationships)
   - Learn UI
   - Contribute UI
