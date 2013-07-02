@@ -87,6 +87,7 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
     - As Dalton answers incorrectly, he receives feedback explaining the right answer.
     - Dalton continues to receive information and practice for the other learning objectives.
     - Dalton can ask questions at any time about the instruction, practice, or the component, or even the entire module. He can connect with others who are working on the same things as him and he can even talk to learners who completed the module already.
+    - A progress indicator shows how far along Dalton is to receiving the bronze badge.
     - Near the end of his practice, he receives a short writing assignment. He receives a rubric of what to include in the writing. Once he completes this assignment, he is asked to review three other learner's response to the same question.
         - Once his own writing has been graded, he receives his score and comments from other learners.
     - After thirty minutes, Dalton has demonstrated proficiency with the component. He receives a bronze badge on the component, which will be upgraded after successful review sessions in the future.
@@ -94,11 +95,29 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
 
 #### Day 2, Tuesday
 
-- Review
-    - Analyze own progress
-- American Greetings
-- Intro to ASL II: History
-- Intro to ASL III: Organization
+- Dalton logs into Descovrir.
+    - Dalton first sees his my courses page. From here, he can see an estimate of his progress on his goal. He can also see his accomplishments, and review the schema for the module.
+    - The "Short Intro to ASL" module notes that the next step is to review.
+- Dalton _reviews) the introducing ASL module. (10 minutes)
+    - As with the yesterday, Dalton receives practice questions. If he struggles with any learning objective, he'll receive more presentations as well.
+    - Any questions he gets incorrect will trigger the review session to extend longer, and future practice adjusts to his knowledge and relative speed.
+    - Just like in the practice before, he can discuss any question, the component he's reviewing, or even the entire module.
+    - A progress indicator is on screen, showing how much further he'll need to go to complete the review.
+    - Once Dalton has completed the review, he then is given an option to take American Greetings, Sign Parameters, or Intro to ASL II.
+- Dalton takes the component, American Greetings. (20 minutes.)
+    - The American Greetings component isn't directly part of the module, but the diagnostic assessment recommended he work on this.
+    - This component works the same as the Intro to ASL I component, with a presentation of learning objectives, information, and practice questions.
+    - At the end of the module, Dalton is asked to participate in a short application project. He can choose one of three application projects. He selects the one that takes the least amount of time.
+    - In this application project, Dalton is asked to collaborate with another learner in the American Greetings component. They are asked questions about which greeting is most appropriate in various context.
+    - After completing the application project with his peer, he is then asked to review and evaluate others who have completed the assignment.
+    - Dalton will later receive his feedback from the application project once he receives all the feedback; he is notified on screen that the feedback is complete. 
+    - If Dalton and his peer were sufficient at the application project, he receives the bronze badge for American Greetings. Otherwise, he will need more review to receive the bronze badge.
+    - Dalton is then presented with either taking Intro to ASL II or Sign Parameters.
+- Dalton continues with Intro to ASL II: History. (30 minutes)
+    - As with earlier components, there is learning objectives, instructions, practice questions, and application near receiving the bronze badge. He can discuss, view his progress, and what is presented to him is adjusted as he practices with the component.
+    - Once receiving the bronze badge for this component, he is then given the option of continuing with Intro to ASL III, Sign Parameters, or Basic Greetings I.
+- Dalton continues Intro to ASL III: Organization. (30 minutes)
+    - Once Dalton has received the bronze badge for the component, he decides to end his session with Descovrir today.
 
 #### Day 3, Wednesday
 
