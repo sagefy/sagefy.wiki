@@ -31,9 +31,22 @@
     - Cloud storage
     - CDN
     - Versioning
-    - Events
+    - Events & Messaging
     - Queues
     - Configuration
+    - UIs
+        - Style compiler
+        - Style framework & responsive
+        - Style boilerplate
+        - Style utilities
+        - JS frameworks
+        - JS utilities
+        - JS boilerplate
+        - JS testing
+        - JS templates
+        - Compilation
+        - Deployment
+        - Search engine access
 - Responsive, as little styling as possible
 - Split into several sections:
     - Core (API)
