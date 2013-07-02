@@ -136,6 +136,7 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
 - Dalton takes the Fingerspelling II component, and receives the first badge. (30 minutes)
 - Dalton then arrives at an integration of Fingerspelling I and II. (20 minutes)
    - In this integration, like the components, he receives short informational videos, slideshows and text, however there are no explicit learning objectives. He also receives the same practice questions, and can discuss and review his progress at any time. He can also review the learning objectives of all the integrated components.
+   - Dalton is now asked to read words and construct words using all 18 letters he knows.
    - He does not complete the integration before receiving the first badge; he will need to continue on with the integration tomorrow.
 
 #### Day 4, Thursday
