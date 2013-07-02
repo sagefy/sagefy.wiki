@@ -41,6 +41,7 @@
         - Style utilities
         - JS frameworks
         - JS utilities
+        - JS data visualization
         - JS boilerplate
         - JS testing
         - JS templates
