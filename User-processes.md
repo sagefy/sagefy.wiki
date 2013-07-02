@@ -131,6 +131,8 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
     - Unlike his prior application project, he is solo on this one. He is however asked to plan is project before implementing his plan. After implementation and feedback, he is asked to reflect on the project.
     - He receives this feedback immediately, and so is given the choice of continuing with Fingerspelling I, Fingerspelling II, or Basic Greetings I.
 - Dalton takes the Fingerspelling I component, and receives the first badge. (30 minutes)
+    - This component asks Dalton first to memorize the hand signs for 9 different letters. He also is asked to read short words using those 9 letters, and to construct words using those 9 letters.
+    - An application project asks him to take a video of him signing a few words. He reviews others doing the same and receives feedback on his own fingerspelling.
 - Dalton takes the Fingerspelling II component, and receives the first badge. (30 minutes)
 - Dalton then arrives at an integration of Fingerspelling I and II. (20 minutes)
    - In this integration, like the components, he receives short informational videos, slideshows and text, however there are no explicit learning objectives. He also receives the same practice questions, and can discuss and review his progress at any time. He can also review the learning objectives of all the integrated components.
@@ -138,11 +140,16 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
 
 #### Day 4, Thursday
 
-- Review
-- Integration FS I and FSII
-- Fingerspelling III
-- Integration FSI, FSII, FSIII
-- Fingerspelling IV
+- Dalton begins the day with another review session. (30 minutes)
+   - Because he has the silver badge in Intro to ASL I component, his review on that component is brief.
+   - Dalton upgrades his badges in American Greetings and Intro to ASL II.
+   - Once he completes his review, he is presented with the choice of continuing with the FSI&II Integration or taking Basic Greetings I. Dalton continues with the integration.
+- Dalton completes the integration of FSI and FSII. (20 minutes)
+- Dalton completes the Fingerspelling III component. (25 minutes)
+- Dalton takes and completes and integration component of Fingerspelling I, II, and III. (30 minutes)
+   - Note that it is possible for there to be an integration of FSI and FSIII, as well as an integration of FSII and FSIII, before integrating all three components.
+- Dalton takes and completes the Fingerspelling IV component. (25 minutes)
+   - Once he receives the bronze badge for the the Fingerspelling IV component, he decides to pick it up again tomorrow.
 
 #### Day 5, Friday
 
