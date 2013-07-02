@@ -190,3 +190,14 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
 - Review sessions
 - Recommendations
 - Moderation, Contributing, Mentorship
+
+
+## Contributors
+
+### Example of initially building a course
+
+### Example of contributing to an existing course
+
+## Mentors
+
+## Moderators
