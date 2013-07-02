@@ -1,12 +1,13 @@
 - Infrastructure
     - Server: Chef/Vagrant (easy to build local dev, consistency, scalability)
-    - Python: Num+SciPy, Scikit Learn, NLPT, PyBrain, Web App Frameworks...
-    - Content Database (MongoDB?)
-    - Discussion Database (???)
-    - User Database (MongoDB?)
-    - Analytics Database (???)
+    - Python: Num+SciPy, Scikit-Learn, NLPT, PyBrain, Web App Frameworks...
+    - Content Database (MongoDB? PostgreSQL?)
+    - Discussion Database (MongoDB? PostgreSQL? Riak?)
+    - User Database (MongoDB? PostgreSQL?)
+    - Analytics Database (Mongo? Hadoop? Neo4J?)
     - Memory (Redis?)
-    - ORM(s)
+    - ORM(s) (SQLAlchemy? Storm? Pymongo? Mongoengine? Mongokit? Inhouse?)
+    - ORM caching (???)
     - Routing & Controllers (Concurrent?)
     - Interface (Formatting)
     - Views (Unique for each UI?)
