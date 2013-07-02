@@ -98,14 +98,14 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
 - Dalton logs into Descovrir.
     - Dalton first sees his my courses page. From here, he can see an estimate of his progress on his goal. He can also see his accomplishments, and review the schema for the module.
     - The "Short Intro to ASL" module notes that the next step is to review.
-- Dalton _reviews) the introducing ASL module. (10 minutes)
+- Dalton _reviews_ the introducing ASL module. (10 minutes)
     - As with the yesterday, Dalton receives practice questions. If he struggles with any learning objective, he'll receive more presentations as well.
     - Any questions he gets incorrect will trigger the review session to extend longer, and future practice adjusts to his knowledge and relative speed.
     - Just like in the practice before, he can discuss any question, the component he's reviewing, or even the entire module.
     - A progress indicator is on screen, showing how much further he'll need to go to complete the review.
     - Once Dalton has completed the review, he then is given an option to take American Greetings, Sign Parameters, or Intro to ASL II.
 - Dalton takes the component, American Greetings. (20 minutes.)
-    - The American Greetings component isn't directly part of the module, but the diagnostic assessment recommended he work on this.
+    - The American Greetings component isn't directly part of the module, but the diagnostic assessment recommended he work on this before taking the Basic Greetings in ASL components.
     - This component works the same as the Intro to ASL I component, with a presentation of learning objectives, information, and practice questions.
     - At the end of the module, Dalton is asked to participate in a short application project. He can choose one of three application projects. He selects the one that takes the least amount of time.
     - In this application project, Dalton is asked to collaborate with another learner in the American Greetings component. They are asked questions about which greeting is most appropriate in various context.
@@ -121,11 +121,20 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
 
 #### Day 3, Wednesday
 
-- Review
-- Sign Parameters
-- Fingerspelling I
-- Fingerspelling II
-- Integration FS I and FSII
+- Dalton comes back to Descovrir, and continues his progress.
+- Dalton reviews his earlier components. (30 minutes)
+    - Once Dalton demonstrates good proficiency with the Intro to ASL I component, he is upgraded to the silver badge. This component will now take less time during his review sessions.
+    - Dalton receives more instruction, practice, and possibly even application projects on his prior components: American Greetings, Intro to ASL II and Intro to ASL III.
+    - Once Dalton has completed his review, he is presented with a choice of Sign Parameters or Basic Greetings I.
+- Dalton takes the Sign Parameters component. (35 minutes)
+    - Just as with the other components, he receives the learning objectives, followed by presentations, practice, and ends with a brief application project.
+    - Unlike his prior application project, he is solo on this one. He is however asked to plan is project before implementing his plan. After implementation and feedback, he is asked to reflect on the project.
+    - He receives this feedback immediately, and so is given the choice of continuing with Fingerspelling I, Fingerspelling II, or Basic Greetings I.
+- Dalton takes the Fingerspelling I component, and receives the first badge. (30 minutes)
+- Dalton takes the Fingerspelling II component, and receives the first badge. (30 minutes)
+- Dalton then arrives at an integration of Fingerspelling I and II. (20 minutes)
+   - In this integration, like the components, he receives short informational videos, slideshows and text, however there are no explicit learning objectives. He also receives the same practice questions, and can discuss and review his progress at any time. He can also review the learning objectives of all the integrated components.
+   - He does not complete the integration before receiving the first badge; he will need to continue on with the integration tomorrow.
 
 #### Day 4, Thursday
 
