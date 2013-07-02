@@ -5,6 +5,7 @@
     - Discussion Database (MongoDB? PostgreSQL? Riak?)
     - User Database (MongoDB? PostgreSQL?)
     - Analytics Database (Mongo? Hadoop? Neo4J?)
+    - Search (Solr? ElasticSearch? Sphinx?)
     - Memory (Redis?)
     - ORM(s) (SQLAlchemy? Storm? Pymongo? Mongoengine? Mongokit? Inhouse?)
     - ORM caching (???)
