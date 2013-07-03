@@ -154,19 +154,36 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
 
 #### Day 5, Friday
 
-- Review
-- Basic Greetings I
-- Create a practice for Greetings I
-- Integration FSI - FSIV
-- Fingerspelling V
+- Dalton begins the day with another review session. (35 minutes)
+    - He accomplishes the silver badge on several components.
+    - Dalton is then presented with choosing between Integration Fingerspelling I-IV or Basic Greetings I. This time, he chooses to continue to with Basic Greetings I.
+- Dalton takes and completes Basic Greetings I. (20 minutes)
+- Dalton is asked to create a practice question for Fingerspelling I. (15 minutes)
+    - Descovrir asks him for a unique application project: to design a practice question or exercise for Fingerspelling I.
+    - First, he is asked to assess and evaluate a few existing practice questions.
+    - Then, Dalton is asked to plan out his practice question.
+    - Dalton then submits his practice question for Fingerspelling I. It isn't available immediately as it needs review.
+    - Learner submitted questions will require more review depending on the learner's level of accomplishment.
+    - Dalton is notified of status updates of the question he generated.
+    - Dalton is later asked to analyze and reflect on his experience.
+- Dalton takes Integration Fingerspelling I - V. (35 minutes)
+- Dalton finished the day with taking Fingerspelling V. (20 minutes)
 
 #### Day 6, Saturday
 
-- Review
-- Basic Greetings II
-- Integration FSI - FSV
-- Create instructions for FSII
-- Basic Greetings III
+- Dalton begins the day with another review session. (20 minutes)
+- Dalton takes and successfully completes Basic Greetings II. (25 minutes)
+    - In this component, he is asked to do a peer application project, using sign language to construct a few short conversations.
+- Dalton then takes Fingerspelling Integration I - V. (40 minutes)
+    - The integration consists of questions from the included components and integrations. As it is more difficult, he will continue to practice with this integration to gain speed and accuracy.
+- Dalton is then asked to create instructions for a Fingerspelling II component. (25 minutes)
+    - Like with the practice he created for Fingerspelling I, he is given one of the Fingerspelling II learning objectives to provide instructions for other learners.
+    - First, he is asked to assess and evaluate existing instructions for Fingerspelling II.
+    - Then, Dalton plans and creates a short video for Fingerspelling II.
+    - Finally, he submits his video for the Fingerspelling II learning objective. Like the practice question he created, it isn't immediately available until further review.
+    - Later, Dalton will be asked to analyze and reflect on his experience creating an instruction set.
+- Dalton finishes the day by completing Basic Greetings III. (15 minutes)
+    - Now that Dalton has completed all required components and integrations for the Short Introduction, he receives a half badge and is informed to complete the module, he'll need to complete a final application project and assessment.
 
 #### Day 7, Sunday
 
