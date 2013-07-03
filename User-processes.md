@@ -207,7 +207,7 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
 - Dalton acquires the Short Introduction to American Sign Language module. (10 minutes)
     - He receives a bronze trophy for the module. If he continues to review the components and integrations of the module, the trophy will be upgraded.
     - Dalton is asked to rate the module and components to improve the module search and recommendation systems.
-    - Dalton receives recommendations for next
+    - Dalton receives recommendations for related modules he could take.
 
 #### Later...
 
