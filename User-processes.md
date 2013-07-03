@@ -187,29 +187,41 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
 
 #### Day 7, Sunday
 
-- Review
-- Application Project
-    - Instruction
-    - Assess
-    - Evaluate
-    - Plan
-    - Take action
-    - Certify action
-    - Analyze
-    - Reflect
-- Assessment
-- Acquire Module
-    - Vote on modules, instructions, and assessments
+- Dalton begins the day with a review sessions on the components and integrations he gained. (40 minutes)
+    - Several of his components and integrations are upgraded to silver badges. He receives the gold badge for the Intro to ASL I component.
+- Dalton takes a module terminal application project. (60 minutes)
+    - As this is the last major application project for Dalton in this course, it is substantially longer.
+    - Like earlier applications, he is given a choice of application projects to complete. He chooses a peer application project, where him and his partner make a short video of having a conversation using basic greetings and fingerspelling.
+    - The first part of the project is he receives instruction for the project.
+    - Then, him and his partner are asked to assess the instructions, and are asked questions to ensure they understand the instructions for the project.
+    - After assessing the intructions, the two of them are asked to evaluate and plan the conversation they will have for the project.
+    - Dalton and his teammate then make the video.
+    - Finally, they submit the project for peer review. They are independently asked to review other's projects. A mentor also reviews each project.
+    - At a later time, when he receives the results, Dalton is asked to analyze and reflect on his experience.
+- Dalton takes a module assessment. (40 minutes)
+    - Similar to the diagnostic assessment, no feedback is provided for answers.
+    - The module assessment does not include applications.
+    - If Dalton does not achieve proficiency with the assessment, he'll be asked to continue to review and take the assessment again at a later time before completing the module.
+    - The questions again adjust in difficulty, getting progressively more difficult as he continues the assessment.
+    - In the end, he is notified he has completed all requirements for the module
+- Dalton acquires the Short Introduction to American Sign Language module. (10 minutes)
+    - He receives a bronze trophy for the module. If he continues to review the components and integrations of the module, the trophy will be upgraded.
+    - Dalton is asked to rate the module and components to improve the module search and recommendation systems.
+    - Dalton receives recommendations for next
 
-#### One week later...
+#### Later...
 
 - Reminders
-- Review sessions
+    - If Dalton needs review with the module to keep it up to date, he will be automatically notified and emailed to remind him to review the components and integrations.
 - Recommendations
+    - If Dalton has not started a related module to his prior module, he will continue to receive recommendations for related modules.
 - Moderation, Contributing, Mentorship
+    - Dalton is occasionally asked to moderate questions, instructions, and applications for the module, and more so as he upgrades his trophy for the module, as well as any changes to the module and component composition or learning objectives.
+    - He is asked to contribute instructions, practice, and applications.
+    - Dalton is also asked to mentor; to help answer questions and talk with learners who are working on the module.
 
 
-## Contributors
+## Contributors 
 
 ### Example of initially building a course
 
