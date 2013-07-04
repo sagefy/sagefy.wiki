@@ -1,5 +1,7 @@
 ## Learners
 
+Learners follow a somewhat linear workflow. That said, there are many opportunities presented for divergence from the path, and a moderate level of choice is presented throughout the experience.
+
 - Training on how to use platform
 - Define subject or skill
 - Search for module pertaining to subject
