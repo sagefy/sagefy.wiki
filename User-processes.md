@@ -220,8 +220,39 @@ We'll be going over his journey to demonstrate the process of using Descovrir fr
     - He is asked to contribute instructions, practice, and applications.
     - Dalton is also asked to mentor; to help answer questions and talk with learners who are working on the module.
 
-
 ## Contributors 
+
+From a high level perspective, these are the various types of objects that contributor can take actions on (from the Data Structure page). While learners will tend to work in a more linear approach, contributors will only occasionally take a linear approach.
+
+- Component
+    - Objectives
+    - Relationships
+    - Information
+    - Practice
+    - Application
+- Integration
+    - Relationships
+    - Information
+    - Practice
+    - Application
+-  Module
+    - Composition (Relationships)
+    - Application
+
+The various types of actions contributors can take involves the following:
+
+- View
+    - Look at the object's content
+    - List objects of a particular query
+    - Analyze an object's or group of objects' history, discussions, and learning data
+- Create, edit, merge, split, delete
+    - Initially propose action on the object
+    - Evaluate and discuss the need for action on the object, as well as the details of the implementation
+    - Agree or disagree with the action on the object
+
+Actions should prefer to be formed by consensus; various other methodologies could be used to ensure actions on objects are valid, accurate, and necessary. Having multiple strategies for organization is okay; having duplicate content is unnecessary. Contributors with higher expertise and a longer contribution history should have more sway; that said, contribution should not be limited or intimidating. New and less used objects should receive less scrutiny than older and highly used objects.
+
+Contributors will likely mostly be within the contributing interface, although a separate analytics interface will also be highly used. This contrasts with learners, who primarily only use the one learning interface.
 
 ### Example of initially building a course
 
