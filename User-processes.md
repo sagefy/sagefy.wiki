@@ -252,7 +252,7 @@ The various types of actions contributors can take involves the following:
     - Evaluate and discuss the need for action on the object, as well as the details of the implementation
     - Agree or disagree with the action on the object
 
-Actions should prefer to be formed by consensus; various other methodologies could be used to ensure actions on objects are valid, accurate, and necessary. Having multiple strategies for organization is okay; having duplicate content is unnecessary. Contributors with higher expertise and a longer contribution history should have more sway; that said, contribution should not be limited or intimidating. New and less used objects should receive less scrutiny than older and highly used objects.
+Actions should prefer to be formed by [consensus](https://en.wikipedia.org/wiki/Consensus_decision-making); various other methodologies could be used to ensure actions on objects are valid, accurate, and necessary. Having multiple strategies for organization is okay; having duplicate content is unnecessary. Contributors with higher expertise and a longer contribution history should have more sway; that said, contribution should not be limited or intimidating. New and less used objects should receive less scrutiny than older and highly used objects.
 
 Contributors will likely mostly be within the contributing interface, although a separate analytics interface will also be highly used. This contrasts with learners, who primarily only use the one learning interface.
 
