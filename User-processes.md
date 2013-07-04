@@ -256,9 +256,38 @@ Actions should prefer to be formed by [consensus](https://en.wikipedia.org/wiki/
 
 Contributors will likely mostly be within the contributing interface, although a separate analytics interface will also be highly used. This contrasts with learners, who primarily only use the one learning interface.
 
-### Example of initially building a course
+### Example of building a course
 
-### Example of contributing to an existing course
+This example will cover how three people could work together to build an initial module on Elementary Statistics; with one leading the effort. This demonstrates a potential workflow, a vision of collaborative creation and editing. Like the learning example, it does not intend represent a good model for the demonstrated course.
+
+#### Day 1
+- Form the module
+- Find allies
+- Outline module composition
+
+#### Day 2
+- Form learning objectives
+- Form relationships
+
+#### Day 3
+- Form more learning objectives
+- Form instruction sets
+- Modify organization
+
+#### Day 4
+- Form practice questions
+- Form integrations
+
+#### Day 5
+- Form application projects
+
+#### Day 6
+- Review and propose modifications
+
+#### Day 7
+- Modify organization
+
+#### ...and onward!
 
 ## Mentors
 
