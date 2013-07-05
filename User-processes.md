@@ -248,8 +248,9 @@ The various types of actions contributors can take involves the following:
     - List objects of a particular query
     - Analyze an object's or group of objects' history, discussions, and learning data
 - Create, edit, merge, split, delete
-    - Initially propose action on the object
+    - Propose action on the object
     - Evaluate and discuss the need for action on the object, as well as the details of the implementation
+    - Amend proposal to action on the object
     - Agree or disagree with the action on the object
 
 Actions should prefer to be formed by [consensus](https://en.wikipedia.org/wiki/Consensus_decision-making); various other methodologies could be used to ensure actions on objects are valid, accurate, and necessary. Having multiple strategies for organization is okay; having duplicate content is unnecessary. Contributors with higher expertise and a longer contribution history should have more sway; that said, contribution should not be limited or intimidating. New and less used objects should receive less scrutiny than older and highly used objects.
@@ -280,11 +281,7 @@ This example will cover how three people could work together to build an initial
 
 #### Day 5
 - Form application projects
-
-#### Day 6
 - Review and propose modifications
-
-#### Day 7
 - Modify organization
 
 #### ...and onward!
