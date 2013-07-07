@@ -28,11 +28,45 @@
     - Worked examples
     - Application examples
 - **Practice**
-    - Formats:
-        - Multiple choice
-        - Fill in (pattern, short, long)
-        - Peer review
-        - Concept map
+    - Contains question, answer, and feedback
+    - Question
+        - Text
+        - Image
+        - Audio
+        - Video
+        - Interactive
+    - Answer
+        - Radio
+            - Randomize order
+            - Randomize availability
+        - Checkbox
+            - Same as radio properties
+        - Number
+        - Time or date
+        - Short text
+        - Textarea
+        - File upload
+            - Audio (microphone?)
+            - Video (built in camera?)
+            - Image
+            - Document (PDF, txt, code...)
+        - Interactive
+            - Evaluated by function or peer review
+    - Feedback
+        - Tied to answer format
+        - Radio, checkbox, number, time, date, short text
+            - Immediate feedback
+            - Specify number of attempts before giving and explaining answer
+        - Short text
+            - Set length, regex match
+        - Textarea, file upload
+            - Peer review
+            - Craftier solutions (regex, NLP, signal analysis...)
+        - Interactive
+            - Programatically evaluated
+            - Open peer review API to interface evaluation
+    - _Practice Set_
+        - A short series of questions that should be kept together and in order
 - **Application**
     - Proposal
     - Analysis
@@ -53,9 +87,9 @@
 - Contains information, practice, and application
 
 ## Modules
-- Defined by a set of components, integrations, applications, and other modules
+- Defined by a set of components and other modules
 - Describes larger sets of goals and objectives, such as American Sign Language or Japanese Art History
-- May contain application units
+- May contain own application units
 
 * * *
 
