@@ -237,9 +237,14 @@ From a high level perspective, these are the various types of objects that contr
     - Information
     - Practice
     - Application
--  Module
+- Module
     - Composition (Relationships)
     - Application
+
+* * *
+
+- Guidelines and best practices should be provided to contributors during the creation and alteration of components, learning objectives, information, practice...
+- A training module for content creation should be provided to contributors.
 
 The various types of actions contributors can take involves the following:
 
