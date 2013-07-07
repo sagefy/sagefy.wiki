@@ -23,7 +23,7 @@ Currently in research and planning stage; all contents will change dramatically.
   - What descovrir is not
   - Guiding principles
   - Who will use it?
-- **[[Data structure]]** - 20%
+- **[[Data structure]]** - 65%
   - Components
   - Integrations
   - Modules
