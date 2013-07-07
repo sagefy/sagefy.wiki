@@ -19,16 +19,31 @@
 
 ## Components
 - A small learning lesson, may contain about five to eight minutes of information and 30-60 minutes of practice to gain proficiency
+- Guidelines and best practices should be provided to contributors during the creation and alteration of components, learning objectives, information, practice...
+- A training module for content creation should be provided to contributors.
 - **Learning objectives**
-    - Three to five statements that indicate information, practice, and assessment to include
+    - Three to five statements that indicate information, practice, and assessment to include.
+    - Can be reordered.
+    - Subobjectives are allowed.
+    - Displayed to the learner at the beginning of the component, can be reviewed at any time.
 - **Information**
-    - Formatting: Text, Audio, Slideshow, Slideshow+Audio, Video, Interactive
+    - Formatting: 
+        - Text
+        - Audio
+        - Slideshow
+        - Slideshow with Audio
+        - Video
+        - Interactive
+    - Question interjection in each format to assess comprehension
     - Multiple per component: languages, formats, approaches
-    - Motivations: ethos, logos, pathos
-    - Worked examples
-    - Application examples
+    - Additional types of information presentation:
+        - Worked examples
+        - Application examples
+        - Motivational examples
+        - Compare and contrast
 - **Practice**
     - Contains question, answer, and feedback
+    - Can be tied to a learning objective.
     - Question
         - Text
         - Image
@@ -39,8 +54,10 @@
         - Radio
             - Randomize order
             - Randomize availability
+            - Allow for multiple choice, true/false questions
         - Checkbox
             - Same as radio properties
+            - 'All that apply' questions
         - Number
         - Time or date
         - Short text
@@ -61,23 +78,37 @@
             - Set length, regex match
         - Textarea, file upload
             - Peer review
+                - Provide rubrics for evaluation.
+                - Allow for textual feedback in addition to numeric.
             - Craftier solutions (regex, NLP, signal analysis...)
         - Interactive
             - Programatically evaluated
             - Open peer review API to interface evaluation
     - _Practice Set_
-        - A short series of questions that should be kept together and in order
-- **Application**
-    - Proposal
-    - Analysis
-    - Action
-        - Individual, collaborative, team
-    - Evaluation
-    - Review
-    - Reflection
+        - A short series of questions that should be kept together and in order.
+- **Application** (Projects)
+    - Basic layout:
+        - Proposal
+            - Short description of the task at hand.
+        - Analysis
+            - Analyze the proposal, ask learner to plan on a course of action.
+        - Action
+            - Individual, collaborative, team
+        - Evaluation
+            - Evaluate other's work on the same task.
+        - Review
+            - Invite learner to review own's work against peer reviews.
+        - Reflection
+            - Invite learner to reflection on project experience and discuss and rate application project quality.
+    - Not all steps are required.
+    - Proposal, analysis, evaluation, review, and reflection can all use practice question formats.
+    - Action can also use practice question formats.
+    - Rubrics system: provide a systematic means of evaluation.
+    - Encourage creation of both short and longer application projects. (10 minutes - 2-3 hours)
 - **Relationships**
-    - Prerequisite (pre/post)
-    - Corequisite
+    - Prerequisites
+        - Can list components or modules that are required before addressing component
+        - Prefer specificity in prerequisites over shotgun approaches: what does the learner really need to know to begin this specific component?
 
 ## Integrations
 - Defined as a relationship between
@@ -85,11 +116,12 @@
     - A component and an integration
     - Two integrations
 - Contains information, practice, and application
+- Does **not** contain new learning objectives.
 
 ## Modules
 - Defined by a set of components and other modules
 - Describes larger sets of goals and objectives, such as American Sign Language or Japanese Art History
-- May contain own application units
+- May contain own application units that would require most or all of the components in the set.
 
 * * *
 
