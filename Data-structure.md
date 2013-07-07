@@ -19,8 +19,6 @@
 
 ## Components
 - A small learning lesson, may contain about five to eight minutes of information and 30-60 minutes of practice to gain proficiency
-- Guidelines and best practices should be provided to contributors during the creation and alteration of components, learning objectives, information, practice...
-- A training module for content creation should be provided to contributors.
 - **Learning objectives**
     - Three to five statements that indicate information, practice, and assessment to include.
     - Can be reordered.
