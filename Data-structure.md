@@ -51,16 +51,20 @@
         - Video
         - Interactive
     - Answer
-        - Radio
+        - Radio (Multiple choice, one answer)
             - Randomize order
             - Randomize availability
             - Allow for multiple choice, true/false questions
-        - Checkbox
+        - Checkbox (Multiple choice, multiple answers)
             - Same as radio properties
             - 'All that apply' questions
         - Number
         - Time or date
         - Short text
+        - Multiple short text
+        - Matrix
+            - A table of rows and columns
+            - Can select radio, checkbox, number, time date or short text per rows or per columns
         - Textarea
         - File upload
             - Audio (microphone?)
