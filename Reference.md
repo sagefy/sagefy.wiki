@@ -2,10 +2,9 @@
 - _100 Things Every Designer Needs to Know About People_ by Weinschenk
 
 ## Learning Science
-
+- _Learning and Memory: From Brain to Behavior_ by Gluck, Mercado, Myers
 - _How Learning Works: Seven Research-Based Principles for Smart Teaching_ by Ambrose, Bridges, DiPietro, Lovett, Norman, Mayer
 - _Building Expertise: Cognitive Methods for Training and Performance Improvement_ by Ruth Clark
-- _Learning and Memory: From Brain to Behavior_ by Gluck, Mercado, Myers
 
 ### Item response theory, spaced learning
 
