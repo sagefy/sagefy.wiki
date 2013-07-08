@@ -89,19 +89,16 @@
     - _Practice Set_
         - A short series of questions that should be kept together and in order.
 - **Application** (Projects)
+    - Individual, collaborative, or team.
     - Basic layout:
-        - Proposal
-            - Short description of the task at hand.
-        - Analysis
-            - Analyze the proposal, ask learner to plan on a course of action.
-        - Action
-            - Individual, collaborative, team
-        - Evaluation
-            - Evaluate other's work on the same task.
-        - Review
-            - Invite learner to review own's work against peer reviews.
-        - Reflection
-            - Invite learner to reflection on project experience and discuss and rate application project quality.
+        - **Proposal**: Description of the task.
+        - **Assess**: Ensure learner's comprehension of the task.
+        - **Evaluate**: Evaluate the task, break it into parts.
+        - **Plan**: Ask learner to form a plan to act on the task
+        - **Action**: Learn implements plan. 
+        - **Evaluation**: Evaluate other's work on the same task.
+        - **Review**: Invite learner to review own's work against peer reviews.
+        - **Reflection**: Invite learner to reflection on project experience and discuss and rate application project quality.
     - Not all steps are required.
     - Proposal, analysis, evaluation, review, and reflection can all use practice question formats.
     - Action can also use practice question formats.
