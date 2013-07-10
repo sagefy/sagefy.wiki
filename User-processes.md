@@ -293,4 +293,20 @@ This example will cover how three people could work together to build an initial
 
 ## Mentors
 
+- Find and select modules to be a mentor
+- Find learners looking for a mentor within module
+- Receive updates to discussion feeds within module (component, integration, etc)
+- Chat with learners via text, audio, video, or screenshare
+- Verify expertise via module completion, contribution, assessment, or third-party (school, organization, etc)
+- Easily transition to analytics or contribution sections
+
 ## Moderators
+
+- Primary role is dispute or conflict resolution
+    - Contribution actions
+    - Learner/Mentor discussion
+    - Review flagged content for edit or deletion
+    - Receive updates on objects, discussion, flags within selected modules
+- Verify high contribution, activity, and expertise within Descovrir and within modules to gain roles, permissions
+- Subscribe to particular modules
+- Easily transition to mentor, analytics, or contribution sections
