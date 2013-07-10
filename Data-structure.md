@@ -122,6 +122,10 @@
 - Describes larger sets of goals and objectives, such as American Sign Language or Japanese Art History
 - May contain own application units that would require most or all of the components in the set.
 
+*More notes*
+- Add language and geographic tags to information, practice, etc
+- Add translations for learning objectives
+
 * * *
 
 ## Side note - Six diverse sample subjects for planning examples
