@@ -310,3 +310,5 @@ This example will cover how three people could work together to build an initial
 - Verify high contribution, activity, and expertise within Descovrir and within modules to gain roles, permissions
 - Subscribe to particular modules
 - Easily transition to mentor, analytics, or contribution sections
+
+## Analytics needs
