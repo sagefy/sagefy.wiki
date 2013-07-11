@@ -243,8 +243,6 @@ From a high level perspective, these are the various types of objects that contr
 
 * * *
 
-- Guidelines and best practices should be provided to contributors during the creation and alteration of components, learning objectives, information, practice...
-- A training module for content creation should be provided to contributors.
 
 The various types of actions contributors can take involves the following:
 
@@ -260,11 +258,15 @@ The various types of actions contributors can take involves the following:
 
 Actions should prefer to be formed by [consensus](https://en.wikipedia.org/wiki/Consensus_decision-making); various other methodologies could be used to ensure actions on objects are valid, accurate, and necessary. Having multiple strategies for organization is okay; having duplicate content is unnecessary. Contributors with higher expertise and a longer contribution history should have more sway; that said, contribution should not be limited or intimidating. New and less used objects should receive less scrutiny than older and highly used objects.
 
-Contributors will likely mostly be within the contributing interface, although a separate analytics interface will also be highly used. This contrasts with learners, who primarily only use the one learning interface.
+- Guidelines and best practices should be provided to contributors during the creation and alteration of components, learning objectives, information, practice...
+- A training module for content creation should be provided to contributors.
+- Contributors will likely mostly be within the contributing interface, although a separate analytics interface will also be highly used. This contrasts with learners, who primarily only use the one learning interface.
 
 ### Example of building a course
 
-This example will cover how three people could work together to build an initial module on Elementary Statistics; with one leading the effort. This demonstrates a potential workflow, a vision of collaborative creation and editing. Like the learning example, it does not intend represent a good model for the demonstrated course.
+This example will cover how three people could work together to build an initial module on Elementary Statistics; with one leading the effort. This demonstrates a potential workflow, a vision of collaborative creation and editing. Like the learning example, it does not intend represent a good model for the demonstrated course. We'll assume, for this example, that no prior components or modules in elementary statistics exist.
+
+Doris is a student of statistics. She's taken a few courses in basic statistics, and is working on a project mining educational statistics. Doris wants to build a statistics course to help out others on their way, and as a means of building name recognition with others interested in statistics. Doris realizes this is a big undertaking, and wants to have a basic course laid out before attending a conference in a week. Online, she meets Stella, who is a professor of statistics who is willing to help out, and Seiji, a professional poker player with a passion for mathematics. They decide to meet via online video conferencing to plan and build the initial form of the module.
 
 #### Day 1
 - Form the module
