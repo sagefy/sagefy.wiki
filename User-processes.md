@@ -34,9 +34,11 @@ Learners follow a somewhat linear workflow. That said, there are many opportunit
 - Continue to practice components, integrations, and applications
 
 ### Example of a short course
-Dalton wants to learn a little American Sign Language. He's not sure if he wants to commit all the way, so he first wants to start with a learning module that lasts a few days. This course will involve a basic overview of ASL, sign parameters, fingerspelling letters and numbers, and a few basic greetings. He plans to spend about two to three hours a day over the course of one week.
+_Short Introduction to American Sign Language_
 
 We'll be going over his journey to demonstrate the process of using Descovrir from the learner's perspective. This is not exact, but a vision that will update as development ensues. The example subject, American Sign Language, may not be reflective of a real learner experience or the curriculum required to learn the subject; it merely serves as an example.
+
+Dalton wants to learn a little American Sign Language. He's not sure if he wants to commit all the way, so he first wants to start with a learning module that lasts a few days. This course will involve a basic overview of ASL, sign parameters, fingerspelling letters and numbers, and a few basic greetings. He plans to spend about two to three hours a day over the course of one week.
 
 #### Day 1, Monday
 
@@ -243,7 +245,6 @@ From a high level perspective, these are the various types of objects that contr
 
 * * *
 
-
 The various types of actions contributors can take involves the following:
 
 - View
@@ -263,30 +264,31 @@ Actions should prefer to be formed by [consensus](https://en.wikipedia.org/wiki/
 - Contributors will likely mostly be within the contributing interface, although a separate analytics interface will also be highly used. This contrasts with learners, who primarily only use the one learning interface.
 
 ### Example of building a course
+_Elementary Statistics and Experimental Design_
 
 This example will cover how three people could work together to build an initial module on Elementary Statistics; with one leading the effort. This demonstrates a potential workflow, a vision of collaborative creation and editing. Like the learning example, it does not intend represent a good model for the demonstrated course. We'll assume, for this example, that no prior components or modules in elementary statistics exist.
 
 Doris is a student of statistics. She's taken a few courses in basic statistics, and is working on a project mining educational statistics. Doris wants to build a statistics course to help out others on their way, and as a means of building name recognition with others interested in statistics. Doris realizes this is a big undertaking, and wants to have a basic course laid out before attending a conference in a week. Online, she meets Stella, who is a professor of statistics who is willing to help out, and Seiji, a professional poker player with a passion for mathematics. They decide to meet via online video conferencing to plan and build the initial form of the module.
 
-#### Day 1
+#### Day 1, Wednesday
 - Form the module
 - Find allies
 - Outline module composition
 
-#### Day 2
+#### Day 2, Thursday
 - Form learning objectives
 - Form relationships
 
-#### Day 3
+#### Day 3, Friday
 - Form more learning objectives
 - Form instruction sets
 - Modify organization
 
-#### Day 4
+#### Day 4, Saturday
 - Form practice questions
 - Form integrations
 
-#### Day 5
+#### Day 5, Sunday
 - Form application projects
 - Review and propose modifications
 - Modify organization
@@ -314,3 +316,11 @@ Doris is a student of statistics. She's taken a few courses in basic statistics,
 - Easily transition to mentor, analytics, or contribution sections
 
 ## Analytics needs
+
+### Learners
+
+### Contributors
+
+### Moderators
+
+### Mentors
