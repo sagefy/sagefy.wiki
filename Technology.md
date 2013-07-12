@@ -4,6 +4,7 @@
     - Content Database (MongoDB? PostgreSQL?)
     - Discussion Database (MongoDB? PostgreSQL? Riak?)
     - User Database (MongoDB? PostgreSQL?)
+    - Authentication & Authorization
     - Analytics Database (Mongo? Hadoop? Neo4J?)
     - Search (Solr? ElasticSearch? Sphinx?)
     - Memory (Redis?)
