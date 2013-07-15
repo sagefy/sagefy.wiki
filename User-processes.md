@@ -280,7 +280,7 @@ Doris is a student of statistics. She's taken a few courses in basic statistics,
     - First, they plan to outline broad learning objectives based on classroom taught models of teaching statistics.
     - They decide on the following big picture objectives; have learners be able to:
         - Describe statistical research methods and basic terminology.
-        - Be able to interpret graphics, such as histograms, and tables of data.
+        - Interpret graphics, such as histograms, and tables of data.
         - Understand probability sample sets, events, variables and variation, expectation, and calculations.
         - Describe distributions of populations and samples.
         - Understand and calculate properties of the normal distribution.
