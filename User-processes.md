@@ -271,9 +271,28 @@ This example will cover how three people could work together to build an initial
 Doris is a student of statistics. She's taken a few courses in basic statistics, and is working on a project mining educational statistics. Doris wants to build a statistics course to help out others on their way, and as a means of building name recognition with others interested in statistics. Doris realizes this is a big undertaking, and wants to have a basic course laid out before attending a conference in a week. Online, she meets Stella, who is a professor of statistics who is willing to help out, and Seiji, a professional poker player with a passion for mathematics. They decide to meet via online video conferencing to plan and build the initial form of the module.
 
 #### Day 1, Wednesday
-- Form the module
-- Find allies
-- Outline module composition
+- First Doris posts a module in basic statistics. (10 minutes)
+    - Doris is a Descovrir user and already has an account. She logs in to the contributor interface.
+    - As Doris is a regular contributor to Descovrir and this is a new module, the change goes through immediately.
+    - Initially, the module has no components which define it. She enters in the name of the module, a short description of the module, and a longer description of the module.
+    - Doris shares a link to the module to Stella and Seiji. They decide to have a virtual meeting to figure out their learning objectives for the module.
+- The team creates an outline of the module composition. (3 hours)
+    - First, they plan to outline broad learning objectives based on classroom taught models of teaching statistics.
+    - They decide on the following big picture objectives; have learners be able to:
+        - Describe statistical research methods and basic terminology.
+        - Be able to interpret graphics, such as histograms, and tables of data.
+        - Understand probability sample sets, events, variables and variation, expectation, and calculations.
+        - Describe distributions of populations and samples.
+        - Understand and calculate properties of the normal distribution.
+        - Describe how normal distribution applies to samples.
+        - Calculate confidence intervals and estimates of sample distributions.
+        - Conduct an experiment based on within-subject and between-subject tests.
+        - Correctly use t-tests, f-tests, and chi-squared tests, and their related formulas.
+        - Have a basic understanding of regressions.
+    - The team decides that being able to use spreadsheets is a major prerequisite; however, the team finds components and modules that already teach this information and decide as they build out the components to include the spreadsheet modules as prerequisites.
+    - Doris, Stella, and Seiji decide on the following prerequisite tree for the module:
+    - ![Stat Map](https://dl.dropboxusercontent.com/u/178965380/stat_map.png)
+    - The team decides before the next meeting, tomorrow, they'll divide up the components and work on writing the learning objectives for each component and integration.
 
 #### Day 2, Thursday
 - Form learning objectives
