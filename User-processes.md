@@ -352,9 +352,21 @@ Doris is a student of statistics. She's taken a few courses in basic statistics,
 * * *
 
 - Why would content be flagged?
-    - Unnecessarily obscene
+    - Needlessly obscene or offensive
+        - We don't want to limit or avoid subject matters, but we don't need hardcore porn either. Unless that's the topic.
+        - A neutral point of view requires nondiscrimination on the basis of learner aspects (beyond prior knowledge and learning behaviors): such as discrimination based on age, sex, race, national origin, sexual orientation, gender identity, religion, or political affiliation are not suitable.
     - Doesn't match objective
+    - Spam
     - Extraneous information
+        - Includes advanced or optional content. (Propose edit/creation)
+    - Incorrectly categorized
+    - Not accurate or valid
+    - Contains original research
+    - Carbon-copy duplicate 
+        - Different strategies or presentations of the same content is okay. Exactly the same is not necessary.
+    - Difficult to see, read, hear, or use
+    - Presents outdated information
+    - ...
 
 ## Analytics needs
 
