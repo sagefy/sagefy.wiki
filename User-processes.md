@@ -295,13 +295,27 @@ Doris is a student of statistics. She's taken a few courses in basic statistics,
     - The team decides before the next meeting, tomorrow, they'll divide up the components and work on writing the learning objectives for each component and integration.
 
 #### Day 2, Thursday
-- Form learning objectives
-- Form relationships
+- Form learning objectives. (2 hours)
+    - Doris, Stella, and Seiji break up the components three ways, and each creates the components and integrations and enters the learning objectives they've come up with. Because these components are new, they require less review to be created.
+    - Doris edits the module to add all the components. As the module is new, Stella and Seiji's agreement on the edit is enough to make the change go through. Pending creation objects can be added to module compositions and component and integration prerequisites.
+    - The team decides to review each other's components, integrations, and learning objectives. A few proposals are made. For each proposal, it will require a number of agreements and consents before the change can be made. Each member of the team can also choose to discuss, disagree, or propose amendments. A disagreement will require all agreeing members on the parent proposal to cancel the disagreement or to agree to an amendment. Amendments, similarly to proposals, have options to agree, consent, discuss, disagree, and propose other amendments.
+    - Once the team has resolved all proposals on the learning objectives, they build out the hierarchy.
+- Form relationships. (1 hour)
+    - Doris goes through each component and integration and specifies the prerequisites. As with the learning objectives, the team can review the prerequisites and discuss, agree, consent, disagree, or propose amendments.
+    - Stella is familiar with the spreadsheets components, so she adds prerequisites to the interpreting graphs and tables for the spreadsheets components.
+    - The system throws an error on any attempt to create a closed loop of prerequisites.
 
 #### Day 3, Friday
-- Form more learning objectives
-- Form instruction sets
-- Modify organization
+- Form instruction sets. (6 hours)
+    - The team meets in the morning to tackle their next project: to develop at least one instructional unit per learning objective. Doris, Stella, and Seiji divide up the components and learning objectives roughly equally.
+    - Doris has a microphone and a writing tablet. She decides to use a tool where she can write on screen and describe the concepts in audio. She also adds textual instructional sets as well, which are her notes for each learning objective. Doris adds images from the videos into the text.
+    - Stella makes presentations constantly, and she has slideshows ready to go for all the components she's tasked with. Stella decides to record audio narration of herself with the slides and uploads the two together.
+    - Seiji has a few interactive models built in JavaScript to explain some of the learning objectives. He embeds them in. For the learning objectives he doesn't have interactive models, he finds freely available text to upload instead.
+    - As with the learning objectives and relationships, the team reviews each other's work and can propose amendments and such before the instruction sets are made available to learners.
+    - Once they resolve the issues with the instructions, they realize there are issues with their organizational strategy.
+- Modify organization. (1 hour)
+    - The team realizes the T-tests component has too many learning objectives. Stella proposes splitting the learning objectives in half to create two components. After conversation, the team agrees on this approach.
+    - Seiji comments that the Interpreting Graphics components are a bit light. He proposes merging them together. Doris instead proposes deleting the second Interpreting Graphics component. Stella resolves the conflict by proposing adding some of the second Interpreting Graphics objectives to the first, and removing a few. Both Doris and Seiji agree to this proposal, and close their prior proposals.
 
 #### Day 4, Saturday
 - Form practice questions
@@ -313,6 +327,7 @@ Doris is a student of statistics. She's taken a few courses in basic statistics,
 - Modify organization
 
 #### ...and onward!
+- Review analytics and discussions; make updates
 
 ## Mentors
 
@@ -333,6 +348,13 @@ Doris is a student of statistics. She's taken a few courses in basic statistics,
 - Verify high contribution, activity, and expertise within Descovrir and within modules to gain roles, permissions
 - Subscribe to particular modules
 - Easily transition to mentor, analytics, or contribution sections
+
+* * *
+
+- Why would content be flagged?
+    - Unnecessarily obscene
+    - Doesn't match objective
+    - Extraneous information
 
 ## Analytics needs
 
