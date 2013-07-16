@@ -366,6 +366,7 @@ Doris is a student of statistics. She's taken a few courses in basic statistics,
         - Different strategies or presentations of the same content is okay. Exactly the same is not necessary.
     - Difficult to see, read, hear, or use
     - Presents outdated information
+    - Vandalism
     - ...
 
 ## Analytics needs
