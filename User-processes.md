@@ -318,16 +318,26 @@ Doris is a student of statistics. She's taken a few courses in basic statistics,
     - Seiji comments that the Interpreting Graphics components are a bit light. He proposes merging them together. Doris instead proposes deleting the second Interpreting Graphics component. Stella resolves the conflict by proposing adding some of the second Interpreting Graphics objectives to the first, and removing a few. Both Doris and Seiji agree to this proposal, and close their prior proposals.
 
 #### Day 4, Saturday
-- Form practice questions
-- Form integrations
+- Form practice questions (4 hours)
+    - Doris, Stella, and Seiji now need to create practice questions to get learners to start using the module. Again, the team divides up the components and integrations to form questions.
+    - Doris uses images with multiple choice questions for the Interpreting Graphs component and the corresponding integration unit. She provides feedback for each of the answer choices. One of the questions has a textarea answer, and she indicates this should be peer reviewed.
+    - Seiji uses text questions and short text answers for the Terms components and integration. He indicates users should get three tries per question.
+    - Stella makes video questions with multiple choice answers for the Methods components and integration. One question, she does multiple short text.
+    - Seiji makes interactive questions and answers in JavaScript for the Distributions component. He writes custom feedback based on the answer of the user. Seiji's code communicates with the Descovrir API to provide the answers.
+    - Doris makes text questions with numeric answers for the t-, f-, and chi- tests components. She indicates to the user how the answers should be formatted. Doris indicates range to account for rounding issues. Some of the answers are formatted as matrixes, asking the user to find various statistics for a given sample data set. Some of the questions also appear as problem sets, which walk the user through each of the tests.
+    - Stella asks learners to use spreadsheet software to generate a CSV file in the Regression components, which they can then upload to check the answer. The answer can be tested via the Descovrir API or by peer review.
+    - As before; the team reviews each other's work, make proposals and amendments. Once they have a basic set of practice questions, they plan for the next day. Doris's conference starts on Monday, so they still have work ahead of them before completing the course. That said, learners have already started to take notice of the course, and a few fellow contributors have already started making their own instructions and practice questions and proposals for modifications.
 
 #### Day 5, Sunday
-- Form application projects
-- Review and propose modifications
-- Modify organization
+- Form application projects. (3 hours)
+    - The team decides to make application projects for learners at the module level, the statistical terms integration, the tests integration, and the correlation and regression integration. So that learners have a choice of options, they decide each of them will design an application project for each of the four selected units.
+    - Stella makes a tests integration project. First she titles the project and provides a short description. Then, Stella makes a full description, which asks learners, given a data set, to arrive at various statistics and to make a visual graphic. She makes a few questions to assure the learners understand the instructions. Next, Stella makes a screen where students are asked to break up the project into tasks and figure out what all they'll need to complete the project. She gives the learners a matrix response for the numeric statistics and a file upload for the graphic. Once learners complete this, they will evaluate 3 others who have also completed the task. After that, Stella has a designed screen asking the learners to review and reflect on their experience. Finally, the learner will receive a screen asking them to rate the project and estimate how much time they spent so future learners can estimate the project as well.
+    - Seiji's terms integration project asks learners to, given an academic paper, find statistical terminology and describe what it means in context of the paper. He breaks up the paper into chunks and highlights terms, and asks learners to define what the term means in the context in their own words.
+    - Doris' module project asks learners to conduct their own study. The students are asked to create three questions of their own choosing. Then, the learners complete studies for other learner's projects. Once they get the results, they can compute various statistics on their data set. The learners are asked to draw conclusions from the surveys they have designed. Similarly, Doris asks learners to evaluate, plan, apply, analyze, review, and reflect on their experience in conducting their own study.
 
 #### ...and onward!
-- Review analytics and discussions; make updates
+- Doris gives a short presentation at the conference of her experience working with Seiji and Stella. She invites the conference participants to contribute to the project.
+- Doris continues to review analytics and discussions on the component; she make updates and proposals to the module based on the learner performance and discussion to improve points where learners have more difficulty, and to simplify portions where learners move through quickly.
 
 ## Mentors
 
