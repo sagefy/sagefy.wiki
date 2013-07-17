@@ -27,7 +27,7 @@ Currently in research and planning stage; all contents will change dramatically.
   - Components
   - Integrations
   - Modules
-- **[[User processes]]** - 30%
+- **[[User processes]]** - 40%
   - Learner
   - Contributor
   - Mentor
