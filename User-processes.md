@@ -336,7 +336,7 @@ Doris is a student of statistics. She's taken a few courses in basic statistics,
     - Doris' module project asks learners to conduct their own study. The students are asked to create three questions of their own choosing. Then, the learners complete studies for other learner's projects. Once they get the results, they can compute various statistics on their data set. The learners are asked to draw conclusions from the surveys they have designed. Similarly, Doris asks learners to evaluate, plan, apply, analyze, review, and reflect on their experience in conducting their own study.
 
 #### ...and onward!
-- Doris gives a short presentation at the conference of her experience working with Seiji and Stella. She invites the conference participants to contribute to the project.
+- Doris gives a short informal presentation at the conference of her experience working with Seiji and Stella. She invites the conference participants to contribute to the project.
 - Doris continues to review analytics and discussions on the component; she make updates and proposals to the module based on the learner performance and discussion to improve points where learners have more difficulty, and to simplify portions where learners move through quickly.
 
 ## Mentors
