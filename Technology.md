@@ -8,7 +8,7 @@
     - Analytics Database (Mongo? Hadoop? Neo4J?)
     - Search (Solr? ElasticSearch? Sphinx?)
     - Memory (Redis?)
-    - ORM(s) (SQLAlchemy? Storm? Pymongo? Mongoengine? Mongokit? Inhouse?)
+    - ORM(s) - SQLAlchemy (+ Pymongo? Inhouse simplification of SQLAlchemy DataMapper?)
     - ORM caching (???)
     - Routing & Controllers (Concurrent?)
     - Interface (Formatting)
