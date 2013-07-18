@@ -1,7 +1,7 @@
 - Infrastructure
     - Server: Chef/Vagrant (easy to build local dev, consistency, scalability)
     - Python: Num+SciPy, Scikit-Learn, NLPT, PyBrain, Web App Frameworks...
-    - Content Database (MongoDB? PostgreSQL?)
+    - Content Database - PostgreSQL
     - Discussion Database (MongoDB? PostgreSQL? Riak?)
     - User Database (MongoDB? PostgreSQL?)
     - Authentication & Authorization
