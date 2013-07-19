@@ -146,6 +146,8 @@
     - _Contributors_
     - **Objectives**
         - _Learners_
+            - See objectives in my language
+            - See which objective is related to info/practice
         - _Contributors_
     - **Information**
         - _Learners_
