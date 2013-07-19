@@ -170,7 +170,7 @@
         - _Contributors_
     - **Application**
         - _Learners_
-        - _Contributors
+        - _Contributors_
     - **Relationships**
         - _Learners_
         - _Contributors_
