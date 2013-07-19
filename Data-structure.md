@@ -136,3 +136,50 @@
 - Physical Therapy
 - Classical Guitar
 - Statistics
+
+* * *
+
+## User-based Requirements
+
+- **Component**
+    - _Learners_
+    - _Contributors_
+    - **Objectives**
+        - _Learners_
+        - _Contributors_
+    - **Information**
+        - _Learners_
+        - _Contributors_
+    - **Practice**
+        - _Learners_
+        - _Contributors_
+    - **Application**
+        - _Learners_
+        - _Contributors_
+    - **Relationships**
+        - _Learners_
+        - _Contributors_
+- **Integration**
+    - _Learners_
+    - _Contributors_
+    - **Information**
+        - _Learners_
+        - _Contributors_
+    - **Practice**
+        - _Learners_
+        - _Contributors_
+    - **Application**
+        - _Learners_
+        - _Contributors
+    - **Relationships**
+        - _Learners_
+        - _Contributors_
+-  **Module**
+    - _Learners_
+    - _Contributors_
+    - **Composition**
+        - _Learners_
+        - _Contributors_
+    - **Application**
+        - _Learners_
+        - _Contributors_
