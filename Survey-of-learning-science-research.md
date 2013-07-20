@@ -1,3 +1,41 @@
+## Outline
+
+- Learning Objectives
+- Information
+    - By content type
+    - By format
+- Practice
+    - By content types
+    - By format
+    - Feedback
+    - Sets
+- Application
+    - Process
+    - Rubrics
+    - Individual v group work
+    - Peer review
+    - Learning by teaching
+- Discussion
+- Diagnostic assessment and knowledge spaces
+- Terminal assessment
+- Modules, Organization, and Integration
+    - Constructivism
+    - Search, control, choice paradox
+- Expertise and Mastery
+    - Review
+    - Spaced learning
+    - Engagement and Gamification
+- Mentoring
+- Consensus and validity
+- Neutral point of view
+- Analytics
+
+* * *
+
+## Prior
+
+* * *
+
 ## Diagnostic
 - Administer diagnostic assessment
 - Diagnose weak or missing component skills
