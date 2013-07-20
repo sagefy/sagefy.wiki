@@ -15,7 +15,6 @@
     - Individual v group work
     - Peer review
     - Learning by teaching
-- Discussion
 - Diagnostic assessment and knowledge spaces
 - Terminal assessment
 - Modules, Organization, and Integration
@@ -25,6 +24,7 @@
     - Review
     - Spaced learning
     - Engagement and Gamification
+- Discussion
 - Mentoring
 - Consensus and validity
 - Neutral point of view
