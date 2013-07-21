@@ -1,6 +1,6 @@
 - Infrastructure
     - Server: Chef/Vagrant (easy to build local dev, consistency, scalability)
-    - Python
+    - Python (2? 3?)
     - Content Database - PostgreSQL
     - User Database - PostgreSQL
     - Authentication & Authorization
@@ -8,9 +8,8 @@
     - Analytics Database (Mongo? Hadoop? Neo4J?)
     - Web framework - Flask
     - Search (Solr? ElasticSearch? Sphinx?)
-    - Memory - Redis
+    - Memory, ORM caching - Redis
     - ORM(s) - SQLAlchemy (+ Pymongo? Inhouse simplification of SQLAlchemy DataMapper?)
-    - ORM caching (???)
     - Routing & Controllers (Concurrent?)
     - Interface (Formatting)
     - Views (Unique for each UI?)
