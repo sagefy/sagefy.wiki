@@ -1,13 +1,14 @@
 - Infrastructure
     - Server: Chef/Vagrant (easy to build local dev, consistency, scalability)
-    - Python: Num+SciPy, Scikit-Learn, NLPT, PyBrain, Web App Frameworks...
+    - Python
     - Content Database - PostgreSQL
-    - Discussion Database (MongoDB? PostgreSQL? Riak?)
-    - User Database (MongoDB? PostgreSQL?)
+    - User Database - PostgreSQL
     - Authentication & Authorization
+    - Discussion Database (MongoDB? PostgreSQL? Riak?)
     - Analytics Database (Mongo? Hadoop? Neo4J?)
+    - Web framework - Flask
     - Search (Solr? ElasticSearch? Sphinx?)
-    - Memory (Redis?)
+    - Memory - Redis
     - ORM(s) - SQLAlchemy (+ Pymongo? Inhouse simplification of SQLAlchemy DataMapper?)
     - ORM caching (???)
     - Routing & Controllers (Concurrent?)
@@ -17,22 +18,22 @@
     - Local development
         - Development data
     - Documentation
-    - Version control
+    - Version control - GitHub
     - Package management
-    - Machine learning
+    - Machine learning - NumPy + SciPy + Scikit-Learn
     - Continuous integration
     - Test suites
     - Monitoring
     - Analytics
     - Email
     - Account management
-    - Blogging
+    - Blogging - Wordpress.com
     - Support and feedback
     - Social
     - User research
     - Cloud storage
     - CDN
-    - Versioning
+    - Versioning - SemVer
     - Events & Messaging
     - Queues
     - Configuration
