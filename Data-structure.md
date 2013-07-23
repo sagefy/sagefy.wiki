@@ -141,52 +141,45 @@
 
 ## User-based Requirements
 
-- **Component**
-    - **Objectives**
-        - _Learners_
-            - See objectives in my language
-        - _Contributors_
-    - **Information**
-        - _Learners_
-            - See information in my language
-            - Flag problematic information
-            - See information well isolated from interface or other screen objects
-            - Default to seeing the best information possible
-            - Able to skip, ask for a different presentation
-            - Able to recall presentation or summary
-            - Able to see related learning objective(s)
-            - Able to discuss presentation with other learners and mentors
-            - Observe progress at any point in time
-        - _Contributors_
-    - **Practice**
-        - _Learners_
-            - Receive practice in my language
-            - Flag problematic questions
-            - Questions adjust to my prior knowledge and current skill level
-            - Receive feedback on answers
-            - Allowed multiple attempts where suitable
-            - See relevant learning objective(s)
-            - Discuss question with other learners and mentors
-            - Observe progress at any point in time
-            - Able to skip question or ask for a different question
-            - Use practice sets for longer questions
-            - Review prompts or summaries for prior knowledge
-        - _Contributors_
-    - **Application**
-        - _Learners_
-        - _Contributors_
-    - **Relationships**
-        - _Learners_
-        - _Contributors_
+- **Learning Objectives**
+    - _Learners_
+        - See objectives in my language
+    - _Contributors_
+- **Information**
+    - _Learners_
+        - See information in my language
+        - Flag problematic information
+        - See information well isolated from interface or other screen objects
+        - Default to seeing the best information possible
+        - Able to skip, ask for a different presentation
+        - Able to recall presentation or summary
+        - Able to see related learning objective(s)
+        - Able to discuss presentation with other learners and mentors
+        - Observe progress at any point in time
+    - _Contributors_
+- **Practice**
+    - _Learners_
+        - Receive practice in my language
+        - Flag problematic questions
+        - Questions adjust to my prior knowledge and current skill level
+        - Receive feedback on answers
+        - Allowed multiple attempts where suitable
+        - See relevant learning objective(s)
+        - Discuss question with other learners and mentors
+        - Observe progress at any point in time
+        - Able to skip question or ask for a different question
+        - Use practice sets for longer questions
+        - Review prompts or summaries for prior knowledge
+    - _Contributors_
+- **Application**
+    - _Learners_
+    - _Contributors_
+- **Relationships**
+    - _Learners_
+    - _Contributors_
 - **Integration**
     - _Learners_
     - _Contributors_
 -  **Module**
     - _Learners_
     - _Contributors_
-    - **Composition**
-        - _Learners_
-        - _Contributors_
-    - **Application**
-        - _Learners_
-        - _Contributors_
