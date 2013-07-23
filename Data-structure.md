@@ -173,13 +173,34 @@
     - _Contributors_
 - **Application**
     - _Learners_
+        - Able to choose from a variety of projects
+            - Understand time scope
+            - See reviews of other learners
+            - Understand technical requirements
+        - Able to ask for a different project
+        - Assessed of understanding of project proposal
+        - View rubric of how the project will be assess
+        - Asked to evaluate project, plan it out
+        - Able to discuss project with other learners and with mentors
+        - Submit work on project for review
+        - Review others works
+        - Asynchronous with learning environment:
+            - Some projects can't be assess immediately
+            - Receive notification when assessment is complete
+            - Components and integration progress must reflect project state
+        - Receive quality reviews from other learners
+        - Invited to reflect on experience of project work
     - _Contributors_
-- **Relationships**
+-  **Relationships, Integration, Module**
     - _Learners_
-    - _Contributors_
-- **Integration**
-    - _Learners_
-    - _Contributors_
--  **Module**
-    - _Learners_
+        - Easily find a suitable module for learning objective
+            - See reviews
+            - See estimated length for completion (in hours)
+        - See organizational schema at any point in time
+        - See progress in organizational schema
+        - Receive and implement diagnostic assessment
+        - Receive terminal assessment and project to close the module
+        - Regularly review material to retain in memory
+        - Encourage and reminded to work on module
+        - Integrations should not add new material; but simply integrate prior material
     - _Contributors_
