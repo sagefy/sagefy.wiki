@@ -145,6 +145,12 @@
     - _Learners_
         - See objectives in my language
     - _Contributors_
+        - Reorder objectives
+        - View history, analytics, and discussion
+        - Reorder
+        - Notifications
+        - Consensus editing
+        - Tips
 - **Information**
     - _Learners_
         - See information in my language
@@ -157,6 +163,13 @@
         - Able to discuss presentation with other learners and mentors
         - Observe progress at any point in time
     - _Contributors_
+        - Select related objective
+        - View history, analytics, and discussion
+        - Consensus editing
+        - Upload in a variety of formats
+        - Add interjected questions
+        - Add interactive or simulated
+        - Learning science tips
 - **Practice**
     - _Learners_
         - Receive practice in my language
@@ -171,6 +184,14 @@
         - Use practice sets for longer questions
         - Review prompts or summaries for prior knowledge
     - _Contributors_
+        - Select related objective
+        - View history, analytics, and discussion
+        - Consensus editing
+        - Feedback entering
+        - Format variety
+        - Number of tries
+        - Synchronous or asynchronous
+        - Learning science tips
 - **Application**
     - _Learners_
         - Able to choose from a variety of projects
@@ -191,6 +212,10 @@
         - Receive quality reviews from other learners
         - Invited to reflect on experience of project work
     - _Contributors_
+        - View history, analytics, and discussion
+        - Consensus editing
+        - Format, feedback, tries, synchronous/asynchronous
+        - Step-by-step process for learner metacognitive support
 -  **Relationships, Integration, Module**
     - _Learners_
         - Easily find a suitable module for learning objective
@@ -204,3 +229,8 @@
         - Encourage and reminded to work on module
         - Integrations should not add new material; but simply integrate prior material
     - _Contributors_
+        - View history, analytics, and discussion
+        - Consensus editing
+        - Specify prerequisites, no closed loops
+        - Merge and split operations
+        - Notifications
