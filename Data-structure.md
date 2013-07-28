@@ -108,6 +108,7 @@
     - Prerequisites
         - Can list components or modules that are required before addressing component
         - Prefer specificity in prerequisites over shotgun approaches: what does the learner really need to know to begin this specific component?
+        - AND and OR operators on prerequisites?
 
 ## Integrations
 - Defined as a relationship between
