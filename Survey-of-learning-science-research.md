@@ -1,3 +1,7 @@
+This guide is intended as a reference of learning science research as relevant to Descovrir. It does not serve as a guide to learning instructional design. It does not answer every possible question or aspect.
+
+Contributions are welcome! Please use the issues tab to report any suggestions.
+
 ## Outline
 
 - Learning Objectives
@@ -29,6 +33,22 @@
 - Consensus and validity
 - Neutral point of view
 - Analytics
+
+* * *
+
+For each LSR unit:
+
+- Find statements relevant to the unit in each of the sources
+- Paraphase the statement as plainly as possible
+- Cite both the book and via cite relevant studies
+- Add questions for topics I don't have information on yet
+- Bullets and subbullets are sufficient
+
+Citation Guide:
+
+Key Page
+- Key: (Author, Title, Year/Version)
+- Subbullet studies cited by author: Authors, Title, Year/Version, Pages
 
 * * *
 
