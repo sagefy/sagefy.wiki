@@ -37,7 +37,6 @@ Contributions are welcome! Please use the issues tab to report any suggestions.
 * * *
 
 For each LSR unit:
-
 - Find statements relevant to the unit in each of the sources
 - Paraphase the statement as plainly as possible
 - Cite both the book and via cite relevant studies
@@ -45,16 +44,13 @@ For each LSR unit:
 - Bullets and subbullets are sufficient
 
 Citation Guide:
-
-Key Page
+- Key Page
 - Key: (Author, Title, Year/Version)
 - Subbullet studies cited by author: Authors, Title, Year/Version, Pages
 
 * * *
 
-## Prior
-
-* * *
+## Prior notes
 
 ## Diagnostic
 - Administer diagnostic assessment
