@@ -1,38 +1,39 @@
 - Infrastructure
-    - Server: Chef/Vagrant (easy to build local dev, consistency, scalability)
-    - Python (2? 3?)
-    - Content Database - PostgreSQL
-    - User Database - PostgreSQL
+    - **Server**: Chef/Vagrant (easy to build local dev, consistency, scalability)
+        - **CDN**: CloudFlare
+            - Only the Core runs on a web-server, rest are just static to end users
+        - Deployment
+        - Local development
+            - Development test data
+    - **Language**: Python 3
+    - **Web framework**: Flask
+    - **User & Content Database**: PostgreSQL
+    - **Memory, ORM caching**: Redis
+    - **Primary ORM**: SQLAlchemy (+Inhouse simplification of SQLAlchemy DataMapper?)
+    - **Documentation**: Github Wiki, Sphinx for API
+        - **Versioning**: SemVer
+    - **Version control**: GitHub
+    - **Machine learning**: NumPy + SciPy + Scikit-Learn (To start)
+    - **Continuous integration** - TravisCI
+    - **Blogging** - Wordpress.com
+    - **Feedback** - Github Issues, StackOverflow, UserVoice
+    - **Media page** - Totemapp
+    - **Social** - Twitter, Facebook, Google+, Github, Wordpress
     - Authentication & Authorization
     - Discussion Database (MongoDB? PostgreSQL? Riak?)
     - Analytics Database (Mongo? Hadoop? Neo4J?)
-    - Web framework - Flask
     - Search (Solr? ElasticSearch? Sphinx?)
-    - Memory, ORM caching - Redis
-    - ORM(s) - SQLAlchemy (+ Pymongo? Inhouse simplification of SQLAlchemy DataMapper?)
-    - Routing & Controllers (Concurrent?)
-    - Interface (Formatting)
-    - Views (Unique for each UI?)
-    - Deployment
-    - Local development
-        - Development data
-    - Documentation
-    - Version control - GitHub
+    - Interface Formatting
+        - IE < 10 has issues with subdomains & methods other than GET and POST
+        - Figure out where to put verbs (in URL? as param?)
     - Package management
-    - Machine learning - NumPy + SciPy + Scikit-Learn
-    - Continuous integration
     - Test suites
     - Monitoring
     - Analytics
     - Email
     - Account management
-    - Blogging - Wordpress.com
-    - Support and feedback
-    - Social
     - User research
     - Cloud storage
-    - CDN
-    - Versioning - SemVer
     - Events & Messaging
     - Queues
     - Configuration
@@ -50,7 +51,7 @@
         - Compilation
         - Deployment
         - Search engine access
-- Responsive, as little styling as possible
+- Responsive, minimal, slightly shaded
 - Split into several sections:
     - Core (API)
         - API core build first, separate from UIs
@@ -76,6 +77,5 @@
         - Interface for learning by teaching
         - Answer learner questions on given topic
         - Suggest content changes by learner issues
-- Subdomains for each section
+- Subdirectories for each section (IE < 10 has issues Subdomain)
 - Keep technology consistent yet separate; one style sheet, one template language etc.
-- Only the Core runs on a web-server, rest are just CDN
