@@ -14,11 +14,14 @@
     - **Versioning**: SemVer
 - **Version control**: GitHub
 - **Machine learning**: NumPy + SciPy + Scikit-Learn (To start)
-- **Continuous integration** - TravisCI
-- **Blogging** - Wordpress.com
-- **Feedback** - Github Issues, StackOverflow, UserVoice
-- **Media page** - Totemapp
-- **Social** - Twitter, Facebook, Google+, Github, Wordpress
+- **Continuous integration**: TravisCI
+- **Blogging**: Wordpress.com
+- **Feedback**: Github Issues, StackOverflow, UserVoice
+- **Media page**: Totemapp
+- **Social**: Twitter, Facebook, Google+, Github, Wordpress
+- **Analytics**: Google Analytics, in-house
+- **Email accounts**: Google Apps
+- **Cloud storage** - Google Drive, Dropbox
 - Authentication & Authorization
 - Discussion Database (MongoDB? PostgreSQL? Riak?)
 - Analytics Database (Mongo? Hadoop? Neo4J?)
@@ -29,11 +32,9 @@
 - Package management
 - Test suites
 - Monitoring
-- Analytics
-- Email
+- Transactional email
 - Account management
 - User research
-- Cloud storage
 - Events & Messaging
 - Queues
 - Configuration
