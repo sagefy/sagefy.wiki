@@ -12,6 +12,8 @@
 ### Knowledge spaces
 
 ## Gamification
+- http://www.knewton.com/gamification-education/
+- http://www.bunchball.com/sites/default/files/downloads/gamification101.pdf
 
 ## Statistics
 
