@@ -37,11 +37,11 @@
 - **UIs**
     - Style compiler - Sass and Compass
     - Style framework, boilerplate - Custom, based on TWBootstrap and Foundation
-    - JS frameworks - jQuery, underscore, Backbone.js, Require.js, Modernizr
+    - JS frameworks - jQuery, Ember.js, Require.js, Modernizr
     - JS utilities - Select2, Moment, Uglify, Intro.js
     - JS data visualization - D3.js
     - JS boilerplate - Custom built
-    - JS templates - Mustache or Handlebars
+    - JS templates - Handlebars
     - Compilation - Grunt/Bower
     - Search engine access - Node seo server
 - _hold_ Monitoring
