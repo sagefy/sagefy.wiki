@@ -60,6 +60,7 @@
         - Time or date
         - Short text
         - Multiple short text
+        - Matching
         - Matrix
             - A table of rows and columns
             - Can select radio, checkbox, number, time date or short text per rows or per columns
