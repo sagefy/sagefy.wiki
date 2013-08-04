@@ -33,7 +33,7 @@
 - **Test suites**
     - Javascript: CasperJS, Mocha/QUnit where needed, JSHint
     - Python: unittest, Behave, pep8
-- Transactional email
+- **Transactional email** - Mandrill or Amazon SES
 - **UIs**
     - Style compiler - Sass and Compass
     - Style framework, boilerplate - Custom, based on TWBootstrap and Foundation
