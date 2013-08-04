@@ -23,20 +23,19 @@
 - **Email accounts**: Google Apps
 - **Cloud storage**: Google Drive, Dropbox
 - **Authentication & Authorization**: Traditional Login + OAuth2.0
-- _hold_ Discussion Database (MongoDB? PostgreSQL? Riak?)
-- _hold_ Analytics Database (Mongo? Hadoop? Neo4J?)
-- _hold_ Search (Solr? ElasticSearch? Sphinx?)
+- **Events, messaging, queues**: Celery, RabbitMQ, Reddis
+- **Database admin** - Flask admin
+- **Package management** - pip, npm, bower
 - Interface Formatting
     - IE < 10 has issues with subdomains & methods other than GET and POST
     - Figure out where to put verbs (in URL? as param?)
-- Package management
 - Test suites
-- _hold_ Monitoring
 - Transactional email
-- Account management
+- _hold_ Monitoring
 - _hold_ User research
-- _hold_ Events & Messaging
-- _hold_ Queues
+- _hold_ Discussion Database (MongoDB? PostgreSQL? Riak?)
+- _hold_ Analytics Database (Mongo? Hadoop? Neo4J?)
+- _hold_ Search (Solr? ElasticSearch? Sphinx?)
 - UIs
     - Style compiler
     - Style framework & responsive
