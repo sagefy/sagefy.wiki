@@ -37,6 +37,7 @@ Contributions are welcome! Please use the issues tab to report any suggestions.
 * * *
 
 For each LSR unit:
+- Present questions that would be relevant to unit
 - Find statements relevant to the unit in each of the sources
 - Paraphase the statement as plainly as possible
 - Cite both the book and via cite relevant studies
