@@ -26,24 +26,23 @@
 - **Events, messaging, queues**: Celery, RabbitMQ, Reddis
 - **Database admin** - Flask admin
 - **Package management** - pip, npm, bower
-- Interface Formatting
+- **Interface Formatting**
+    - Try to match the (Google JSON Styleguide)[http://google-styleguide.googlecode.com/svn/trunk/jsoncstyleguide.xml]
     - IE < 10 has issues with subdomains & methods other than GET and POST
-    - Figure out where to put verbs (in URL? as param?)
-- Test suites
+    - Put verbs in URL (not entirely correct, but its easy & works)
+- **Test suites**
+    - Javascript: CasperJS, Mocha/QUnit where needed, JSHint
+    - Python: unittest, Behave, pep8
 - Transactional email
-- UIs
-    - Style compiler
-    - Style framework & responsive
-    - Style boilerplate
-    - Style utilities
-    - JS frameworks
-    - JS utilities
-    - JS data visualization
-    - JS boilerplate
-    - JS testing
-    - JS templates
-    - Compilation
-    - Deployment
+- **UIs**
+    - Style compiler - Sass and Compass
+    - Style framework, boilerplate - Custom, based on TWBootstrap and Foundation
+    - JS frameworks - jQuery, underscore, Backbone.js, Require.js, Modernizr
+    - JS utilities - Select2, Moment, Uglify, Intro.js
+    - JS data visualization - D3.js
+    - JS boilerplate - Custom built
+    - JS templates - Mustache or Handlebars
+    - Compilation - Grunt/Bower
     - Search engine access
 - _hold_ Monitoring
 - _hold_ User research
