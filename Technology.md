@@ -5,7 +5,7 @@
     - Deployment
     - Local development
         - Development test data
-- **Language**: Python 3
+- **Language**: Python 2.7
 - **Web framework**: Flask
 - **User & Content Database**: PostgreSQL
 - **Memory, ORM caching**: Redis
