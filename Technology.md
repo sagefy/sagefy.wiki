@@ -27,17 +27,18 @@
 - **Database admin** - Flask admin
 - **Package management** - pip, npm, bower
 - **Interface Formatting**
-    - Try to match the (Google JSON Styleguide)[http://google-styleguide.googlecode.com/svn/trunk/jsoncstyleguide.xml]
+    - Try to match the [Google JSON Styleguide](http://google-styleguide.googlecode.com/svn/trunk/jsoncstyleguide.xml)
     - IE < 10 has issues with subdomains & methods other than GET and POST
-    - Put verbs in URL (not entirely correct, but its easy & works)
+    - Put verbs in params
+    - See ember.js models too
 - **Test suites**
     - Javascript: CasperJS, Mocha/QUnit where needed, JSHint
     - Python: unittest, Behave, pep8
 - **Transactional email** - Mandrill or Amazon SES
 - **UIs**
     - Style compiler - Sass and Compass
-    - Style framework, boilerplate - Custom, based on TWBootstrap and Foundation
-    - JS frameworks - jQuery, Ember.js, Require.js, Modernizr
+    - Style framework, boilerplate - Custom, based on TWBootstrap, HTML5 B, and Foundation
+    - JS frameworks - Coffeescript, jQuery, Ember.js, Require.js, Modernizr
     - JS utilities - Select2, Moment, Uglify, Intro.js
     - JS data visualization - D3.js
     - JS boilerplate - Custom built
