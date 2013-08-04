@@ -49,6 +49,7 @@
         - Video
         - Interactive
     - Answer
+        - True or False
         - Radio (Multiple choice, one answer)
             - Randomize order
             - Randomize availability
