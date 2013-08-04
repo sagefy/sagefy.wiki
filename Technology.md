@@ -43,7 +43,7 @@
     - JS boilerplate - Custom built
     - JS templates - Mustache or Handlebars
     - Compilation - Grunt/Bower
-    - Search engine access
+    - Search engine access - Node seo server
 - _hold_ Monitoring
 - _hold_ User research
 - _hold_ Discussion Database (MongoDB? PostgreSQL? Riak?)
