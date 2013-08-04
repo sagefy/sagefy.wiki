@@ -21,23 +21,22 @@
 - **Social**: Twitter, Facebook, Google+, Github, Wordpress
 - **Analytics**: Google Analytics, in-house
 - **Email accounts**: Google Apps
-- **Cloud storage** - Google Drive, Dropbox
-- Authentication & Authorization
-- Discussion Database (MongoDB? PostgreSQL? Riak?)
-- Analytics Database (Mongo? Hadoop? Neo4J?)
-- Search (Solr? ElasticSearch? Sphinx?)
+- **Cloud storage**: Google Drive, Dropbox
+- **Authentication & Authorization**: Traditional Login + OAuth2.0
+- _hold_ Discussion Database (MongoDB? PostgreSQL? Riak?)
+- _hold_ Analytics Database (Mongo? Hadoop? Neo4J?)
+- _hold_ Search (Solr? ElasticSearch? Sphinx?)
 - Interface Formatting
     - IE < 10 has issues with subdomains & methods other than GET and POST
     - Figure out where to put verbs (in URL? as param?)
 - Package management
 - Test suites
-- Monitoring
+- _hold_ Monitoring
 - Transactional email
 - Account management
-- User research
-- Events & Messaging
-- Queues
-- Configuration
+- _hold_ User research
+- _hold_ Events & Messaging
+- _hold_ Queues
 - UIs
     - Style compiler
     - Style framework & responsive
