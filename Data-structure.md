@@ -131,17 +131,6 @@
 
 * * *
 
-## Side note - Six diverse sample subjects for planning examples
-
-- Japanese Art History
-- American Sign Language
-- Online Broadcast Journalism
-- Physical Therapy
-- Classical Guitar
-- Statistics
-
-* * *
-
 ## User-based Requirements
 
 - **Learning Objectives**
