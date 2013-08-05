@@ -1,6 +1,6 @@
 ## Ordering
 
-- √ -Determine technological stacks-
+- √ Determine technological stacks
 - Setup servers and development process (deployment, local development)
 - Create a style guide for all UIs
 - Create a boilerplate for UIs
