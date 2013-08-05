@@ -135,6 +135,8 @@ Book to source legend:
 
 **Question**: _Is note taking effective for learning?_
 
+**Question**: _Can physical engagement improvement learning?_
+
 **Question**: _Is it better to teach information as part of a process, or before teaching a process?_
 
 **Question**: _Is formal or casual language more effective during presentation?_
@@ -144,6 +146,12 @@ Book to source legend:
 **Question**: _How can inappropriate prior knowledge hinder learning?_
 
 **Question**: _What strategies are effective for dealing with inappropriate prior knowledge?_
+
+**Question**: _Are people more likely to remember facts or stories?_
+
+**Question**: _What are the limitations of working memory?_
+
+**Question**: _Do emotional appeals help or hinder learning?_
 
 ### Information: Analogies and Examples
 
@@ -177,7 +185,11 @@ Book to source legend:
 
 ## Practice
 
+**Question**: _Can humans learn effectively just by observing?_
+
 **Question**: _How important is practice to effective learning? How much practice is effective?_
+
+**Question**: _How much repetition is necessary to remember a concept? For how long?_
 
 **Question**: _When does practice stop being effective?_
 
@@ -216,6 +228,8 @@ Book to source legend:
 **Question**: _Is praise effective to learning outcomes?_
 
 **Question**: _How can we promote knowledge transfer to real situations?_
+
+**Question**: _Can classical conditioning or instrumental conditioning be used effectively in an online environment?_
 
 ### Practice: Formats
 
