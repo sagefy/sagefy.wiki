@@ -53,10 +53,10 @@ Citation Guide:
 
 Book to source legend:
 
-SL - Mark Gluck, Eduardo Mercado, and Catherine Myers. _Learning and Memory: From Brain to Behavior_. Worth, 2008.
-SE - Ruth Clark and Richard Mayer. _E-Learning and the Science of Instruction: Proven Guidelines for Consumers and Designers of Multimedia Learning_. Pfieffer, 2011.
-SH - Susan Ambrose, Michael Bridges, Michele DiPietro, Marsha Lovett, Marie Norman. _How Learning Works: 7 Research-Based Principles for Smart Teaching_. Jossey-Bass, 2010.
-SB - Ruth Clark. _Building Expertise: Cognitive Methods for Training and Performance Improvement_. Pfieffer, 2008.
+- **SL** - Mark Gluck, Eduardo Mercado, and Catherine Myers. _Learning and Memory: From Brain to Behavior_. Worth, 2008.
+- **SE** - Ruth Clark and Richard Mayer. _E-Learning and the Science of Instruction: Proven Guidelines for Consumers and Designers of Multimedia Learning_. Pfieffer, 2011.
+- **SH** - Susan Ambrose, Michael Bridges, Michele DiPietro, Marsha Lovett, Marie Norman. _How Learning Works: 7 Research-Based Principles for Smart Teaching_. Jossey-Bass, 2010.
+- **SB** - Ruth Clark. _Building Expertise: Cognitive Methods for Training and Performance Improvement_. Pfieffer, 2008.
 
 * * *
 
