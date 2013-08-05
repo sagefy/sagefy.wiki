@@ -23,11 +23,11 @@ Currently in research and planning stage; all contents will change dramatically.
   - What descovrir is not
   - Guiding principles
   - Who will use it?
-- **[[Data structure]]** - 65%
+- **[[Data structure]]** - 70%
   - Components
   - Integrations
   - Modules
-- **[[User processes]]** - 40%
+- **[[User processes]]** - 50%
   - Learner
   - Contributor
   - Mentor
@@ -47,17 +47,17 @@ Currently in research and planning stage; all contents will change dramatically.
   - Validity
   - Module recommendation
   - Discussion management
-- **[[Technology]]** - 1%
+- **[[Technology]]** - 60%
   - Core (Model attributes and relationships)
   - Learn UI
   - Contribute UI
   - Analyze UI
   - Moderate UI
   - Mentor UI
-- **[[Development Plan]]** - 1%
+- **[[Development Plan]]** - 10%
   - Style guide
   - Requirements and wireframes
-- **[[Reference]]** - 1%
+- **[[Reference]]** - 3%
 
 All contents are licensed under [AGPLv3](https://raw.github.com/heiskr/descovrir/master/license.txt).
 
