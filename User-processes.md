@@ -388,3 +388,14 @@ Doris is a student of statistics. She's taken a few courses in basic statistics,
 ### Moderators
 
 ### Mentors
+
+* * *
+
+## Side note - Six diverse sample subjects for planning examples
+
+- Japanese Art History
+- American Sign Language
+- Online Broadcast Journalism
+- Physical Therapy
+- Classical Guitar
+- Statistics
