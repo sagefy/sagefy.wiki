@@ -132,7 +132,7 @@ Book to source legend:
 
 **Question**: _How many learning objectives should a component contain?_
 
-- Unknown
+- No data yet
 
 ## Information
 
