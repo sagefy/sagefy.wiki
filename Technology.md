@@ -47,9 +47,18 @@
     - Compilation - Grunt/Bower
     - Search engine access - Node seo server
 - **Monitoring** - Pingdom, New Relic (Free)
-- _hold_ User research
-- _hold_ Discussion Database (MongoDB? PostgreSQL? Riak?)
-- _hold_ Analytics Database (Mongo? Hadoop? Neo4J?)
+- _hold_ User research tools
+    - Split test
+    - Accessibility
+    - Card sort
+    - Prototype testing
+    - Heatmap
+    - Mobile testing
+    - Remote usability
+    - Surveying
+    - Web Analytics - Google Analytics
+    - Wireframes & diagrams
+- _hold_ Analytics Databases (Mongo? PostgreSQL? Hadoop? Neo4J? Riak?)
 
 ## Sections
 
