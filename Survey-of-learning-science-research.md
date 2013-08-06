@@ -89,7 +89,7 @@ Key to source legend:
 **Question**: _What types of learning objectives are effective?_
 
 - SH 244-245: Learning objectives should be 1) framed from the student's perspective, 2) be broken down into smaller tasks based on specific cognitive processes, 3) use verbs from Bloom's Taxonomy, and 4) be measurable.
-    - Cites Anderson & Krathwohl, 2001
+    - References Anderson & Krathwohl, 2001
 
 **Question**: _Does organizing a course around learning objective aid in learning?_
 
