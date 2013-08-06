@@ -29,24 +29,7 @@ Contributions are welcome! Please use the issues tab to report any suggestions.
 
 * * *
 
-For each LSR unit:
-
-- Present questions that would be relevant to unit
-- Find statements relevant to the unit in each of the sources
-- Paraphase the statement as plainly as possible
-- Cite both the book and via cite relevant studies
-- Add questions for topics I don't have information on yet
-- Bullets and subbullets are sufficient
-
-Citation Guide:
-
-- Key Page
-- Key: (Author, Title, Year/Version)
-- Subbullet studies cited by author: Authors, Title, Year/Version, Pages
-
-* * *
-
-Book to source legend:
+Key to source legend:
 
 - **SL** - Mark Gluck, Eduardo Mercado, and Catherine Myers. _Learning and Memory: From Brain to Behavior_. Worth, 2008.
 - **SE** - Ruth Clark and Richard Mayer. _E-Learning and the Science of Instruction: Proven Guidelines for Consumers and Designers of Multimedia Learning_. Pfieffer, 2011.
