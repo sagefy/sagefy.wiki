@@ -103,23 +103,28 @@ Book to source legend:
 
 ## Learning Objectives
 
+**Question**: _What types of learning objectives are effective?_
+
+- SH 244-245: Learning objectives should be 1) framed from the student's perspective, 2) be broken down into smaller tasks based on specific cognitive processes, 3) use verbs from Bloom's Taxonomy, and 4) be measurable.
+    - Cites Anderson & Krathwohl, 2001
+
 **Question**: _Does organizing a course around learning objective aid in learning?_
 
 - SB Ch6: Probably, yes. Learners have limited working memories. Extraneous information can hinder learning. Learning objectives tell both the contributor and learner what should receive focus, and what can be removed.
+- SH 85: Learning objectives can help align instruction and assessment.
+- SH 244: Highlights the benefits of course organization, cites Miller, 1987.
 
 **Question**: _Is presenting learning objectives effective? What method is most effective?_
 
 - SB 128-129: Presenting learning objectives help learners to focus on and pay more attention to goal-specific information, and lead to better attention during study and better assessment scores.
     - Cites Rothkopf & Billington, 1979 and Cavalier & Klein, 1998
 - SB 364: Presenting learning objectives can allow learners to measure themselves to the objective instead of other learners.
-- SH 85: Learning objectives can help align instruction and assessment.
-- SH 244: Highlights the benefits of course organization, cites Miller, 1987.
+- SH 204: Presenting learning objectives is necessary as learners may have their own set of expectations to compete with.
 
 **Question**: _Does presenting learning objectives promote learning of organization?_
 
 - SB 239: Learning objectives could be considered a form of pretraining. Pretraining exercises can promote organizational knowledge.
     - Cites Hilbert, Renkl, Kessler, and Reiss (2008) and Renkl, Hilbert, and Schworm (2009)
-- SH 204: Presenting learning objectives is necessary as learners may have their own set of expectations to compete with.
 
 **Question**: _When and how should learning objectives be available to the learner?_
 
@@ -127,8 +132,7 @@ Book to source legend:
 
 **Question**: _How many learning objectives should a component contain?_
 
-- SH 244-245: Learning objectives should be 1) framed from the student's perspective, 2) be broken down into smaller tasks based on specific cognitive processes, 3) use verbs from Bloom's Taxonomy, and 4) be measurable.
-    - Cites Anderson & Krathwohl, 2001
+- Unknown
 
 ## Information
 
