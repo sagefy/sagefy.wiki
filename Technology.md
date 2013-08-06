@@ -39,7 +39,7 @@
 - **UIs**
     - Style compiler - Sass and Compass
     - Style framework, boilerplate - Custom, based on TWBootstrap, HTML5 B, and Foundation
-    - JS frameworks - Coffeescript, jQuery, Ember.js, Require.js, Modernizr
+    - JS frameworks - Coffeescript, jQuery, Ember.js (or Backbone.js), Require.js, Modernizr
     - JS utilities - Select2, Moment, Uglify, Intro.js
     - JS data visualization - D3.js
     - JS boilerplate - Custom built
