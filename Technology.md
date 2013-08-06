@@ -9,6 +9,7 @@
 - **Web framework**: Flask
 - **User & Content Database**: PostgreSQL
 - **Memory, ORM caching**: Redis
+- **Search**: Redis autocomplete, then ElasticSearch
 - **Primary ORM**: SQLAlchemy (+Inhouse simplification of SQLAlchemy DataMapper?)
 - **Documentation**: Github Wiki, Sphinx for API
     - **Versioning**: SemVer
@@ -45,11 +46,10 @@
     - JS templates - Handlebars
     - Compilation - Grunt/Bower
     - Search engine access - Node seo server
-- _hold_ Monitoring
+- **Monitoring** - Pingdom, New Relic (Free)
 - _hold_ User research
 - _hold_ Discussion Database (MongoDB? PostgreSQL? Riak?)
 - _hold_ Analytics Database (Mongo? Hadoop? Neo4J?)
-- _hold_ Search (Solr? ElasticSearch? Sphinx?)
 
 ## Sections
 
