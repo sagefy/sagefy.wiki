@@ -64,11 +64,32 @@ Key to source legend:
 
 **Question**: _How important is prior knowledge to learning?_
 
+- SB Ch5: Prior knowledge determines the working memory limits of the learner.
+    - Cites Chase and Simon, 1973; Miller, 1956; Hamilton, Hockey, and Rejman, 1977; Sweller 2005
+- SB Ch8: Entire chapter is dedicated to prior knowledge activation; see "Review and spaced learning" section.
+
 **Question**: _How effective are diagnostic assessments?_
+
+- SE 325-326: Adaptive diagnostic assessments take less than one third the time of traditional diagnostic assessment, and yield very similar results.
+    - Cites Kalyuga 2008. When less is more in cognitive diagnosis: A rapid online method for diagnosing learner task-specific expertise. Journal of Educational Psychology, 100, 603–612.
+- SE 408: Diagnostic assessment when learners lack self-regulation and learners are diverse in their prior knowledge.
+- SH 28: Diagnostic assessment effectively identifies areas of missing or inappropriate prior knowledge. Authors also suggest concept inventory type of questions during diagnostic assessment.
 
 **Question**: _What are the best types of diagnostic assessments?_
 
+- SB 62: Diagnostic assessments can be used to evaluate metacognitive skills. This can help to determine an appropriate level of learner control.
+    - 321-322: Provides an example of this sort of diagnostic assessment.
+- SH Ch1: Entire first chapter is devoted to prior knowledge. 
+    - New knowledge is essentially just an integration with prior knowledge.
+        - Cites Vygotsky, 1978; National Research Council, 2000; Bransford & Johnson, 1972; Resnick, 1983.
+   
 **Question**: _How accurate is self-assessment of prior knowledge?_
+
+- SB 318: Several studies suggest self-assessment is very poor.
+    - Cites Stone 2000; Glenberg, Sanokci, Epstein, and Morris 1987; Eva, Cunnington, Reiter, Keane, and Norman 200; Glenberg 1992
+- SB Ch14: Diagnostic assessment is an ongoing event. It helps the learner to accurately identify their own skill level.
+- SH 29: If you ask learners to assess their own prior knowledge, be sure to know if they are a) just familiar, b) factual, c) conceptual, d) able to apply to various contexts.
+
 
 **Question**: _Is remediation effective to improving learning outcomes?_
 
@@ -76,7 +97,7 @@ Key to source legend:
 
 ## Review and Spaced Learning
 
-**Question**: _How effective is activing prior knowledge to learning?_
+**Question**: _How effective is activating prior knowledge to learning?_
 
 **Question**: _What are the most effect strategies to activate prior knowledge?_
 
