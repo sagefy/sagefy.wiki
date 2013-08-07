@@ -67,6 +67,11 @@ Key to source legend:
 - SB Ch5: Prior knowledge determines the working memory limits of the learner.
     - Cites Chase and Simon, 1973; Miller, 1956; Hamilton, Hockey, and Rejman, 1977; Sweller 2005
 - SB Ch8: Entire chapter is dedicated to prior knowledge activation; see "Review and spaced learning" section.
+- SH Ch1: Entire first chapter is devoted to prior knowledge. 
+    - New knowledge is essentially just an integration with prior knowledge.
+        - Cites Vygotsky, 1978; National Research Council, 2000; Bransford & Johnson, 1972; Resnick, 1983.
+- SL 89-90: "Memory Is Better for Information That Relates to Prior Knowledge".
+    - Cites Bransford & Johnson, 1972 and Bekerian & Baddeley, 1980.
 
 **Question**: _How effective are diagnostic assessments?_
 
@@ -74,16 +79,11 @@ Key to source legend:
     - Cites Kalyuga 2008. When less is more in cognitive diagnosis: A rapid online method for diagnosing learner task-specific expertise. Journal of Educational Psychology, 100, 603–612.
 - SE 408: Diagnostic assessment when learners lack self-regulation and learners are diverse in their prior knowledge.
 - SH 28: Diagnostic assessment effectively identifies areas of missing or inappropriate prior knowledge. Authors also suggest concept inventory type of questions during diagnostic assessment.
-- SL 89-90: "Memory Is Better for Information That Relates to Prior Knowledge".
-    - Cites Bransford & Johnson, 1972 and Bekerian & Baddeley, 1980.
 
 **Question**: _What are the best types of diagnostic assessments?_
 
 - SB 62: Diagnostic assessments can be used to evaluate metacognitive skills. This can help to determine an appropriate level of learner control.
     - 321-322: Provides an example of this sort of diagnostic assessment.
-- SH Ch1: Entire first chapter is devoted to prior knowledge. 
-    - New knowledge is essentially just an integration with prior knowledge.
-        - Cites Vygotsky, 1978; National Research Council, 2000; Bransford & Johnson, 1972; Resnick, 1983.
    
 **Question**: _How accurate is self-assessment of prior knowledge?_
 
