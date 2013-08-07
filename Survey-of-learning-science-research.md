@@ -74,6 +74,8 @@ Key to source legend:
     - Cites Kalyuga 2008. When less is more in cognitive diagnosis: A rapid online method for diagnosing learner task-specific expertise. Journal of Educational Psychology, 100, 603–612.
 - SE 408: Diagnostic assessment when learners lack self-regulation and learners are diverse in their prior knowledge.
 - SH 28: Diagnostic assessment effectively identifies areas of missing or inappropriate prior knowledge. Authors also suggest concept inventory type of questions during diagnostic assessment.
+- SL 89-90: "Memory Is Better for Information That Relates to Prior Knowledge".
+    - Cites Bransford & Johnson, 1972 and Bekerian & Baddeley, 1980.
 
 **Question**: _What are the best types of diagnostic assessments?_
 
@@ -89,7 +91,6 @@ Key to source legend:
     - Cites Stone 2000; Glenberg, Sanokci, Epstein, and Morris 1987; Eva, Cunnington, Reiter, Keane, and Norman 200; Glenberg 1992
 - SB Ch14: Diagnostic assessment is an ongoing event. It helps the learner to accurately identify their own skill level.
 - SH 29: If you ask learners to assess their own prior knowledge, be sure to know if they are a) just familiar, b) factual, c) conceptual, d) able to apply to various contexts.
-
 
 **Question**: _Is remediation effective to improving learning outcomes?_
 
