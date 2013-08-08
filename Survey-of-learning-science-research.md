@@ -46,6 +46,9 @@ Key to source legend:
 
 **Question**: _Does presenting module organization improve learning?_
 
+- SB 154: Site maps can improve learning; hierarchical structures are more helpful to novices than experts.
+   - Cites Shapiro 2005.
+
 **Question**: _Is setting learner expectations effective? What are the best strategies?_
 
 **Question**: _Do learners automatically integrate knowledge?_
@@ -67,6 +70,7 @@ Key to source legend:
 - SB Ch5: Prior knowledge determines the working memory limits of the learner.
     - Cites Chase and Simon, 1973; Miller, 1956; Hamilton, Hockey, and Rejman, 1977; Sweller 2005
 - SB Ch8: Entire chapter is dedicated to prior knowledge activation; see "Review and spaced learning" section.
+    - Cites Dochy Segers and Buehl, 1999: "Prior knowledge has a large influence on student performance, explaining up to 81 percent of the variance in post-test scores."
 - SH Ch1: Entire first chapter is devoted to prior knowledge. 
     - New knowledge is essentially just an integration with prior knowledge.
         - Cites Vygotsky, 1978; National Research Council, 2000; Bransford & Johnson, 1972; Resnick, 1983.
@@ -94,17 +98,36 @@ Key to source legend:
 
 **Question**: _Is remediation effective to improving learning outcomes?_
 
+- SB 148-149: Delivering expected prior knowledge in methods that account for novices (graphical presentation) improves performance.
+- SB 154: "Expository organizers" can greatly improve score for unfamiliar learners.
+   - Cites Mayer, Mathias, and Wetzell 2002.
+
 **Question**: _What do we know about knowledge spaces and learning outcomes?_
+
+- No data yet
 
 ## Review and Spaced Learning
 
 **Question**: _How effective is activating prior knowledge to learning?_
 
+- SB Ch8: Cites a variety of techniques, nearly all of which produce large effect sizes on learner performance.
+
 **Question**: _What are the most effect strategies to activate prior knowledge?_
+
+- SB 141-148: Offers three techniques: 1) Group discussion of a problem, 2) Pre-assignment questions and 3) a "comparative advance organizer".
+    - For 1, cites Schmidt and Moust 200.
+    - For 2, cites Pressley, Wood, Woloshyn, Martin, King & Menke 1992 and Gurlitt, Renkl, Motes, and Hauser 2006.
+    - For 3, cites Mayer and Wittrock 2006 and Ausubel and Youssef 1963. A "comparative advance organizer" is a presentation that compares prior knowledge with upcoming knowledge. Suggests using a diagram, citing Mayer 1983 and Kloster and Winne 1989.
+- SB 155-156: Avoid activating inappropriate prior knowledge, or "seductive details." Has a strongly adverse impact on learning.
+    - Cites Garner, Gillingham and White 1989, Mayer 2005, Harp and Mayer 1998, and Clark and Mayer 2008.
 
 **Question**: _Is spaced learning effective?_
 
+- No data yet
+
 **Question**: _How and when is spaced learning effective?_
+
+- No data yet
 
 ## Learning Objectives
 
