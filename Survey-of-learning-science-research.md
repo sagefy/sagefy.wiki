@@ -158,6 +158,11 @@ Key to source legend:
 
 **Question**: _What strategies for learning agents are effective?_
 
+**Question**: _Do learning styles greatly impact learning outcomes?_
+
+- Learning styles is a theory that breaks up learners by format, such as visual, auditory, and kinetic.
+- According to [The Myth of Learning Styles](http://elearningindustry.com/the-myth-of-learning-styles), learning styles are not a strong predictor of learning outcomes.
+
 
 
 
