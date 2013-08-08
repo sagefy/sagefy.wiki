@@ -4,28 +4,31 @@ Contributions are welcome! Please use the issues tab to report any suggestions.
 
 ## Outline
 
-- Modules, Organization, and Integration
-- Diagnostic assessment and knowledge spaces
 - Learning Objectives
-- Review and Spaced Learning
 - Information
     - Analogies and examples
     - Formats
+    - Neutral point of view
 - Practice
     - Formats
     - Feedback
     - Sets
+    - Review and Spaced Learning
 - Application
     - Individual v group work
     - Process
     - Peer review, Rubrics
     - Learning by teaching
-- Terminal assessment
+- Modules, Organization, and Integration
+    - Diagnostic assessment and knowledge spaces
+    - Terminal assessment
 - Discussion
-- Mentoring
-- Consensus and validity
-- Neutral point of view
+    - Mentoring
+    - Consensus and validity
 - Analytics
+
+
+
 
 * * *
 
@@ -38,96 +41,8 @@ Key to source legend:
 
 * * *
 
-## Modules, Organization, and Integration
 
-**Question**: _How effective are concept maps?_
 
-**Question**: _Does identifying prerequisite knowledge improve learning?_
-
-**Question**: _Does presenting module organization improve learning?_
-
-- SB 154: Site maps can improve learning; hierarchical structures are more helpful to novices than experts.
-   - Cites Shapiro 2005.
-
-**Question**: _Is setting learner expectations effective? What are the best strategies?_
-
-**Question**: _Do learners automatically integrate knowledge?_
-
-**Question**: _How important is integrating knowledge to developing expertise?_
-
-**Question**: _What strategies are effective to integrating knowledge?_
-
-**Question**: _Is compare and contrast effective to knowledge integration? When and how?_
-
-**Question**: _Is learner or program control more effective? When?_
-
-**Question**: _Do choices improve or hinder learning?_
-
-## Diagnostic assessment and knowledge spaces
-
-**Question**: _How important is prior knowledge to learning?_
-
-- SB Ch5: Prior knowledge determines the working memory limits of the learner.
-    - Cites Chase and Simon, 1973; Miller, 1956; Hamilton, Hockey, and Rejman, 1977; Sweller 2005
-- SB Ch8: Entire chapter is dedicated to prior knowledge activation; see "Review and spaced learning" section.
-    - Cites Dochy Segers and Buehl, 1999: "Prior knowledge has a large influence on student performance, explaining up to 81 percent of the variance in post-test scores."
-- SH Ch1: Entire first chapter is devoted to prior knowledge. 
-    - New knowledge is essentially just an integration with prior knowledge.
-        - Cites Vygotsky, 1978; National Research Council, 2000; Bransford & Johnson, 1972; Resnick, 1983.
-- SL 89-90: "Memory Is Better for Information That Relates to Prior Knowledge".
-    - Cites Bransford & Johnson, 1972 and Bekerian & Baddeley, 1980.
-
-**Question**: _How effective are diagnostic assessments?_
-
-- SE 325-326: Adaptive diagnostic assessments take less than one third the time of traditional diagnostic assessment, and yield very similar results.
-    - Cites Kalyuga 2008. When less is more in cognitive diagnosis: A rapid online method for diagnosing learner task-specific expertise. Journal of Educational Psychology, 100, 603–612.
-- SE 408: Diagnostic assessment when learners lack self-regulation and learners are diverse in their prior knowledge.
-- SH 28: Diagnostic assessment effectively identifies areas of missing or inappropriate prior knowledge. Authors also suggest concept inventory type of questions during diagnostic assessment.
-
-**Question**: _What are the best types of diagnostic assessments?_
-
-- SB 62: Diagnostic assessments can be used to evaluate metacognitive skills. This can help to determine an appropriate level of learner control.
-    - 321-322: Provides an example of this sort of diagnostic assessment.
-   
-**Question**: _How accurate is self-assessment of prior knowledge?_
-
-- SB 318: Several studies suggest self-assessment is very poor.
-    - Cites Stone 2000; Glenberg, Sanokci, Epstein, and Morris 1987; Eva, Cunnington, Reiter, Keane, and Norman 200; Glenberg 1992
-- SB Ch14: Diagnostic assessment is an ongoing event. It helps the learner to accurately identify their own skill level.
-- SH 29: If you ask learners to assess their own prior knowledge, be sure to know if they are a) just familiar, b) factual, c) conceptual, d) able to apply to various contexts.
-
-**Question**: _Is remediation effective to improving learning outcomes?_
-
-- SB 148-149: Delivering expected prior knowledge in methods that account for novices (graphical presentation) improves performance.
-- SB 154: "Expository organizers" can greatly improve score for unfamiliar learners.
-   - Cites Mayer, Mathias, and Wetzell 2002.
-
-**Question**: _What do we know about knowledge spaces and learning outcomes?_
-
-- No data yet
-
-## Review and Spaced Learning
-
-**Question**: _How effective is activating prior knowledge to learning?_
-
-- SB Ch8: Cites a variety of techniques, nearly all of which produce large effect sizes on learner performance.
-
-**Question**: _What are the most effect strategies to activate prior knowledge?_
-
-- SB 141-148: Offers three techniques: 1) Group discussion of a problem, 2) Pre-assignment questions and 3) a "comparative advance organizer".
-    - For 1, cites Schmidt and Moust 200.
-    - For 2, cites Pressley, Wood, Woloshyn, Martin, King & Menke 1992 and Gurlitt, Renkl, Motes, and Hauser 2006.
-    - For 3, cites Mayer and Wittrock 2006 and Ausubel and Youssef 1963. A "comparative advance organizer" is a presentation that compares prior knowledge with upcoming knowledge. Suggests using a diagram, citing Mayer 1983 and Kloster and Winne 1989.
-- SB 155-156: Avoid activating inappropriate prior knowledge, or "seductive details." Has a strongly adverse impact on learning.
-    - Cites Garner, Gillingham and White 1989, Mayer 2005, Harp and Mayer 1998, and Clark and Mayer 2008.
-
-**Question**: _Is spaced learning effective?_
-
-- No data yet
-
-**Question**: _How and when is spaced learning effective?_
-
-- No data yet
 
 ## Learning Objectives
 
@@ -161,6 +76,9 @@ Key to source legend:
 **Question**: _How many learning objectives should a component contain?_
 
 - No data yet
+
+
+
 
 ## Information
 
@@ -204,6 +122,9 @@ Key to source legend:
 
 **Question**: _Do emotional appeals help or hinder learning?_
 
+
+
+
 ### Information: Analogies and Examples
 
 **Question**: _How can analogies and examples activate prior knowledge?_
@@ -211,6 +132,9 @@ Key to source legend:
 **Question**: _When are worked examples more effective than practice?_
 
 **Question**: _Do learners do better after observing expert practice?_
+
+
+
 
 ### Information: Formats
 
@@ -233,6 +157,18 @@ Key to source legend:
 **Question**: _Are learning agents effective?_
 
 **Question**: _What strategies for learning agents are effective?_
+
+
+
+
+### Information: Neutral point of view
+
+**Question**: _When is a neutral point of view effective for learning?_
+
+**Question**: _What situations require a non-neutral point of view?_
+
+
+
 
 ## Practice
 
@@ -282,6 +218,9 @@ Key to source legend:
 
 **Question**: _Can classical conditioning or instrumental conditioning be used effectively in an online environment?_
 
+
+
+
 ### Practice: Formats
 
 **Question**: _Should the question be presented as text, image, audio, video, or an interactive game or simulation? When?_
@@ -304,6 +243,10 @@ Key to source legend:
 
 **Question**: _When should we assess using interactive games and simulations?_
 
+
+
+
+
 ### Practice: Feedback
 
 **Question**: _How do patterns of error impact course design?_
@@ -320,6 +263,9 @@ Key to source legend:
 
 **Question**: _How many attempts should learners be given?_
 
+
+
+
 ### Practice: Sets
 
 **Question**: _When is a series of questions more effective than single questions?_
@@ -329,6 +275,35 @@ Key to source legend:
 **Question**: _Is asking learner to explain their reasoning for their answers effective? Is it more effective to ask learners to explain the correct answer?_
 
 **Question**: _Are learner predictions effective?_
+
+
+
+
+### Practice: Review and Spaced Learning
+
+**Question**: _How effective is activating prior knowledge to learning?_
+
+- SB Ch8: Cites a variety of techniques, nearly all of which produce large effect sizes on learner performance.
+
+**Question**: _What are the most effect strategies to activate prior knowledge?_
+
+- SB 141-148: Offers three techniques: 1) Group discussion of a problem, 2) Pre-assignment questions and 3) a "comparative advance organizer".
+    - For 1, cites Schmidt and Moust 200.
+    - For 2, cites Pressley, Wood, Woloshyn, Martin, King & Menke 1992 and Gurlitt, Renkl, Motes, and Hauser 2006.
+    - For 3, cites Mayer and Wittrock 2006 and Ausubel and Youssef 1963. A "comparative advance organizer" is a presentation that compares prior knowledge with upcoming knowledge. Suggests using a diagram, citing Mayer 1983 and Kloster and Winne 1989.
+- SB 155-156: Avoid activating inappropriate prior knowledge, or "seductive details." Has a strongly adverse impact on learning.
+    - Cites Garner, Gillingham and White 1989, Mayer 2005, Harp and Mayer 1998, and Clark and Mayer 2008.
+
+**Question**: _Is spaced learning effective?_
+
+- No data yet
+
+**Question**: _How and when is spaced learning effective?_
+
+- No data yet
+
+
+
 
 ## Application
 
@@ -346,6 +321,10 @@ Key to source legend:
 
 **Question**: _Is self assessment effective in project work? What strategies can be used?_
 
+
+
+
+
 ### Application: Individual versus group work
 
 **Question**: _How many group members can be effective for learning?_
@@ -353,6 +332,9 @@ Key to source legend:
 **Question**: _When is group work more effective than individual work? Vice versa?_
 
 **Question**: _How do you ensure all members of a group participate?_
+
+
+
 
 ### Application: Process
 
@@ -368,6 +350,9 @@ Key to source legend:
 
 **Question**: _What strategies are effective for reflection activities?_
 
+
+
+
 ### Application: Peer review, rubrics, and scoring
 
 **Question**: _Is peer review effective?_
@@ -382,19 +367,106 @@ Key to source legend:
 
 **Question**: _Can heuristics be effective? Can self-assessment with heuristics be effective?_
 
+
+
+
 ### Application: Learning by teaching
 
 **Question**: _Will asking learners to contribute information and practice aid in their own learning?_
 
 **Question**: _How effective is learning by teaching?_
 
-## Terminal assessment
+
+
+
+## Modules, Organization, and Integration
+
+**Question**: _How effective are concept maps?_
+
+**Question**: _Does identifying prerequisite knowledge improve learning?_
+
+**Question**: _Does presenting module organization improve learning?_
+
+- SB 154: Site maps can improve learning; hierarchical structures are more helpful to novices than experts.
+   - Cites Shapiro 2005.
+
+**Question**: _Is setting learner expectations effective? What are the best strategies?_
+
+**Question**: _Do learners automatically integrate knowledge?_
+
+**Question**: _How important is integrating knowledge to developing expertise?_
+
+**Question**: _What strategies are effective to integrating knowledge?_
+
+**Question**: _Is compare and contrast effective to knowledge integration? When and how?_
+
+**Question**: _Is learner or program control more effective? When?_
+
+**Question**: _Do choices improve or hinder learning?_
+
+
+
+
+### Modules: Diagnostic assessment and knowledge spaces
+
+**Question**: _How important is prior knowledge to learning?_
+
+- SB Ch5: Prior knowledge determines the working memory limits of the learner.
+    - Cites Chase and Simon, 1973; Miller, 1956; Hamilton, Hockey, and Rejman, 1977; Sweller 2005
+- SB Ch8: Entire chapter is dedicated to prior knowledge activation; see "Review and spaced learning" section.
+    - Cites Dochy Segers and Buehl, 1999: "Prior knowledge has a large influence on student performance, explaining up to 81 percent of the variance in post-test scores."
+- SH Ch1: Entire first chapter is devoted to prior knowledge. 
+    - New knowledge is essentially just an integration with prior knowledge.
+        - Cites Vygotsky, 1978; National Research Council, 2000; Bransford & Johnson, 1972; Resnick, 1983.
+- SL 89-90: "Memory Is Better for Information That Relates to Prior Knowledge".
+    - Cites Bransford & Johnson, 1972 and Bekerian & Baddeley, 1980.
+
+**Question**: _How effective are diagnostic assessments?_
+
+- SE 325-326: Adaptive diagnostic assessments take less than one third the time of traditional diagnostic assessment, and yield very similar results.
+    - Cites Kalyuga 2008. When less is more in cognitive diagnosis: A rapid online method for diagnosing learner task-specific expertise. Journal of Educational Psychology, 100, 603–612.
+- SE 408: Diagnostic assessment when learners lack self-regulation and learners are diverse in their prior knowledge.
+- SH 28: Diagnostic assessment effectively identifies areas of missing or inappropriate prior knowledge. Authors also suggest concept inventory type of questions during diagnostic assessment.
+
+**Question**: _What are the best types of diagnostic assessments?_
+
+- SB 62: Diagnostic assessments can be used to evaluate metacognitive skills. This can help to determine an appropriate level of learner control.
+    - 321-322: Provides an example of this sort of diagnostic assessment.
+   
+**Question**: _How accurate is self-assessment of prior knowledge?_
+
+- SB 318: Several studies suggest self-assessment is very poor.
+    - Cites Stone 2000; Glenberg, Sanokci, Epstein, and Morris 1987; Eva, Cunnington, Reiter, Keane, and Norman 200; Glenberg 1992
+- SB Ch14: Diagnostic assessment is an ongoing event. It helps the learner to accurately identify their own skill level.
+- SH 29: If you ask learners to assess their own prior knowledge, be sure to know if they are a) just familiar, b) factual, c) conceptual, d) able to apply to various contexts.
+
+**Question**: _Is remediation effective to improving learning outcomes?_
+
+- SB 148-149: Delivering expected prior knowledge in methods that account for novices (graphical presentation) improves performance.
+- SB 154: "Expository organizers" can greatly improve score for unfamiliar learners.
+   - Cites Mayer, Mathias, and Wetzell 2002.
+
+**Question**: _What methods can be used to assess learner organizational knowledge?_
+
+- No data yet
+
+**Question**: _What do we know about knowledge spaces and learning outcomes?_
+
+- No data yet
+
+
+
+
+### Modules: Terminal assessment
 
 **Question**: _Is terminal assessment effective at evaluating learning outcomes?_
 
 **Question**: _How does terminal assessment impact learner's desire to complete the module?_
 
 **Question**: _How does terminal assessment impact a student's long-term maintenance of memory?_
+
+
+
 
 ## Community and Discussion
 
@@ -410,7 +482,10 @@ Key to source legend:
 
 **Question**: _Is synchronous or asynchronous communication more effective?_
 
-## Mentoring
+
+
+
+### Community and Discussion: Mentoring
 
 **Question**: _Is mentoring effective for learning outcomes?_
 
@@ -420,7 +495,10 @@ Key to source legend:
 
 **Question**: _When is mentoring not effective?_
 
-## Consensus and validity
+
+
+
+### Community and Discussion: Consensus and validity
 
 **Question**: _Are decisions based on authority, majority-vote, or consensus most effective? What are the advantages and disadvantages of each?_
 
@@ -430,11 +508,8 @@ Key to source legend:
 
 **Question**: _How does consensus-based decision making impact information validity and accuracy?_
 
-## Neutral point of view
 
-**Question**: _When is a neutral point of view effective for learning?_
 
-**Question**: _What situations require a non-neutral point of view?_
 
 ## Analytics
 
@@ -445,5 +520,3 @@ Key to source legend:
 **Question**: _What methods can be used to determine learning outcomes of projects?_
 
 **Question**: _How do we know when a unit is effective or needs work?_
-
-**Question**: _What methods can be used to assess learner organizational knowledge?_
