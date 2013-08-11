@@ -33,7 +33,7 @@
     - Put verbs in params
     - See ember.js models too
 - **Test suites**
-    - Javascript: CasperJS, Mocha/QUnit where needed, JSHint
+    - Javascript: [Cucumber.js](https://github.com/cucumber/cucumber-js), CasperJS, Mocha/QUnit where needed, JSHint
     - Python: unittest, Behave, pep8
 - **Transactional email** - Mandrill or Amazon SES
 - **UIs**
