@@ -1,21 +1,21 @@
 ## Infrastructure
-- **Server**: Chef/Vagrant (easy to build local dev, consistency, scalability)
-    - **CDN**: CloudFlare
+- **Server**: [Chef](https://github.com/opscode/chef) with [Vagrant](http://www.vagrantup.com/)
+    - **CDN**: [CloudFlare](https://www.cloudflare.com/)
         - Only the Core runs on a web-server, rest are just static to end users
     - Deployment
     - Local development
         - Development test data
-- **Language**: Python 2.7
-- **Web framework**: Flask
-- **User & Content Database**: PostgreSQL
-- **Memory, ORM caching**: Redis
-- **Search**: Redis autocomplete, then ElasticSearch
-- **Primary ORM**: SQLAlchemy (+Inhouse simplification of SQLAlchemy DataMapper?)
-- **Documentation**: Github Wiki, Sphinx for API
-    - **Versioning**: SemVer
+- **Language**: [Python 2.7](http://docs.python.org/2.7/)
+- **Web framework**: [Flask](http://flask.pocoo.org/)
+- **User & Content Database**: [PostgreSQL](http://www.postgresql.org/docs/9.1/interactive/index.html)
+- **Memory, ORM caching**: [Redis](http://redis.io/documentation)
+- **Search**: Redis autocomplete, then [ElasticSearch](https://github.com/elasticsearch/elasticsearch)
+- **Primary ORM**: [SQLAlchemy](http://www.sqlalchemy.org/) with [Flask-SQLAlchemy](http://pythonhosted.org/Flask-SQLAlchemy/)
+- **Documentation**: Github Wiki, [Sphinx](http://sphinx-doc.org/) for API
+    - **Versioning**: [SemVer](http://semver.org/)
 - **Version control**: GitHub
-- **Machine learning**: NumPy + SciPy + Scikit-Learn (To start)
-- **Continuous integration**: TravisCI
+- **Machine learning**: [NumPy](http://www.numpy.org/) + [SciPy](http://www.scipy.org/) + [Scikit-Learn](http://scikit-learn.org/stable/)
+- **Continuous integration**: [TravisCI](https://travis-ci.org/)
 - **Blogging**: Wordpress.com
 - **Feedback**: Github Issues, StackOverflow, UserVoice
 - **Media page**: Totemapp
