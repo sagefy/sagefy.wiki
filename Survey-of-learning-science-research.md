@@ -42,6 +42,10 @@ Key to source legend:
 * * *
 
 
+**Question**: _Is learning in person or online more effective?_
+
+- SE 12-15: Despite decades promises of improvements over classroom teaching, and decades of resistance to new media, learning outcomes are roughly the same regardless of the medium. Instructional strategies are far greater predictors of learning outcomes.
+    - Cites Hall and Cushing 1947, Clark 1994, Dillon & Gabbard 1998, Bernard et al. 2004, Tallent-Runnels, Thomas, Lan, Cooper, Ahern, Shaw and Liu 2006.
 
 
 ## Learning Objectives
@@ -50,6 +54,7 @@ Key to source legend:
 
 - SH 244-245: Learning objectives should be 1) framed from the student's perspective, 2) be broken down into smaller tasks based on specific cognitive processes, 3) use verbs from Bloom's Taxonomy, and 4) be measurable.
     - References Anderson & Krathwohl, 2001
+- SE 20-21: Indicates three types of learning objectives: 1) inform, 2) perform a procedure (near-transfer) and 3) perform strategic tasks (far transfer).
 
 **Question**: _Does organizing a course around learning objective aid in learning?_
 
@@ -162,6 +167,8 @@ Key to source legend:
 
 - Learning styles is a theory that breaks up learners by format, such as visual, auditory, and kinetic.
 - According to [The Myth of Learning Styles](http://elearningindustry.com/the-myth-of-learning-styles), learning styles are not a strong predictor of learning outcomes.
+- SE 15-16: Learning styles do not signficantly impact learning outcomes.
+    - Clark 2012, Pashler, Bain, Bottage, Graesser, Koedinger, McDaniel and Metclafe 2007.
 
 
 
@@ -178,6 +185,8 @@ Key to source legend:
 ## Practice
 
 **Question**: _Can humans learn effectively just by observing?_
+
+- SE 22: Cites three learning "architectures": receptive, directive, and guided discovery.
 
 **Question**: _How important is practice to effective learning? How much practice is effective?_
 
