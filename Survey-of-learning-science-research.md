@@ -42,6 +42,10 @@ Key to source legend:
 * * *
 
 
+**Question**: _What is learning?_
+
+- SE 32: Defines learning as "a change in the learner's knowledge due to experience", defines instruction as  "manipulation of the learner's experiences to foster learning".
+
 **Question**: _Is learning in person or online more effective?_
 
 - SE 12-15: Despite decades promises of improvements over classroom teaching, and decades of resistance to new media, learning outcomes are roughly the same regardless of the medium. Instructional strategies are far greater predictors of learning outcomes.
@@ -187,6 +191,7 @@ Key to source legend:
 **Question**: _Can humans learn effectively just by observing?_
 
 - SE 22: Cites three learning "architectures": receptive, directive, and guided discovery.
+- SE 34: States that while each architecture is needed at different points in time, all three perspectives are required for expertise. (Hence, information, practice, integration, and application.)
 
 **Question**: _How important is practice to effective learning? How much practice is effective?_
 
