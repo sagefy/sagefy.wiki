@@ -50,6 +50,17 @@ Key to source legend:
 
 - SE 12-15: Despite decades promises of improvements over classroom teaching, and decades of resistance to new media, learning outcomes are roughly the same regardless of the medium. Instructional strategies are far greater predictors of learning outcomes.
     - Cites Hall and Cushing 1947, Clark 1994, Dillon & Gabbard 1998, Bernard et al. 2004, Tallent-Runnels, Thomas, Lan, Cooper, Ahern, Shaw and Liu 2006.
+SB 9: Expertise requires extensive practice, often more than 10 years. However, expertise training can be sped up using training simulation to less than 1/5 the time.
+    - Cites Ericsson 2006 and Cites Gott & Lesgold 2000.
+SB 18: There  are no significant differences between learning based on format.
+    - Cites Hall & Cushing, 1947, Bernard, Abrami, Lou, Borokhovski, Wade, Wozney, Wallet, Fishet, & Huang 2004, Tallent-Runnels, Thomas, Lan, Cooper, Ahren, Shaw, and Liu 2006.
+
+**Question**: _What teaching strategies exist? What are the advantages and disadvantages?_
+
+SB 21-23: Describes three views of learning: 1) absorptive, 2) behavioral, and 3) constructive. Most courses orient towards the absorptive view due to contraints and ease of development. Constructive-based courses are the least common. The three views support four "architectures": receptive, directive, guided discovery, and exploratory.
+    - Cites Mayer 2001
+
+
 
 
 ## Learning Objectives
@@ -97,6 +108,9 @@ Key to source legend:
 
 **Question**: _Is it effective to focus student attention?_
 
+SB 10: Expertise is domain specific and narrow; built on concrete and specific memory.
+    - Cites Simon & Gilmartin, 1973.
+
 **Question**: _How can learner's know what information to value or specifically target?_
 
 **Question**: _When is focusing student attention during presentation effective?_
@@ -130,6 +144,11 @@ Key to source legend:
 **Question**: _What are the limitations of working memory?_
 
 **Question**: _Do emotional appeals help or hinder learning?_
+
+**Question**: _Can expertise in the subject hinder teaching?_
+
+SB 12: Experts can be very biased in favor of their expertise, even when unwarranted.
+    - Cites Chi 2006, Uhalde and Strohl 2006.
 
 
 
@@ -218,6 +237,9 @@ Key to source legend:
 **Question**: _Is it more effective to try to cover all material equally, or target areas of weakness during practice?_
 
 **Question**: _What types of practice lead to far-transfer and expertise development?_
+
+SB 11: Expertise requires highly deliberate practice, focusing on areas of weaknesses instead of pure repetition.
+    - Cites Ericsson 2006.
 
 **Question**: _What strategies are effective for boosting student confidence?_
 
@@ -327,6 +349,9 @@ Key to source legend:
 ## Application
 
 **Question**: _Do real world tasks promote learning?_
+
+SB 13: There is both routine expertise and adaptive expertise. Adaptive expertise can be applied to multiple contexts.
+    - Cites Neitfeld, Finney, Schraw, & McCrudden 2007.
 
 **Question**: _How can projects be made relevant to the learner?_
 
