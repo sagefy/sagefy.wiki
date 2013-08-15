@@ -57,7 +57,7 @@ SB 18: There  are no significant differences between learning based on format.
 
 **Question**: _What teaching strategies exist? What are the advantages and disadvantages?_
 
-SB 21-23: Describes three views of learning: 1) absorptive, 2) behavioral, and 3) constructive. Most courses orient towards the absorptive view due to contraints and ease of development. Constructive-based courses are the least common. The three views support four "architectures": receptive, directive, guided discovery, and exploratory.
+- SB 21-23: Describes three views of learning: 1) absorptive, 2) behavioral, and 3) constructive. Most courses orient towards the absorptive view due to contraints and ease of development. Constructive-based courses are the least common. The three views support four "architectures": receptive, directive, guided discovery, and exploratory.
     - Cites Mayer 2001
 
 
@@ -108,7 +108,7 @@ SB 21-23: Describes three views of learning: 1) absorptive, 2) behavioral, and 3
 
 **Question**: _Is it effective to focus student attention?_
 
-SB 10: Expertise is domain specific and narrow; built on concrete and specific memory.
+- SB 10: Expertise is domain specific and narrow; built on concrete and specific memory.
     - Cites Simon & Gilmartin, 1973.
 
 **Question**: _How can learner's know what information to value or specifically target?_
@@ -147,7 +147,7 @@ SB 10: Expertise is domain specific and narrow; built on concrete and specific m
 
 **Question**: _Can expertise in the subject hinder teaching?_
 
-SB 12: Experts can be very biased in favor of their expertise, even when unwarranted.
+- SB 12: Experts can be very biased in favor of their expertise, even when unwarranted.
     - Cites Chi 2006, Uhalde and Strohl 2006.
 
 
@@ -238,7 +238,7 @@ SB 12: Experts can be very biased in favor of their expertise, even when unwarra
 
 **Question**: _What types of practice lead to far-transfer and expertise development?_
 
-SB 11: Expertise requires highly deliberate practice, focusing on areas of weaknesses instead of pure repetition.
+- SB 11: Expertise requires highly deliberate practice, focusing on areas of weaknesses instead of pure repetition.
     - Cites Ericsson 2006.
 
 **Question**: _What strategies are effective for boosting student confidence?_
@@ -350,7 +350,7 @@ SB 11: Expertise requires highly deliberate practice, focusing on areas of weakn
 
 **Question**: _Do real world tasks promote learning?_
 
-SB 13: There is both routine expertise and adaptive expertise. Adaptive expertise can be applied to multiple contexts.
+- SB 13: There is both routine expertise and adaptive expertise. Adaptive expertise can be applied to multiple contexts.
     - Cites Neitfeld, Finney, Schraw, & McCrudden 2007.
 
 **Question**: _How can projects be made relevant to the learner?_
