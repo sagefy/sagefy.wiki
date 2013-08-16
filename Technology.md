@@ -16,17 +16,17 @@
 - **Version control**: GitHub
 - **Machine learning**: [NumPy](http://www.numpy.org/) + [SciPy](http://www.scipy.org/) + [Scikit-Learn](http://scikit-learn.org/stable/)
 - **Continuous integration**: [TravisCI](https://travis-ci.org/)
-- **Blogging**: Wordpress.com
-- **Feedback**: Github Issues, StackOverflow, UserVoice
-- **Media page**: Totemapp
+- **Blogging**: [Wordpress.com](http://wordpress.com)
+- **Feedback**: Github Issues, [StackOverflow](http://stackoverflow.com), [UserVoice](http://uservoice.com)
+- **Media page**: [Totemapp](http://totemapp.com)
 - **Social**: Twitter, Facebook, Google+, Github, Wordpress
 - **Analytics**: Google Analytics, in-house
 - **Email accounts**: Google Apps
 - **Cloud storage**: Google Drive, Dropbox
-- **Authentication & Authorization**: Traditional Login + OAuth2.0
-- **Events, messaging, queues**: Celery, RabbitMQ, Reddis
-- **Database admin** - Flask admin
-- **Package management** - pip, npm, bower
+- **Authentication & Authorization**: Traditional Login + [OAuth2.0](http://oauth.net/2/)
+- **Events, messaging, queues**: [Celery](http://www.celeryproject.org/), [RabbitMQ](http://www.rabbitmq.com/), Redis
+- **Database admin** - [Flask admin](https://github.com/mrjoes/flask-admin/)
+- **Package management** - pip, npm, [bower](http://bower.io/)
 - **Interface Formatting**
     - Try to match the [Google JSON Styleguide](http://google-styleguide.googlecode.com/svn/trunk/jsoncstyleguide.xml)
     - IE < 10 has issues with subdomains & methods other than GET and POST
@@ -37,7 +37,7 @@
     - Python: unittest, Behave, pep8
 - **Transactional email** - Mandrill or Amazon SES
 - **UIs**
-    - Style compiler - Sass and Compass
+    - Style compiler - Stylus
     - Style framework, boilerplate - Custom, based on TWBootstrap, HTML5 B, and Foundation
     - JS frameworks - Coffeescript, jQuery, Ember.js (or Backbone.js), Require.js, Modernizr
     - JS utilities - Select2, Moment, Uglify, Intro.js
