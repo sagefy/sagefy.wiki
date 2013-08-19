@@ -41,6 +41,87 @@ Key to source legend:
 
 * * *
 
+#### To organize:
+
+SH 3: Learning is a process that leads to change, a result of experience. Learning is not done to students, but something students to do themselves.
+    - Cites Mayer 2002
+
+SH 15: "Students must connect what they learn to what they already know, interpreting incoming information, and even sensory perception, through the lens of their existing knowledge, beliefs, and assumptions"
+    - Cites Vygotsky, 1978; National Research Council, 2000; Bransford & Johnson, 1972; Resnick, 1983
+
+SH 16: Activated prior knowledge greatly improves recall, by nearly double. In particular elaborative interrogation, asking a series of "why" questions, has a great impact.
+    - Cites Morris et al 1981; Kole and Healy 2007; Woloshyn, Paivio, & Pressley 1994
+
+SH 16: Suggesting prior knowledge to apply to a problem improves performance dramatically
+    - Cites Bransford and Johnson 1972, Dooling and Lachman 1971
+
+SH 17: Asking students to recall knowledge from previous courses improve integration of knowledge
+    - Cites Peeck, Van Den Bosch and Kruepeling 1982; Garfield, Del Mas, and Chance 2007
+
+SH 17: Inaccurate prior knowledge can severly hinder learning
+    - Cites Alvermann, Smith, & Readance 1985
+
+SH 18: Declarative knowledge (what), and procedural knowledge (how) are very different, and often assumed to be the same. Often learners confident in declarative knowledge will assume procedural knowledge they don't have.
+    - Cites Clement 1982
+
+SH 19: Learners often perform procedures without understanding the ideas behind them
+    - Cites Berry & Broadbent, 1988; Reber & Kotovsky, 1997; Sun, Merrill, & Peterson, 2001
+
+SH 20: Inappropriate prior knowledge can adversely impact a student's ability to integrate new knowledge
+    - Cites Del Mas & Liu, 2007; Kaplan, Fisher, & Rogness, 2009; Spiro et al., 1989; Bartlett, 1932; Thonis, 1981
+
+SH 21-22: Cultural knowledge can lead to misunderstanding factual knowledge
+    - Cites Ahmed, 1993; El Guindi, 1999; Wikan, 1982
+
+SH 22: Learners should be taught explicitly the "conditions and context" of information presented to avoid hindering learning. Existing prior knowledge should be activated and then categorized to avoid misapplication.
+    - Cites Schwartz et al., 1999; Spiro et al., 1989; Minstrell, 1989, 1992
+
+SH 23: Learners will discard and resist information that conflicts with information they think is true.
+    - Cites Dunbar, Fugelsang, & Stein, 2007; Chinn & Malhotra, 2002; Brewer & Lambert, 2000; Fiske & Taylor, 1991; Alvermann, Smith, & Readance, 1985
+
+SH 24: Learners can update their inaccurate prior knowledge when presented with "explanations and evidence"
+    - Cites Sinatra, & Reynolds, 2007; Guzetti, Snyder, Glass, & Gamas, 1993; Chi, 2008; Chi & Roscoe, 2002
+
+SH 24-25: Wrong concepts and models are particularly difficult to overcome, such as those based on stereotypes and experiential knowledge.
+    - Cites Brown, 1983; Kaiser, McCloskey, & Proffitt, 1986; McCloskey, 1983; Taylor & Kowalski, 2004
+
+SH 25: Wrong concepts and models are difficult to overcome because we are drawn to simplification and categorization.
+    - Cites Allport, 1954; Brewer, 1988; Fiske & Taylor, 1991
+
+SH 25: Overcoming wrong concepts and models takes a great deal of persistance. It will not appear immediately in performance results.
+    - Cites Ram, Nersessian, & Keil, 1997; Gardner & Dalsing, 1986; Gutman, 1979; Confrey, 1990; McCloskey, Caramazza, and Green 1980; McCloskey, Caramazza, and Green
+
+SH 26: Learners can be motivated to suppress incorrect models. Particularly removing time sensitivity and distractions can help learners to suppress incorrect models.
+    - Cites Monteith & Mark, 2005; Monteith, Sherman, & Devine, 1998; Finucane et al., 2000; Kahnemann & Frederick, 2002
+
+SH 26: Another way to overcome wrong concepts and models is to use the "bridging" strategy, using other existing prior knowledge to combat the incorrect prior knowledge.
+    - Cites Brown, 1992; Brown & Clement, 1989; Clement, 1993
+
+SH 28: Diagnostic assessment can help to channel and activate existing prior knowledge, find areas of weaknesses, and to identity inappropriate and inaccurate existing knowledge.
+
+SH 29: In diagnostic assessment, ask students if they are a) familiar, b) know the facts, c) can explain it, and d) can apply the information.
+
+SH 30: A concept map strategy can speed up diagnostic assessment by helping to identify missing and misconnected knowledge.
+
+SH 31: Looking for patterns of errors in what student's do can help to identify inappropriate and inaccurate prior knowledge.
+
+SH 31: Beginning lessons with activation of prior knowledge, and explicitly linking old information to new information, can greatly improve a learner's ability to integration new information.
+
+SH 33: Analogies and examples can strongly connect existing prior knowledge to new information.
+
+SH 33: Asking a learner to predict the outcome of a new context based on their existing prior knowledge can improve recall of the new information.
+
+SH 34: Identifying required prior knowledge and remediating where appropriate can greatly improve performance. This required knowledge may include conceptual, procedural, and application knowledge in addition to factual knowledge.
+
+SH 35: When there is a pattern of misapplication of prior knowledge, start by showing where and where not the prior knowlege applies. Heuristics are an excellent tool for this problem.
+
+SH 36: Explicitly show discipline-specific conventions. Conventions from other disiplines can interfere with the recall of new information.
+
+SH 37: Asking students to predict based on their inaccurate prior knowledge and then testing the results can help to more quickly overcome the inaccurate prior knowledge. Ask learners to justify the reasoning.
+
+
+
+* * *
 
 **Question**: _What is learning?_
 
