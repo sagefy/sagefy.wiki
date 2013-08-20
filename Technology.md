@@ -33,9 +33,9 @@
     - Put verbs in params
     - See ember.js models too
 - **Test suites**
-    - Javascript: [Cucumber.js](https://github.com/cucumber/cucumber-js), CasperJS, Mocha/QUnit where needed, JSHint
-    - Python: unittest, Behave, pep8
-- **Transactional email** - Mandrill or Amazon SES
+    - Javascript: [Cucumber.js](https://github.com/cucumber/cucumber-js), [CasperJS](http://casperjs.org/), [Jasmine](http://pivotal.github.io/jasmine/)/[Mocha](http://visionmedia.github.io/mocha/)/[QUnit](http://qunitjs.com/) where needed, [JSHint](http://www.jshint.com/), [PhantomCSS](https://github.com/Huddle/PhantomCSS)
+    - Python: [unittest](http://docs.python.org/2/library/unittest.html), [Behave](http://pythonhosted.org/behave/), [pep8](http://www.python.org/dev/peps/pep-0008/)
+- **Transactional email** - [Mandrill](http://mandrill.com/) or [Amazon SES](http://aws.amazon.com/ses/)
 - **UIs**
     - Style compiler - Stylus
     - Style framework, boilerplate - Custom, based on TWBootstrap, HTML5 B, and Foundation
