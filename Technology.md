@@ -30,32 +30,32 @@
 - **Interface Formatting**
     - Try to match the [Google JSON Styleguide](http://google-styleguide.googlecode.com/svn/trunk/jsoncstyleguide.xml)
     - IE < 10 has issues with subdomains & methods other than GET and POST
-    - Put verbs in params
-    - See ember.js models too
+    - Put verbs in params: `_method`
+    - See [ember.js](http://emberjs.com/guides/models/the-rest-adapter/) models too
 - **Test suites**
     - Javascript: [Cucumber.js](https://github.com/cucumber/cucumber-js), [CasperJS](http://casperjs.org/), [Jasmine](http://pivotal.github.io/jasmine/)/[Mocha](http://visionmedia.github.io/mocha/)/[QUnit](http://qunitjs.com/) where needed, [JSHint](http://www.jshint.com/), [PhantomCSS](https://github.com/Huddle/PhantomCSS)
     - Python: [unittest](http://docs.python.org/2/library/unittest.html), [Behave](http://pythonhosted.org/behave/), [pep8](http://www.python.org/dev/peps/pep-0008/)
 - **Transactional email** - [Mandrill](http://mandrill.com/) or [Amazon SES](http://aws.amazon.com/ses/)
 - **UIs**
-    - Style compiler - Stylus
-    - Style framework, boilerplate - Custom, based on TWBootstrap, HTML5 B, and Foundation
-    - JS frameworks - Coffeescript, jQuery, Ember.js (or Backbone.js), Require.js, Modernizr
-    - JS utilities - Select2, Moment, Uglify, Intro.js
-    - JS data visualization - D3.js
+    - Style compiler - [Stylus](http://learnboost.github.io/stylus/)
+    - Style framework, boilerplate - Custom, based on [TWBootstrap](http://getbootstrap.com/), [HTML5 B](http://html5boilerplate.com/), and [Foundation](http://foundation.zurb.com/)
+    - JS frameworks - [Coffeescript](http://coffeescript.org/), [jQuery](http://jquery.com/), [Ember.js](http://emberjs.com/) or [Backbone.js](http://backbonejs.org/), [Require.js](http://requirejs.org/), [Modernizr](http://modernizr.com/)
+    - JS utilities - [Select2](http://ivaynberg.github.io/select2/), [Moment](http://momentjs.com/), [Uglify](https://github.com/mishoo/UglifyJS), [Intro.js](http://usablica.github.io/intro.js/)
+    - JS data visualization - [D3.js](http://d3js.org/)
     - JS boilerplate - Custom built
-    - JS templates - Handlebars
-    - Compilation - Grunt/Bower
-    - Search engine access - Node seo server
-- **Monitoring** - Pingdom, New Relic (Free)
+    - JS templates - [Handlebars](http://handlebarsjs.com/)
+    - Compilation - [Grunt](http://gruntjs.com/) & [Bower](http://sindresorhus.com/bower-components/)
+    - Search engine access - [Node seo server](https://npmjs.org/package/seoserver)
+- **Monitoring** - [Pingdom](https://www.pingdom.com/), [New Relic](http://newrelic.com/) (Free)
 - _hold_ User research tools
     - Split test
     - Accessibility
-    - Card sort
+    - [Card sort](http://conceptcodify.com)
     - Prototype testing
-    - Heatmap
+    - [Heatmap](http://www.crazyegg.com/)
     - Mobile testing
     - Remote usability
-    - Surveying
+    - [Surveying](http://surveymonkey.com)
     - Web Analytics - Google Analytics
     - Wireframes & diagrams
 - _hold_ Analytics Databases (Mongo? PostgreSQL? Hadoop? Neo4J? Riak?)
