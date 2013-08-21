@@ -13,20 +13,20 @@
 - **Primary ORM**: [SQLAlchemy](http://www.sqlalchemy.org/) with [Flask-SQLAlchemy](http://pythonhosted.org/Flask-SQLAlchemy/)
 - **Documentation**: Github Wiki, [Sphinx](http://sphinx-doc.org/) for API
     - **Versioning**: [SemVer](http://semver.org/)
-- **Version control**: GitHub
+- **Version control**: [GitHub](http://github.com/)
 - **Machine learning**: [NumPy](http://www.numpy.org/) + [SciPy](http://www.scipy.org/) + [Scikit-Learn](http://scikit-learn.org/stable/)
 - **Continuous integration**: [TravisCI](https://travis-ci.org/)
 - **Blogging**: [Wordpress.com](http://wordpress.com)
 - **Feedback**: Github Issues, [StackOverflow](http://stackoverflow.com), [UserVoice](http://uservoice.com)
 - **Media page**: [Totemapp](http://totemapp.com)
-- **Social**: Twitter, Facebook, Google+, Github, Wordpress
-- **Analytics**: Google Analytics, in-house
-- **Email accounts**: Google Apps
-- **Cloud storage**: Google Drive, Dropbox
+- **Social**: [Twitter](http://twitter.com/descovrirorg), [Facebook](https://www.facebook.com/descovrir), [Google+](https://plus.google.com/102422704401628739470/posts), Github, [Wordpress](http://descovrirorg.wordpress.com/)
+- **Analytics**: [Google Analytics](http://google.com/analytics) & in-house
+- **Email accounts**: [Google Apps](http://apps.google.com)
+- **Cloud storage**: [Google Drive](http://drive.google.com), [Dropbox](http://dropbox.com)
 - **Authentication & Authorization**: Traditional Login + [OAuth2.0](http://oauth.net/2/)
 - **Events, messaging, queues**: [Celery](http://www.celeryproject.org/), [RabbitMQ](http://www.rabbitmq.com/), Redis
 - **Database admin** - [Flask admin](https://github.com/mrjoes/flask-admin/)
-- **Package management** - pip, npm, [bower](http://bower.io/)
+- **Package management** - [pip](https://pypi.python.org/pypi/pip), [npm](https://npmjs.org/), [bower](http://bower.io/)
 - **Interface Formatting**
     - Try to match the [Google JSON Styleguide](http://google-styleguide.googlecode.com/svn/trunk/jsoncstyleguide.xml)
     - IE < 10 has issues with subdomains & methods other than GET and POST
