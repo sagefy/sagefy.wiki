@@ -187,6 +187,36 @@ Key to source legend:
 
 - SB 52-53: What's stored in long-term memory will greatly impact the amount of information that can reside in working memory at one time. There are two major types of long-term memories: declarative (factual) and procedural (how). The ways these types of memories are connected, or schemas, have a profound impact on being able to use in working memory. Transfer from working memory to long-term memory is the goal of transfer, and several strategies exist to promote transfer.
 
+- SE 52: The three main questions to ask about learning research are a) what works? b) when does it work? and c) how does it work?
+
+- SE 57: The most common reasons for a null hypothesis in learning research are 1) ineffective treatment, 2) inadequate sample size, 3) insensitive measure, 4) inadequate treatment implementation, 5) insensitivity to learners, and 6) confounding variables.
+
+- SE 60: Look for study that are 95% statistically significant and have a greater effect size than 0.5.
+
+- SE 67: Include both words and graphics.
+    - Cites Halpern, Graesser, & Hackel, 2007; Pashler, Bain, Bottage, Graesser, Koedinger, McDaniel, & Metcalfe, 2007
+
+- SE 71-74: Use graphics that support learning. Clark describes six types of graphics in learning environments: 1) decorative, 2) representational, 3) relational, 4) organizational, 5) transformational, and 6) interpretive. She recommends limiting decorative and representational graphics, and instead using relational, organizational, transformational, and intepretive graphics.
+
+- SE 74-77: There are five types of graphics contents: a) fact, b) concept, c) process, d) procedure, and e) principle.
+
+- SE 77: Graphics can serve as "topic organizers", essentially acting as a way of showing the relationship between learning objectives.
+
+- SE 78: Graphics can serve as lesson interfaces, such as in simulation environments. (Think Myst)
+
+- SE 79-82: Graphics with narration usually outperforms narration alone. States this is perhaps the most significant principle of e-learning.
+    - Cites Mayer, 1989b; Mayer & Anderson, 1991, 1992; Mayer, Bove, Bryman, Mars, & Tapangco, 1996; Mayer & Gallini, 1990; Moreno & Mayer, 1999b, 2002b; Halpern, Graesser, and Hakel 2007; Institute of Education Sciences 2007; McCrudden, Schraw, & Lehman, 2009; McCrudden, Schraw, Lehman, & Poliquin, 2007; Moreno & Ortegano-Layne, 2008
+
+- SE 81: Simple, line-based drawings tend to produce better learning outcomes than complex or details graphics. The details can increase cognitive load.
+
+- SE 83: Graphics with narration words better for novices, more familiar learners don't need graphics quite as much.
+    - Cites Mayer and Gallini (1990); Ollerenshaw, Aidman, and Kidd (1997); Kalyuga, Chandler, & Sweller, 1998, 2000; Mayer & Gallini, 1990; Ollerenshaw, Aidman, & Kidd, 1997; Kalyuga, 2005; Kalyuga, Ayres, Chandler, & Sweller 2003
+
+- SE 84-85: A series of static frames is more effective in most cases than true animations. Animations require more cognitive load to process, and take away learner control. Static frames provide learner control of pacing, and have lower cognitive load. There are exceptions.
+    - Cites Betrancourt, 2005; Hegarty, Kriz, & Cate, 2003; Mayer, Hegarty, Mayer, & Campbell, 2005; Tversky, Morrison, & Betrancourt, 2002
+
+- SE 86: While most content is better presented as a series of static frames, motor skills (hands-on) are often better trained by animations.
+    - Cites ChanLin, 1998; Wong, Marcus, Ayres, Smith, Cooper, Paas, & Sweller, 2009; Ayres, Marcus, Chan, & Qian, 2009
 
 * * *
 
