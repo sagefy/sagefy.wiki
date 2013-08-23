@@ -218,6 +218,33 @@ Key to source legend:
 - SE 86: While most content is better presented as a series of static frames, motor skills (hands-on) are often better trained by animations.
     - Cites ChanLin, 1998; Wong, Marcus, Ayres, Smith, Cooper, Paas, & Sweller, 2009; Ayres, Marcus, Chan, & Qian, 2009
 
+- SE 93-95: Embed words next to relevant parts of the graphics. Avoid separating text and graphics both between screens and within screens. When necessary, tooltips and hovers are preferable to separated graphics. Do not use legends.
+    - Cites (on 106) Mayer, 1989b; Mayer, Steinhoff, Bower, & Mars, 1995; Moreno & Mayer, 1999a; (on 107) Chandler & Sweller, 1991; Paas & Van Merrienboer, 1994; Sweller & Chandler, 1994; Sweller, Chandler, Tierney, & Cooper, 1990; Pociask & Morrison, 2008; Florax & Ploetzner, 2010; Erhel and Jamet (2006); Ginns (2006); (on 108) Hegarty, Carpenter, & Just, 1996; Schmidt-Weigand, Kohnert, & Glowalla, 2010
+
+- SE 96: Avoid separating text and graphics on screens with scrollbars. Try to let the user see both at the same time by embedding text, or use side-by-side text and images. This applies more to novies
+    - Cites (on 108) Holsanova, Holmberg, & Holmqvist, 2009; Mayer, Steinhoff, Bower, & Mars, 1995
+
+- SE 97-98: Keep feedback together with both the question and the responses. Explain the correct answer rather than simply stating which answer is correct.
+
+- SE 99: Avoid using external links, prefer embedding external content or having external content come up in a small window that can be moved around.
+
+- SE 99: Keep the directions and the exercise together. Do not separate them into two different screens.
+
+- SE 99-100: Don't put caption text below images. Embed text or put it to the side.
+
+- SE 101: Avoid animations while the learner is reading. Allow the learner to play the animation on command.
+
+- SE 102: Keep the narration and graphics that correspond with the narration in sync and on screen/in audio at the same time.
+    - Cites (on 109) Mayer & Anderson, 1991, 1992; Mayer, Moreno, Boire, & Vagge, 1999; Mayer & Sims, 1994; Baggett 1984; Baggett and Ehrenfeucht 1983; Ginns 2006
+
+- SE 109: Keeping the audio and images in sync is broken when the presentation is long and students can't control the pacing.
+    - Cites Mayer, Moreno, Boire, & Vagge, 1999; Micas & Berry, 2000
+
+- SE Ch6 : Narrate text (audio only) rather than presenting text on screen whenever possible. Learners have two channels, auditory and visual, to receive information, and two methods of processing, verbal and spatial. Narration with simple graphics and symbols utilizes both channels and methods efficiently. This applies more to novice learners.
+    - Cites Craig, Gholson, & Driscoll, 2002; Mayer, Dow, & Mayer, 2003; Mayer & Moreno, 1998; Moreno & Mayer, 1999a; Moreno, Mayer, Spires, & Lester, 2001; Moreno & Mayer 2002b; O’Neil, Mayer, Herl, Niemi, Olin, & Thurman, 2000; Harskamp, Mayer, & Suhre, 2007; Schmidt-Weigand, Kohnert, & Glowalla, 2010a, 2010b; Seufert, Schutze, & Brunken, 2009; Ginns 2005
+
+- SE 120-121: Do not narrate exercise instructions. Present them as text so the learner can reference them.
+
 * * *
 
 **Question**: _What is learning?_
