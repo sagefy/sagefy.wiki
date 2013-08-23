@@ -245,6 +245,70 @@ Key to source legend:
 
 - SE 120-121: Do not narrate exercise instructions. Present them as text so the learner can reference them.
 
+- SB 68: Working memory serves to 1) defining goals, 2) planning, and 3) monitoring.
+
+- SB 69-70: Working memory stores information very temporarily. More than 50% is lost in 3 second of alternative activity.
+    - Cites Peterson & Peterson, 1959
+
+- SB 71-72: Experts have developed schemas in long-term memory, and therefore are able to process more information in their (same) working memory.
+    - Cites Chase and Simon, 1973; Miller, 1956; Simon & Gilmartin, 1973
+
+- SB 74: Seven +- two from the Miller study has since been corrected, moreso to two to four elements.
+    - Cites Miller, 1956 and Sweller, 2005
+
+- SB 75: Experts often overload learners who do not have developed schemas, and therefore the difference in working memory capacity is greater.
+
+- SB 75-77: When working memory is overloaded, the rate of processing new information declines dramatically.
+    - Cites Hamilton and others 1977
+
+- SB 77: Automaticity, or automated response, occurs when schemas are highly developed; this bypasses working memory. The price is that experts are no longer able to explain these processes because they are not in working memory.
+    - Cites Chao & Salvendy, 1994; Feldon 2007
+
+- SB 79-80 : Working memory has both visual and auditory components as well as an executive component. Elderly and disabled people are less able to use both at the same time.
+    - Cites Baddeley & Logie, 1999
+
+- SB 85: "Instructional designs that ignore working memory limitations are likely to be random in their effectiveness." - John Sweller, "Implications of Cognitive Load Theory,” 2005
+
+- SB 86-87: The four factors that determine cognitive load are a) complexity, b) prior knowledge, c) presentation rate and control, and d) instructional modes and methods.
+
+- SB 89-90: Aids, or small notes or reference cards, can help to manage cognitive load.
+
+- SB 90-91: When a reference is necessary to complete a task, train using the reference to help reduce cognitive load.
+
+- SB 92: Embed instructional aids and reference into the user interface early on.
+
+- SB 93: The best way to build automaticity is by drill and practice.
+
+- SB 94: To manage cogitive load, minimize the content. Write concisely. Omit details.
+    - Cites Mayer, Bove, Bryman, Mars, and Tapangco (1996); Clark and Mayer, 2008; Mayer and Jackson (2005)
+
+- SB 95-96: To reduce cognitive load, remove sound effects and all background music.
+    - Cites Moreno & Mayer, 2000; Gibbons, 2007; Kenz and Hugge (2002); Gilroy (2001)
+
+- SB 97: To reduce cognitive load, remove seductive details and tangential stories.
+    - Cites Mayer (2005)
+
+- SB 97-98: To reduce cognitive load, do not duplicate content between modes (audio and visual). Either have text or narration, not both.
+    - Cites Clark & Mayer, 2008
+
+- SB 98-99: To reduce cognitive load, minimize the use of animations. A series of static frames where the user has control of pacing is often produces better outcomes.
+    - Cites Mayer, Hegarty, Mayer, and Campbell (2005); Schar & Zimmermann, 2007
+
+- SB 100-101: To reduce cognitive load, start the lesson by teaching concepts first,  then start doing practice exercises.
+    - Cites Mayer, Mathias, and Wetzell (2002)
+
+- SB 101-102: To reduce cognitive load, segment lessons into short chunks; and let learners be in control of the pace of the segments.
+    - Cites Mayer and Chandler (2001)
+
+- SB 102-104: To reduce cognitive load, replace some practice exercises early on with worked examples.
+    - Cites Sweller and Cooper (1985)
+
+- SB 104-105: To reduce cogntive load, represent spatial content with graphics rather than text.
+    - Cites Marcus, Cooper, and Sweller (1996)
+
+- SB 105-106: To improve cognitive performance, describe visuals with audio narration.
+    - Cites Mayer (2005), Ginns (2005), Harskamp, Mayer, & Suhre, 2007
+
 * * *
 
 **Question**: _What is learning?_
