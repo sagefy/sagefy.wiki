@@ -307,6 +307,9 @@ Key to source legend:
 - SB 105-106: To improve cognitive performance, describe visuals with audio narration.
     - Cites Mayer (2005), Ginns (2005), Harskamp, Mayer, & Suhre, 2007
 
+- SB 9: Expertise requires extensive practice, often more than 10 years. However, expertise training can be sped up using training simulation to less than 1/5 the time.
+    - Cites Ericsson 2006 and Cites Gott & Lesgold 2000.
+
 * * *
 
 **Question**: _What is learning?_
@@ -319,9 +322,7 @@ Key to source legend:
 
 - SE 12-15: Despite decades promises of improvements over classroom teaching, and decades of resistance to new media, learning outcomes are roughly the same regardless of the medium. Instructional strategies are far greater predictors of learning outcomes.
     - Cites Hall and Cushing 1947, Clark 1994, Dillon & Gabbard 1998, Bernard et al. 2004, Tallent-Runnels, Thomas, Lan, Cooper, Ahern, Shaw and Liu 2006.
-SB 9: Expertise requires extensive practice, often more than 10 years. However, expertise training can be sped up using training simulation to less than 1/5 the time.
-    - Cites Ericsson 2006 and Cites Gott & Lesgold 2000.
-SB 18: There  are no significant differences between learning based on format.
+- SB 18: There  are no significant differences between learning based on format.
     - Cites Hall & Cushing, 1947, Bernard, Abrami, Lou, Borokhovski, Wade, Wozney, Wallet, Fishet, & Huang 2004, Tallent-Runnels, Thomas, Lan, Cooper, Ahren, Shaw, and Liu 2006.
 
 **Question**: _What teaching strategies exist? What are the advantages and disadvantages?_
