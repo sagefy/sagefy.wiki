@@ -51,13 +51,12 @@ Key to source legend:
 - SH 16: Activated prior knowledge greatly improves recall, by nearly double. In particular elaborative interrogation, asking a series of "why" questions, has a great impact.
     - Cites Morris et al 1981; Kole and Healy 2007; Woloshyn, Paivio, & Pressley 1994
 
-- SH 16: Suggesting prior knowledge to apply to a problem improves performance dramatically
-    - Cites Bransford and Johnson 1972, Dooling and Lachman 1971
+
 
 - SH 17: Asking students to recall knowledge from previous courses improve integration of knowledge
     - Cites Peeck, Van Den Bosch and Kruepeling 1982; Garfield, Del Mas, and Chance 2007
 
-- SH 17: Inaccurate prior knowledge can severly hinder learning
+- SH 17: Inaccurate prior knowledge can severely hinder learning.
     - Cites Alvermann, Smith, & Readance 1985
 
 - SH 18: Declarative knowledge (what), and procedural knowledge (how) are very different, and often assumed to be the same. Often learners confident in declarative knowledge will assume procedural knowledge they don't have.
@@ -87,7 +86,7 @@ Key to source legend:
 - SH 25: Wrong concepts and models are difficult to overcome because we are drawn to simplification and categorization.
     - Cites Allport, 1954; Brewer, 1988; Fiske & Taylor, 1991
 
-- SH 25: Overcoming wrong concepts and models takes a great deal of persistance. It will not appear immediately in performance results.
+- SH 25: Overcoming wrong concepts and models takes a great deal of persistence. It will not appear immediately in performance results.
     - Cites Ram, Nersessian, & Keil, 1997; Gardner & Dalsing, 1986; Gutman, 1979; Confrey, 1990; McCloskey, Caramazza, and Green 1980; McCloskey, Caramazza, and Green
 
 - SH 26: Learners can be motivated to suppress incorrect models. Particularly removing time sensitivity and distractions can help learners to suppress incorrect models.
@@ -114,7 +113,7 @@ Key to source legend:
 
 - SH 35: When there is a pattern of misapplication of prior knowledge, start by showing where and where not the prior knowledge applies. Heuristics are an excellent tool for this problem.
 
-- SH 36: Explicitly show discipline-specific conventions. Conventions from other disiplines can interfere with the recall of new information.
+- SH 36: Explicitly show discipline-specific conventions. Conventions from other disciplines can interfere with the recall of new information.
 
 - SH 37: Asking students to predict based on their inaccurate prior knowledge and then testing the results can help to more quickly overcome the inaccurate prior knowledge. Ask learners to justify the reasoning.
 
@@ -170,7 +169,7 @@ Key to source legend:
 
 - SH 62: Explicitly make connections with prior knowledge.
 
-- SH 63: Design practice and application projects that force learners to deal with multiple organizing structures. Categorization and sortings tasks are particularly helpful in developing organizational knowledge.
+- SH 63: Design practice and application projects that force learners to deal with multiple organizing structures. Categorization and sorting tasks are particularly helpful in developing organizational knowledge.
 
 - SH 63-64: Asking students to draw their own concept map of their knowledge can expose the differences between expert connections and learner connections, and help them to develop more connected knowledge structures.
 
@@ -179,7 +178,7 @@ Key to source legend:
 - SB 35-40: Graphics can greatly improve learning, 1) especially for novice learners, and 2) when the graphic directly supports the learning objective.
     - Cites Clark and Mayer, 2008; Mayer and Gallini, 1990
 
-- SB 35-40, 45: Instructional design techniques are often bound by context; there are few absolute rules. Some of the most important factors that vary the context include a) learner prior knowlege, b) learner motiviation, c) the goal of transer (near/far), and  d) the types of tasks involved. Often, one experiment will not provide enough data, requires a meta analysis of multiple experiments to find these contextual factors.
+- SB 35-40, 45: Instructional design techniques are often bound by context; there are few absolute rules. Some of the most important factors that vary the context include a) learner prior knowledge, b) learner motivation, c) the goal of transfer (near/far), and  d) the types of tasks involved. Often, one experiment will not provide enough data, requires a meta analysis of multiple experiments to find these contextual factors.
     - Cites Clark and Mayer, 2008; Mayer and Gallini, 1990
 
 - SB 50-52: There are essentially two major types of memory: working (short-term), and long-term. Working memory focuses on the task at hand, and is limited by a small number of items. Because working memory is limited, there is a requirement for a great deal of focus and removing cognitive load for effective learning.
@@ -195,7 +194,7 @@ Key to source legend:
 - SE 67: Include both words and graphics.
     - Cites Halpern, Graesser, & Hackel, 2007; Pashler, Bain, Bottage, Graesser, Koedinger, McDaniel, & Metcalfe, 2007
 
-- SE 71-74: Use graphics that support learning. Clark describes six types of graphics in learning environments: 1) decorative, 2) representational, 3) relational, 4) organizational, 5) transformational, and 6) interpretive. She recommends limiting decorative and representational graphics, and instead using relational, organizational, transformational, and intepretive graphics.
+- SE 71-74: Use graphics that support learning. Clark describes six types of graphics in learning environments: 1) decorative, 2) representational, 3) relational, 4) organizational, 5) transformational, and 6) interpretive. She recommends limiting decorative and representational graphics, and instead using relational, organizational, transformational, and interpretive graphics.
 
 - SE 74-77: There are five types of graphics contents: a) fact, b) concept, c) process, d) procedure, and e) principle.
 
@@ -220,7 +219,7 @@ Key to source legend:
 - SE 93-95: Embed words next to relevant parts of the graphics. Avoid separating text and graphics both between screens and within screens. When necessary, tooltips and hovers are preferable to separated graphics. Do not use legends.
     - Cites (on 106) Mayer, 1989b; Mayer, Steinhoff, Bower, & Mars, 1995; Moreno & Mayer, 1999a; (on 107) Chandler & Sweller, 1991; Paas & Van Merrienboer, 1994; Sweller & Chandler, 1994; Sweller, Chandler, Tierney, & Cooper, 1990; Pociask & Morrison, 2008; Florax & Ploetzner, 2010; Erhel and Jamet (2006); Ginns (2006); (on 108) Hegarty, Carpenter, & Just, 1996; Schmidt-Weigand, Kohnert, & Glowalla, 2010
 
-- SE 96: Avoid separating text and graphics on screens with scrollbars. Try to let the user see both at the same time by embedding text, or use side-by-side text and images. This applies more to novies
+- SE 96: Avoid separating text and graphics on screens with scrollbars. Try to let the user see both at the same time by embedding text, or use side-by-side text and images. This applies more to novices.
     - Cites (on 108) Holsanova, Holmberg, & Holmqvist, 2009; Mayer, Steinhoff, Bower, & Mars, 1995
 
 - SE 97-98: Keep feedback together with both the question and the responses. Explain the correct answer rather than simply stating which answer is correct.
@@ -252,7 +251,7 @@ Key to source legend:
 - SB 71-72: Experts have developed schemas in long-term memory, and therefore are able to process more information in their (same) working memory.
     - Cites Chase and Simon, 1973; Miller, 1956; Simon & Gilmartin, 1973
 
-- SB 74: Seven +- two from the Miller study has since been corrected, moreso to two to four elements.
+- SB 74: Seven +- two from the Miller study has since been corrected, more so to two to four elements.
     - Cites Miller, 1956 and Sweller, 2005
 
 - SB 75: Experts often overload learners who do not have developed schemas, and therefore the difference in working memory capacity is greater.
@@ -278,7 +277,7 @@ Key to source legend:
 
 - SB 93: The best way to build automaticity is by drill and practice.
 
-- SB 94: To manage cogitive load, minimize the content. Write concisely. Omit details.
+- SB 94: To manage cognitive load, minimize the content. Write concisely. Omit details.
     - Cites Mayer, Bove, Bryman, Mars, and Tapangco (1996); Clark and Mayer, 2008; Mayer and Jackson (2005)
 
 - SB 95-96: To reduce cognitive load, remove sound effects and all background music.
@@ -302,7 +301,7 @@ Key to source legend:
 - SB 102-104: To reduce cognitive load, replace some practice exercises early on with worked examples.
     - Cites Sweller and Cooper (1985)
 
-- SB 104-105: To reduce cogntive load, represent spatial content with graphics rather than text.
+- SB 104-105: To reduce cognitive load, represent spatial content with graphics rather than text.
     - Cites Marcus, Cooper, and Sweller (1996)
 
 - SB 105-106: To improve cognitive performance, describe visuals with audio narration.
@@ -327,7 +326,7 @@ SB 18: There  are no significant differences between learning based on format.
 
 **Question**: _What teaching strategies exist? What are the advantages and disadvantages?_
 
-- SB 21-23: Describes three views of learning: 1) absorptive, 2) behavioral, and 3) constructive. Most courses orient towards the absorptive view due to contraints and ease of development. Constructive-based courses are the least common. The three views support four "architectures": receptive, directive, guided discovery, and exploratory.
+- SB 21-23: Describes three views of learning: 1) absorptive, 2) behavioral, and 3) constructive. Most courses orient towards the absorptive view due to constraints and ease of development. Constructive-based courses are the least common. The three views support four "architectures": receptive, directive, guided discovery, and exploratory.
     - Cites Mayer 2001
 
 
@@ -356,7 +355,7 @@ SB 18: There  are no significant differences between learning based on format.
 
 **Question**: _Does presenting learning objectives promote learning of organization?_
 
-- SB 239: Learning objectives could be considered a form of pretraining. Pretraining exercises can promote organizational knowledge.
+- SB 239: Learning objectives could be considered a form of pre-training. Pre-training exercises can promote organizational knowledge.
     - Cites Hilbert, Renkl, Kessler, and Reiss (2008) and Renkl, Hilbert, and Schworm (2009)
 
 **Question**: _When and how should learning objectives be available to the learner?_
@@ -460,7 +459,7 @@ SB 18: There  are no significant differences between learning based on format.
 
 - Learning styles is a theory that breaks up learners by format, such as visual, auditory, and kinetic.
 - According to [The Myth of Learning Styles](http://elearningindustry.com/the-myth-of-learning-styles), learning styles are not a strong predictor of learning outcomes.
-- SE 15-16: Learning styles do not signficantly impact learning outcomes.
+- SE 15-16: Learning styles do not significantly impact learning outcomes.
     - Clark 2012, Pashler, Bain, Bottage, Graesser, Koedinger, McDaniel and Metclafe 2007.
 
 
@@ -628,6 +627,9 @@ SB 18: There  are no significant differences between learning based on format.
 **Question**: _How can one learn to apply knowledge to appropriate contexts?_
 
 **Question**: _How does prior knowledge impact project work?_
+
+- SH 16: Suggesting prior knowledge to apply to a problem improves performance dramatically.
+    - Cites Bransford and Johnson 1972, Dooling and Lachman 1971
 
 **Question**: _Is peer feedback effective? When and what situations?_
 
