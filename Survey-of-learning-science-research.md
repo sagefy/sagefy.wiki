@@ -365,7 +365,6 @@ Key to source legend:
 
 **Question**: _How many learning objectives should a component contain?_
 
-- No data yet
 
 
 
@@ -607,11 +606,9 @@ Key to source legend:
 
 **Question**: _Is spaced learning effective?_
 
-- No data yet
 
 **Question**: _How and when is spaced learning effective?_
 
-- No data yet
 
 
 
@@ -765,11 +762,9 @@ Key to source legend:
 
 **Question**: _What methods can be used to assess learner organizational knowledge?_
 
-- No data yet
 
 **Question**: _What do we know about knowledge spaces and learning outcomes?_
 
-- No data yet
 
 
 
