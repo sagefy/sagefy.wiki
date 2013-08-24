@@ -87,8 +87,21 @@
     - Answer learner questions on given topic
     - Suggest content changes by learner issues
 
-## More notes
+## Routing
 
-- Responsive, minimal, slightly shaded
-- Subdirectories for each section (IE < 10 has issues Subdomain)
-- Keep technology consistent yet separate; one style sheet, one template language etc.
+- /, /login, /settings, /logout, /terms, /contact ...
+    - ui/index
+- /api/*
+    - api/index.py
+- /learn, /learn/*
+    - ui/learn
+- /contribute, /contribute/*
+    - ui/contribute
+- /analyze, /analyze/*
+    - ui/analyze
+- /moderate, /moderate/*
+    - ui/moderate
+- /mentor, /mentor/*
+    - ui/mentor
+- /blog, /support, /questions, /feedback, /docs, /api/docs ...
+    - External applications
