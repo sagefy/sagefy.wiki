@@ -43,8 +43,7 @@ Key to source legend:
 
 #### To organize:
 
-- SH 3: Learning is a process that leads to change, a result of experience. Learning is not done to students, but something students to do themselves.
-    - Cites Mayer 2002
+
 
 - SH 15: "Students must connect what they learn to what they already know, interpreting incoming information, and even sensory perception, through the lens of their existing knowledge, beliefs, and assumptions"
     - Cites Vygotsky, 1978; National Research Council, 2000; Bransford & Johnson, 1972; Resnick, 1983
@@ -314,6 +313,8 @@ Key to source legend:
 **Question**: _What is learning?_
 
 - SE 32: Defines learning as "a change in the learner's knowledge due to experience", defines instruction as  "manipulation of the learner's experiences to foster learning".
+- SH 3: Learning is a process that leads to change, a result of experience. Learning is not done to students, but something students to do themselves.
+    - Cites Mayer 2002
 
 **Question**: _Is learning in person or online more effective?_
 
