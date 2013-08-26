@@ -604,6 +604,9 @@ Key to source legend:
 - SB 155-156: Avoid activating inappropriate prior knowledge, or "seductive details." Has a strongly adverse impact on learning.
     - Cites Garner, Gillingham and White 1989, Mayer 2005, Harp and Mayer 1998, and Clark and Mayer 2008.
 
+**Question**: _Is it better to review in a randomized order, or to segment the review topically?_
+
+
 **Question**: _Is spaced learning effective?_
 
 
