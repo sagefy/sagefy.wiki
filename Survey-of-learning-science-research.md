@@ -310,6 +310,83 @@ Key to source legend:
 - SB 9: Expertise requires extensive practice, often more than 10 years. However, expertise training can be sped up using training simulation to less than 1/5 the time.
     - Cites Ericsson 2006 and Cites Gott & Lesgold 2000.
 
+
+
+- SH 69: The three ways to understand and consider learner motivation is a) the value of the goal and b) their expectations of that goal and c) whether or not the environment is supportive.
+    - Cites Atkinson, 1957, 1964; Wigfield & Eccles, 1992, 2000
+
+- SH 71: Goals are the basis of "motivated behavior".
+    - Cites Ryan, 1970; Mitchell, 1982; Elliot & Fryer, 2008
+
+- SH 71: Often learners have performance goals to project their reputation. This can cause learners to to either seek high performance, or more often, avoid low performance.
+    - Cites Dweck & Leggett, 1988; Elliot, 1999; Elliot & McGregor, 2001
+
+- SH 72: Learners who focus on learning goals rather than performance goals have better outcomes.
+    - Cites Barron & Harackiewicz, 2001; Harackiewicz, Barron, Taucer, Carter, & Elliot, 2000; Miller, Greene, Montalvo, Ravindran, & Nichols, 1996; Somuncuoglu & Yildirim, 1999; McGregor & Elliot, 2002
+
+- SH 72: Some learners have a goal to minimize and avoid work.
+    - Cites Meece & Holt, 1993
+
+- SH 73: Learners with multiple goals do better than learners with one goal.
+    - Cites Ford, 1992; Valle et al., 2003
+
+- SH 74-75: The value of the goal can be a) attainment (accomplishment), b) intrinsic (internal, process), or c) extrinsic (praise, recognition, money).
+    - Cites Wigfield and Eccles 1992, 2000
+
+- SH 76: Learner goals change over the period of a course. Learners can transition from extrinsic and attainment goals to intrinsic goals.
+    - Cites Hidi & Renninger, 2006
+
+- SH 77: Learners must be able to expect a positive outcome from their learning.
+    - Cites Carver & Scheier, 1998
+
+- SH 77: Learners must believe they are capable of achieving their goals.
+    - Cites Bandura, 1997
+
+- SH 78: The way students look at their successes and failure, also known as attributions, will greatly alter their motivations. If a learner believes success and failure are something they control, they will be more motivated. If they believe their reason for success and failure is external, they will lose motiviation.
+    - Cites Weiner, 1986
+
+- SH 79: Whether or not the learner sees the environment as supportive will alter their belief that they control the outcomes.
+    - Cites Ford, 1992
+
+- SH 83: Find and connect the information to the student's motiviations.
+
+- SH 83: Real-world tasks can help transition goals from extrinsic and attainment to intrinsic.
+
+- SH 84: Demonstrate the relevance of the material to the learner's current and future self.
+
+- SH 84: Identify your own values early in the course to encourage learners to understand those values and increase their motivation.
+
+- SH 85: Show passion and enthusiasm for the subject, which will make the students more curious about the subject.
+
+- SH 85: Use the learning objectives to align assesments and instruction, and clearly indiciating these objectives throughout will increase student motivation.
+
+- SH 86: Keep the level of challenge appriopriate to the learner to keep learners motivated. Preassessment can help identify the correct level of challenge.
+
+- SH 86: Give learners many opportunities, especially early on, for low-risk success.
+
+- SH 87: Providing rubrics can help learners plan the task and set positive expectations of their own performance, motivating them to complete the task.
+
+- SH 87: Targeted and timely feedback will help motivate learners for future action.
+
+- SH 88: Explain to learners in the feedback how their success and failure is in their control, and can be accomplished by effective studying to accomplish the goal. Explain that the results are not a result of personal characteristics.
+
+- SH 88: Provide learners with study strategies early in the course so they will stay motivated throughout the course.
+
+- SH 89: Give learners flexibility and small choices throughout the course to lead the learners to believe they are in control of their own learning.
+
+- SH 89: Provide moments for learners to reflect on their experiences to keep them motivated. Ask questions such as "What did you learn from this project?" and "What was the most valuable part of this assignment?" "How would you approach this differently in the future?"
+
+
+
+
+
+
+
+
+
+
+
+
 * * *
 
 **Question**: _What is learning?_
