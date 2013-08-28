@@ -89,14 +89,16 @@
 
 ## Routing
 
+**ui/index.html**
 - /, /login, /settings, /logout, /terms, /contact ...
 - /learn, /learn/*
 - /contribute, /contribute/*
 - /analyze, /analyze/*
 - /moderate, /moderate/*
 - /mentor, /mentor/*
-    - ui/index.html
+
+**api/index.py**
 - /api/*
-    - api/index.py
+
+**External applications**
 - /blog, /support, /questions, /feedback, /docs, /api/docs ...
-    - External applications
