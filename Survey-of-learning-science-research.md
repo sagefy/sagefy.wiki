@@ -45,340 +45,82 @@ Key to source legend:
 
 
 
-- SH 15: "Students must connect what they learn to what they already know, interpreting incoming information, and even sensory perception, through the lens of their existing knowledge, beliefs, and assumptions"
-    - Cites Vygotsky, 1978; National Research Council, 2000; Bransford & Johnson, 1972; Resnick, 1983
-
-- SH 16: Activated prior knowledge greatly improves recall, by nearly double. In particular elaborative interrogation, asking a series of "why" questions, has a great impact.
-    - Cites Morris et al 1981; Kole and Healy 2007; Woloshyn, Paivio, & Pressley 1994
-
-
-
-- SH 17: Asking students to recall knowledge from previous courses improve integration of knowledge
-    - Cites Peeck, Van Den Bosch and Kruepeling 1982; Garfield, Del Mas, and Chance 2007
-
-- SH 17: Inaccurate prior knowledge can severely hinder learning.
-    - Cites Alvermann, Smith, & Readance 1985
-
-- SH 18: Declarative knowledge (what), and procedural knowledge (how) are very different, and often assumed to be the same. Often learners confident in declarative knowledge will assume procedural knowledge they don't have.
-    - Cites Clement 1982
-
-- SH 19: Learners often perform procedures without understanding the ideas behind them
-    - Cites Berry & Broadbent, 1988; Reber & Kotovsky, 1997; Sun, Merrill, & Peterson, 2001
-
-- SH 20: Inappropriate prior knowledge can adversely impact a student's ability to integrate new knowledge
-    - Cites Del Mas & Liu, 2007; Kaplan, Fisher, & Rogness, 2009; Spiro et al., 1989; Bartlett, 1932; Thonis, 1981
-
-- SH 21-22: Cultural knowledge can lead to misunderstanding factual knowledge
-    - Cites Ahmed, 1993; El Guindi, 1999; Wikan, 1982
-
-- SH 22: Learners should be taught explicitly the "conditions and context" of information presented to avoid hindering learning. Existing prior knowledge should be activated and then categorized to avoid misapplication.
-    - Cites Schwartz et al., 1999; Spiro et al., 1989; Minstrell, 1989, 1992
-
-- SH 23: Learners will discard and resist information that conflicts with information they think is true.
-    - Cites Dunbar, Fugelsang, & Stein, 2007; Chinn & Malhotra, 2002; Brewer & Lambert, 2000; Fiske & Taylor, 1991; Alvermann, Smith, & Readance, 1985
-
-- SH 24: Learners can update their inaccurate prior knowledge when presented with "explanations and evidence"
-    - Cites Sinatra, & Reynolds, 2007; Guzetti, Snyder, Glass, & Gamas, 1993; Chi, 2008; Chi & Roscoe, 2002
-
-- SH 24-25: Wrong concepts and models are particularly difficult to overcome, such as those based on stereotypes and experiential knowledge.
-    - Cites Brown, 1983; Kaiser, McCloskey, & Proffitt, 1986; McCloskey, 1983; Taylor & Kowalski, 2004
-
-- SH 25: Wrong concepts and models are difficult to overcome because we are drawn to simplification and categorization.
-    - Cites Allport, 1954; Brewer, 1988; Fiske & Taylor, 1991
-
-- SH 25: Overcoming wrong concepts and models takes a great deal of persistence. It will not appear immediately in performance results.
-    - Cites Ram, Nersessian, & Keil, 1997; Gardner & Dalsing, 1986; Gutman, 1979; Confrey, 1990; McCloskey, Caramazza, and Green 1980; McCloskey, Caramazza, and Green
-
-- SH 26: Learners can be motivated to suppress incorrect models. Particularly removing time sensitivity and distractions can help learners to suppress incorrect models.
-    - Cites Monteith & Mark, 2005; Monteith, Sherman, & Devine, 1998; Finucane et al., 2000; Kahnemann & Frederick, 2002
-
-- SH 26: Another way to overcome wrong concepts and models is to use the "bridging" strategy, using other existing prior knowledge to combat the incorrect prior knowledge.
-    - Cites Brown, 1992; Brown & Clement, 1989; Clement, 1993
-
-- SH 28: Diagnostic assessment can help to channel and activate existing prior knowledge, find areas of weaknesses, and to identity inappropriate and inaccurate existing knowledge.
-
-- SH 29: In diagnostic assessment, ask students if they are a) familiar, b) know the facts, c) can explain it, and d) can apply the information.
-
-- SH 30: A concept map strategy can speed up diagnostic assessment by helping to identify missing and misconnected knowledge.
-
-- SH 31: Looking for patterns of errors in what student's do can help to identify inappropriate and inaccurate prior knowledge.
-
-- SH 31: Beginning lessons with activation of prior knowledge, and explicitly linking old information to new information, can greatly improve a learner's ability to integration new information.
-
-- SH 33: Analogies and examples can strongly connect existing prior knowledge to new information.
-
-- SH 33: Asking a learner to predict the outcome of a new context based on their existing prior knowledge can improve recall of the new information.
-
-- SH 34: Identifying required prior knowledge and remediating where appropriate can greatly improve performance. This required knowledge may include conceptual, procedural, and application knowledge in addition to factual knowledge.
-
-- SH 35: When there is a pattern of misapplication of prior knowledge, start by showing where and where not the prior knowledge applies. Heuristics are an excellent tool for this problem.
-
-- SH 36: Explicitly show discipline-specific conventions. Conventions from other disciplines can interfere with the recall of new information.
-
-- SH 37: Asking students to predict based on their inaccurate prior knowledge and then testing the results can help to more quickly overcome the inaccurate prior knowledge. Ask learners to justify the reasoning.
-
-- SH 44: Getting the right answer is often not as critical as using existing knowledge to organize and predict answers. Beginners often focus on the right answer over the reasoned answer; experts are the opposite.
-
-- SH 46: Humans are pattern recognition machines; we focus on constructing casal relationships, shared meanings, and perceptual similarities.
-
-- SH 47: Organization of thought has very real impacts on social organization and outcomes.
-    - Cites Levi-Strauss, 1969; Stone, 2000
-
-- SH 48: Organization structures are not so much right or wrong, but appropriate to different contexts.
-    - Cites Eylon and Reif 1984
-
-- SH 50: Learners tend to make simple and linear relationships in knowledge, which is vastly slower than a strongly connected network.
-    - Cites Bradshaw & Anderson, 1982; Reder & Anderson, 1980; Smith, Adams, & Schorr, 1978; DiSessa 1982; Catrambone, 1995, 1998
-
-- SH 52: Experts are greatly different than beginners in their knowledge organization. They use the highly connected models more easily and fluidly in application. Experts often make use of chunking, or combining information into small groups.
-    - Cites Ericsson, Chase, and Faloon 1980; Ericsson & Staszewski, 1989
-
-- SH 52: Experts can assume beginners share they knowledge organization when teaching, which can greatly hinder learning.
-
-- SH 53: Providing learners with organizational structures can greatly improve learning outcomes. Giving learners "advance organizers" can supercharge their knowledge structure.
-    - Cites Bower et al., 1969; Ausubel, 1960, 1978; Ausubel & Fitzgerald, 1962; Alexander, Frankiewicz, & Williams, 1979; Dean & Enemoh, 1983
-
-- SH 54: Learners tend to have superficial knowledge organizations, which makes them less effective at recall and learning new material.
-    - Cites Chi & VanLehn, 1991; Hinsley, Hayes, & Simon, 1977; Ross, 1987, 1989
-
-- SH 55: Experts are much more likely to be able to classify information in more useful patterns, and are often unaware they are using these schemas.
-    - Cites DeGroot 1965; Gobet & Charness, 2006; Chase & Simon, 1973a, 1973b
-
-- SH 56: Expert organization results in far better recall of related information. Their knowledge organization is much more flexible as well.
-    - Cites Chase & Simon, 1973a, 1973b; Egan & Schwartz, 1979; Lesgold, et al., 1988; Soloway, Adelson, & Ehrlich, 1988
-
-- SH 57: Teachers can assist learners in building their organizational structures to learn more quickly and be able to transfer more effectively. Stories which relate facts to each other can improve recall.
-    - Cites Bradshaw and Anderson 1982
-
-- SH 58: Asking learners to explain correct answers can speed up the development of their knowledge organization.
-    - Chi et al., 1989
-
-- SH 58: Walking learners through the expert analytical reasoning of a problem can help them see stronger relationships and connections.
-    - Cites Gentner, Loewenstein, & Thompson, 2003; McDaniel & Donnelly, 1996
-
-- SH 58: Learners who are presented with compare and contrast scenarios are better "prepared to learn from a lecture or reading assignment"
-    - Cites Schwartz & Bransford, 1998
-
-- SH 59: Before creating your course or lecture, develop a concept map of your own knowledge on the subject. This will force you to overcome your bias towards deeper organization and teach your own organization with the factual knowledge.
-
-- SH 59-60: When planning practice and application exercises, identify tasks that will help build knowledge organization in addition to factual knowledge.
-
-- SH 60: Provide learners with concept maps, flowcharts, trees, and other visual representations of knowledge organization at the course level and every time at the lesson level. This will help learners develop deeper, better connected, more flexible organization of knowledge, and with it improve recall, retention, and applicability.
-
-- SH 61: Use compare and contrast and boundary cases to show organizing features to learners. Ask learners to make predictions based on these conditions.
-
-- SH 62: Explicitly make connections with prior knowledge.
-
-- SH 63: Design practice and application projects that force learners to deal with multiple organizing structures. Categorization and sorting tasks are particularly helpful in developing organizational knowledge.
-
-- SH 63-64: Asking students to draw their own concept map of their knowledge can expose the differences between expert connections and learner connections, and help them to develop more connected knowledge structures.
-
-- SH 64: Throughout practice and application exercises, monitor learners for issues with the way they organize knowledge.
 
 - SB 35-40: Graphics can greatly improve learning, 1) especially for novice learners, and 2) when the graphic directly supports the learning objective.
     - Cites Clark and Mayer, 2008; Mayer and Gallini, 1990
-
-- SB 35-40, 45: Instructional design techniques are often bound by context; there are few absolute rules. Some of the most important factors that vary the context include a) learner prior knowledge, b) learner motivation, c) the goal of transfer (near/far), and  d) the types of tasks involved. Often, one experiment will not provide enough data, requires a meta analysis of multiple experiments to find these contextual factors.
-    - Cites Clark and Mayer, 2008; Mayer and Gallini, 1990
-
 - SB 50-52: There are essentially two major types of memory: working (short-term), and long-term. Working memory focuses on the task at hand, and is limited by a small number of items. Because working memory is limited, there is a requirement for a great deal of focus and removing cognitive load for effective learning.
-
 - SB 52-53: What's stored in long-term memory will greatly impact the amount of information that can reside in working memory at one time. There are two major types of long-term memories: declarative (factual) and procedural (how). The ways these types of memories are connected, or schemas, have a profound impact on being able to use in working memory. Transfer from working memory to long-term memory is the goal of transfer, and several strategies exist to promote transfer.
-
-- SE 52: The three main questions to ask about learning research are a) what works? b) when does it work? and c) how does it work?
-
-- SE 57: The most common reasons for a null hypothesis in learning research are 1) ineffective treatment, 2) inadequate sample size, 3) insensitive measure, 4) inadequate treatment implementation, 5) insensitivity to learners, and 6) confounding variables.
-
-- SE 60: Look for study that are 95% statistically significant and have a greater effect size than 0.5.
-
 - SE 67: Include both words and graphics.
     - Cites Halpern, Graesser, & Hackel, 2007; Pashler, Bain, Bottage, Graesser, Koedinger, McDaniel, & Metcalfe, 2007
-
 - SE 71-74: Use graphics that support learning. Clark describes six types of graphics in learning environments: 1) decorative, 2) representational, 3) relational, 4) organizational, 5) transformational, and 6) interpretive. She recommends limiting decorative and representational graphics, and instead using relational, organizational, transformational, and interpretive graphics.
-
 - SE 74-77: There are five types of graphics contents: a) fact, b) concept, c) process, d) procedure, and e) principle.
-
 - SE 77: Graphics can serve as "topic organizers", essentially acting as a way of showing the relationship between learning objectives.
-
 - SE 78: Graphics can serve as lesson interfaces, such as in simulation environments. (Think Myst)
-
 - SE 79-82: Graphics with narration usually outperforms narration alone. States this is perhaps the most significant principle of e-learning.
     - Cites Mayer, 1989b; Mayer & Anderson, 1991, 1992; Mayer, Bove, Bryman, Mars, & Tapangco, 1996; Mayer & Gallini, 1990; Moreno & Mayer, 1999b, 2002b; Halpern, Graesser, and Hakel 2007; Institute of Education Sciences 2007; McCrudden, Schraw, & Lehman, 2009; McCrudden, Schraw, Lehman, & Poliquin, 2007; Moreno & Ortegano-Layne, 2008
-
 - SE 81: Simple, line-based drawings tend to produce better learning outcomes than complex or details graphics. The details can increase cognitive load.
-
 - SE 83: Graphics with narration words better for novices, more familiar learners don't need graphics quite as much.
     - Cites Mayer and Gallini (1990); Ollerenshaw, Aidman, and Kidd (1997); Kalyuga, Chandler, & Sweller, 1998, 2000; Mayer & Gallini, 1990; Ollerenshaw, Aidman, & Kidd, 1997; Kalyuga, 2005; Kalyuga, Ayres, Chandler, & Sweller 2003
-
 - SE 84-85: A series of static frames is more effective in most cases than true animations. Animations require more cognitive load to process, and take away learner control. Static frames provide learner control of pacing, and have lower cognitive load. There are exceptions.
     - Cites Betrancourt, 2005; Hegarty, Kriz, & Cate, 2003; Mayer, Hegarty, Mayer, & Campbell, 2005; Tversky, Morrison, & Betrancourt, 2002
-
 - SE 86: While most content is better presented as a series of static frames, motor skills (hands-on) are often better trained by animations.
     - Cites ChanLin, 1998; Wong, Marcus, Ayres, Smith, Cooper, Paas, & Sweller, 2009; Ayres, Marcus, Chan, & Qian, 2009
-
 - SE 93-95: Embed words next to relevant parts of the graphics. Avoid separating text and graphics both between screens and within screens. When necessary, tooltips and hovers are preferable to separated graphics. Do not use legends.
     - Cites (on 106) Mayer, 1989b; Mayer, Steinhoff, Bower, & Mars, 1995; Moreno & Mayer, 1999a; (on 107) Chandler & Sweller, 1991; Paas & Van Merrienboer, 1994; Sweller & Chandler, 1994; Sweller, Chandler, Tierney, & Cooper, 1990; Pociask & Morrison, 2008; Florax & Ploetzner, 2010; Erhel and Jamet (2006); Ginns (2006); (on 108) Hegarty, Carpenter, & Just, 1996; Schmidt-Weigand, Kohnert, & Glowalla, 2010
-
 - SE 96: Avoid separating text and graphics on screens with scrollbars. Try to let the user see both at the same time by embedding text, or use side-by-side text and images. This applies more to novices.
     - Cites (on 108) Holsanova, Holmberg, & Holmqvist, 2009; Mayer, Steinhoff, Bower, & Mars, 1995
-
 - SE 97-98: Keep feedback together with both the question and the responses. Explain the correct answer rather than simply stating which answer is correct.
-
 - SE 99: Avoid using external links, prefer embedding external content or having external content come up in a small window that can be moved around.
-
 - SE 99: Keep the directions and the exercise together. Do not separate them into two different screens.
-
 - SE 99-100: Don't put caption text below images. Embed text or put it to the side.
-
 - SE 101: Avoid animations while the learner is reading. Allow the learner to play the animation on command.
-
 - SE 102: Keep the narration and graphics that correspond with the narration in sync and on screen/in audio at the same time.
     - Cites (on 109) Mayer & Anderson, 1991, 1992; Mayer, Moreno, Boire, & Vagge, 1999; Mayer & Sims, 1994; Baggett 1984; Baggett and Ehrenfeucht 1983; Ginns 2006
-
 - SE 109: Keeping the audio and images in sync is broken when the presentation is long and students can't control the pacing.
     - Cites Mayer, Moreno, Boire, & Vagge, 1999; Micas & Berry, 2000
-
 - SE Ch6 : Narrate text (audio only) rather than presenting text on screen whenever possible. Learners have two channels, auditory and visual, to receive information, and two methods of processing, verbal and spatial. Narration with simple graphics and symbols utilizes both channels and methods efficiently. This applies more to novice learners.
     - Cites Craig, Gholson, & Driscoll, 2002; Mayer, Dow, & Mayer, 2003; Mayer & Moreno, 1998; Moreno & Mayer, 1999a; Moreno, Mayer, Spires, & Lester, 2001; Moreno & Mayer 2002b; O’Neil, Mayer, Herl, Niemi, Olin, & Thurman, 2000; Harskamp, Mayer, & Suhre, 2007; Schmidt-Weigand, Kohnert, & Glowalla, 2010a, 2010b; Seufert, Schutze, & Brunken, 2009; Ginns 2005
-
 - SE 120-121: Do not narrate exercise instructions. Present them as text so the learner can reference them.
-
 - SB 68: Working memory serves to 1) defining goals, 2) planning, and 3) monitoring.
-
 - SB 69-70: Working memory stores information very temporarily. More than 50% is lost in 3 second of alternative activity.
     - Cites Peterson & Peterson, 1959
-
 - SB 71-72: Experts have developed schemas in long-term memory, and therefore are able to process more information in their (same) working memory.
     - Cites Chase and Simon, 1973; Miller, 1956; Simon & Gilmartin, 1973
-
 - SB 74: Seven +- two from the Miller study has since been corrected, more so to two to four elements.
     - Cites Miller, 1956 and Sweller, 2005
-
 - SB 75: Experts often overload learners who do not have developed schemas, and therefore the difference in working memory capacity is greater.
-
 - SB 75-77: When working memory is overloaded, the rate of processing new information declines dramatically.
     - Cites Hamilton and others 1977
-
 - SB 77: Automaticity, or automated response, occurs when schemas are highly developed; this bypasses working memory. The price is that experts are no longer able to explain these processes because they are not in working memory.
     - Cites Chao & Salvendy, 1994; Feldon 2007
-
 - SB 79-80 : Working memory has both visual and auditory components as well as an executive component. Elderly and disabled people are less able to use both at the same time.
     - Cites Baddeley & Logie, 1999
-
 - SB 85: "Instructional designs that ignore working memory limitations are likely to be random in their effectiveness." - John Sweller, "Implications of Cognitive Load Theory,” 2005
-
 - SB 86-87: The four factors that determine cognitive load are a) complexity, b) prior knowledge, c) presentation rate and control, and d) instructional modes and methods.
-
 - SB 89-90: Aids, or small notes or reference cards, can help to manage cognitive load.
-
 - SB 90-91: When a reference is necessary to complete a task, train using the reference to help reduce cognitive load.
-
 - SB 92: Embed instructional aids and reference into the user interface early on.
-
 - SB 93: The best way to build automaticity is by drill and practice.
-
 - SB 94: To manage cognitive load, minimize the content. Write concisely. Omit details.
     - Cites Mayer, Bove, Bryman, Mars, and Tapangco (1996); Clark and Mayer, 2008; Mayer and Jackson (2005)
-
 - SB 95-96: To reduce cognitive load, remove sound effects and all background music.
     - Cites Moreno & Mayer, 2000; Gibbons, 2007; Kenz and Hugge (2002); Gilroy (2001)
-
 - SB 97: To reduce cognitive load, remove seductive details and tangential stories.
     - Cites Mayer (2005)
-
 - SB 97-98: To reduce cognitive load, do not duplicate content between modes (audio and visual). Either have text or narration, not both.
     - Cites Clark & Mayer, 2008
-
 - SB 98-99: To reduce cognitive load, minimize the use of animations. A series of static frames where the user has control of pacing is often produces better outcomes.
     - Cites Mayer, Hegarty, Mayer, and Campbell (2005); Schar & Zimmermann, 2007
-
 - SB 100-101: To reduce cognitive load, start the lesson by teaching concepts first,  then start doing practice exercises.
     - Cites Mayer, Mathias, and Wetzell (2002)
-
 - SB 101-102: To reduce cognitive load, segment lessons into short chunks; and let learners be in control of the pace of the segments.
     - Cites Mayer and Chandler (2001)
-
 - SB 102-104: To reduce cognitive load, replace some practice exercises early on with worked examples.
     - Cites Sweller and Cooper (1985)
-
 - SB 104-105: To reduce cognitive load, represent spatial content with graphics rather than text.
     - Cites Marcus, Cooper, and Sweller (1996)
-
 - SB 105-106: To improve cognitive performance, describe visuals with audio narration.
     - Cites Mayer (2005), Ginns (2005), Harskamp, Mayer, & Suhre, 2007
-
-- SB 9: Expertise requires extensive practice, often more than 10 years. However, expertise training can be sped up using training simulation to less than 1/5 the time.
-    - Cites Ericsson 2006 and Cites Gott & Lesgold 2000.
-
-
-
-- SH 69: The three ways to understand and consider learner motivation is a) the value of the goal and b) their expectations of that goal and c) whether or not the environment is supportive.
-    - Cites Atkinson, 1957, 1964; Wigfield & Eccles, 1992, 2000
-
-- SH 71: Goals are the basis of "motivated behavior".
-    - Cites Ryan, 1970; Mitchell, 1982; Elliot & Fryer, 2008
-
-- SH 71: Often learners have performance goals to project their reputation. This can cause learners to to either seek high performance, or more often, avoid low performance.
-    - Cites Dweck & Leggett, 1988; Elliot, 1999; Elliot & McGregor, 2001
-
-- SH 72: Learners who focus on learning goals rather than performance goals have better outcomes.
-    - Cites Barron & Harackiewicz, 2001; Harackiewicz, Barron, Taucer, Carter, & Elliot, 2000; Miller, Greene, Montalvo, Ravindran, & Nichols, 1996; Somuncuoglu & Yildirim, 1999; McGregor & Elliot, 2002
-
-- SH 72: Some learners have a goal to minimize and avoid work.
-    - Cites Meece & Holt, 1993
-
-- SH 73: Learners with multiple goals do better than learners with one goal.
-    - Cites Ford, 1992; Valle et al., 2003
-
-- SH 74-75: The value of the goal can be a) attainment (accomplishment), b) intrinsic (internal, process), or c) extrinsic (praise, recognition, money).
-    - Cites Wigfield and Eccles 1992, 2000
-
-- SH 76: Learner goals change over the period of a course. Learners can transition from extrinsic and attainment goals to intrinsic goals.
-    - Cites Hidi & Renninger, 2006
-
-- SH 77: Learners must be able to expect a positive outcome from their learning.
-    - Cites Carver & Scheier, 1998
-
-- SH 77: Learners must believe they are capable of achieving their goals.
-    - Cites Bandura, 1997
-
-- SH 78: The way students look at their successes and failure, also known as attributions, will greatly alter their motivations. If a learner believes success and failure are something they control, they will be more motivated. If they believe their reason for success and failure is external, they will lose motiviation.
-    - Cites Weiner, 1986
-
-- SH 79: Whether or not the learner sees the environment as supportive will alter their belief that they control the outcomes.
-    - Cites Ford, 1992
-
-- SH 83: Find and connect the information to the student's motiviations.
-
-- SH 83: Real-world tasks can help transition goals from extrinsic and attainment to intrinsic.
-
-- SH 84: Demonstrate the relevance of the material to the learner's current and future self.
-
-- SH 84: Identify your own values early in the course to encourage learners to understand those values and increase their motivation.
-
-- SH 85: Show passion and enthusiasm for the subject, which will make the students more curious about the subject.
-
-- SH 85: Use the learning objectives to align assesments and instruction, and clearly indiciating these objectives throughout will increase student motivation.
-
-- SH 86: Keep the level of challenge appriopriate to the learner to keep learners motivated. Preassessment can help identify the correct level of challenge.
-
-- SH 86: Give learners many opportunities, especially early on, for low-risk success.
-
-- SH 87: Providing rubrics can help learners plan the task and set positive expectations of their own performance, motivating them to complete the task.
-
-- SH 87: Targeted and timely feedback will help motivate learners for future action.
-
-- SH 88: Explain to learners in the feedback how their success and failure is in their control, and can be accomplished by effective studying to accomplish the goal. Explain that the results are not a result of personal characteristics.
-
-- SH 88: Provide learners with study strategies early in the course so they will stay motivated throughout the course.
-
-- SH 89: Give learners flexibility and small choices throughout the course to lead the learners to believe they are in control of their own learning.
-
-- SH 89: Provide moments for learners to reflect on their experiences to keep them motivated. Ask questions such as "What did you learn from this project?" and "What was the most valuable part of this assignment?" "How would you approach this differently in the future?"
-
-
-
-
 
 
 
@@ -430,11 +172,16 @@ Key to source legend:
     - Cites Rothkopf & Billington, 1979 and Cavalier & Klein, 1998
 - SB 364: Presenting learning objectives can allow learners to measure themselves to the objective instead of other learners.
 - SH 204: Presenting learning objectives is necessary as learners may have their own set of expectations to compete with.
+- SH 85: Use the learning objectives to align assessments and instruction, and clearly indiciating these objectives throughout will increase student motivation.
 
 **Question**: _Does presenting learning objectives promote learning of organization?_
 
 - SB 239: Learning objectives could be considered a form of pre-training. Pre-training exercises can promote organizational knowledge.
     - Cites Hilbert, Renkl, Kessler, and Reiss (2008) and Renkl, Hilbert, and Schworm (2009)
+- SH 48: Organization structures are not so much right or wrong, but appropriate to different contexts.
+    - Cites Eylon and Reif 1984
+- SH 53: Providing learners with organizational structures can greatly improve learning outcomes. Giving learners "advance organizers" can supercharge their knowledge structure.
+    - Cites Bower et al., 1969; Ausubel, 1960, 1978; Ausubel & Fitzgerald, 1962; Alexander, Frankiewicz, & Williams, 1979; Dean & Enemoh, 1983
 
 **Question**: _When and how should learning objectives be available to the learner?_
 
@@ -448,9 +195,34 @@ Key to source legend:
 
 ## Information
 
-**Question**: _What strategies are effective to promoting learner organization through presentation?_
+- SB 35-40, 45: Instructional design techniques are often bound by context; there are few absolute rules. Some of the most important factors that vary the context include a) learner prior knowledge, b) learner motivation, c) the goal of transfer (near/far), and  d) the types of tasks involved. Often, one experiment will not provide enough data, requires a meta analysis of multiple experiments to find these contextual factors.
+    - Cites Clark and Mayer, 2008; Mayer and Gallini, 1990
+
+**Question**: _How important is promoting organizational knowledge? What strategies are effective to promoting learner organization through presentation?_
+
+- SH 50: Learners tend to make simple and linear relationships in knowledge, which is vastly slower than a strongly connected network.
+    - Cites Bradshaw & Anderson, 1982; Reder & Anderson, 1980; Smith, Adams, & Schorr, 1978; DiSessa 1982; Catrambone, 1995, 1998
+- SH 52: Experts are greatly different than beginners in their knowledge organization. They use the highly connected models more easily and fluidly in application. Experts often make use of chunking, or combining information into small groups.
+    - Cites Ericsson, Chase, and Faloon 1980; Ericsson & Staszewski, 1989
+- SH 54: Learners tend to have superficial knowledge organizations, which makes them less effective at recall and learning new material.
+    - Cites Chi & VanLehn, 1991; Hinsley, Hayes, & Simon, 1977; Ross, 1987, 1989
+- SH 56: Expert organization results in far better recall of related information. Their knowledge organization is much more flexible as well.
+    - Cites Chase & Simon, 1973a, 1973b; Egan & Schwartz, 1979; Lesgold, et al., 1988; Soloway, Adelson, & Ehrlich, 1988
+- SH 57: Teachers can assist learners in building their organizational structures to learn more quickly and be able to transfer more effectively. Stories which relate facts to each other can improve recall.
+    - Cites Bradshaw and Anderson 1982
+- SH 60: Provide learners with concept maps, flowcharts, trees, and other visual representations of knowledge organization at the course level and every time at the lesson level. This will help learners develop deeper, better connected, more flexible organization of knowledge, and with it improve recall, retention, and applicability.
+- SH 61: Use compare and contrast and boundary cases to show organizing features to learners. Ask learners to make predictions based on these conditions.
+- SH 62: Explicitly make connections with prior knowledge.
+- SH 63: Design practice and application projects that force learners to deal with multiple organizing structures. Categorization and sorting tasks are particularly helpful in developing organizational knowledge.
+- SH 63-64: Asking students to draw their own concept map of their knowledge can expose the differences between expert connections and learner connections, and help them to develop more connected knowledge structures.
+- SH 64: Throughout practice and application exercises, monitor learners for issues with the way they organize knowledge.
+- SH 59-60: When planning practice and application exercises, identify tasks that will help build knowledge organization in addition to factual knowledge.
+- SH 58: Learners who are presented with compare and contrast scenarios are better "prepared to learn from a lecture or reading assignment"
+    - Cites Schwartz & Bransford, 1998
 
 **Question**: _How can the information be made relevant to the learner?_
+
+- SH 84: Identify your own values early in the course to encourage learners to understand those values and increase their motivation.
 
 **Question**: _Is it effective to focus student attention?_
 
@@ -462,6 +234,8 @@ Key to source legend:
 **Question**: _When is focusing student attention during presentation effective?_
 
 **Question**: _How can teacher expertise hinder creating effective information? What strategies can overcome it?_
+
+- SH 36: Explicitly show discipline-specific conventions. Conventions from other disciplines can interfere with the recall of new information.
 
 **Question**: _How much information can one person process at a time?_
 
@@ -483,7 +257,34 @@ Key to source legend:
 
 **Question**: _How can inappropriate prior knowledge hinder learning?_
 
+- SH 17: Inaccurate prior knowledge can severely hinder learning.
+    - Cites Alvermann, Smith, & Readance 1985
+- SH 20: Inappropriate prior knowledge can adversely impact a student's ability to integrate new knowledge.
+    - Cites Del Mas & Liu, 2007; Kaplan, Fisher, & Rogness, 2009; Spiro et al., 1989; Bartlett, 1932; Thonis, 1981
+- SH 21-22: Cultural knowledge can lead to misunderstanding factual knowledge
+    - Cites Ahmed, 1993; El Guindi, 1999; Wikan, 1982
+- SH 23: Learners will discard and resist information that conflicts with information they think is true.
+    - Cites Dunbar, Fugelsang, & Stein, 2007; Chinn & Malhotra, 2002; Brewer & Lambert, 2000; Fiske & Taylor, 1991; Alvermann, Smith, & Readance, 1985
+- SH 24-25: Wrong concepts and models are particularly difficult to overcome, such as those based on stereotypes and experiential knowledge.
+    - Cites Brown, 1983; Kaiser, McCloskey, & Proffitt, 1986; McCloskey, 1983; Taylor & Kowalski, 2004
+- SH 25: Wrong concepts and models are difficult to overcome because we are drawn to simplification and categorization.
+    - Cites Allport, 1954; Brewer, 1988; Fiske & Taylor, 1991
+
 **Question**: _What strategies are effective for dealing with inappropriate prior knowledge?_
+
+- SH 22: Learners should be taught explicitly the "conditions and context" of information presented to avoid hindering learning. Existing prior knowledge should be activated and then categorized to avoid misapplication.
+    - Cites Schwartz et al., 1999; Spiro et al., 1989; Minstrell, 1989, 1992
+- SH 24: Learners can update their inaccurate prior knowledge when presented with "explanations and evidence"
+    - Cites Sinatra, & Reynolds, 2007; Guzetti, Snyder, Glass, & Gamas, 1993; Chi, 2008; Chi & Roscoe, 2002
+- SH 25: Overcoming wrong concepts and models takes a great deal of persistence. It will not appear immediately in performance results.
+    - Cites Ram, Nersessian, & Keil, 1997; Gardner & Dalsing, 1986; Gutman, 1979; Confrey, 1990; McCloskey, Caramazza, and Green 1980; McCloskey, Caramazza, and Green
+- SH 26: Learners can be motivated to suppress incorrect models. Particularly removing time sensitivity and distractions can help learners to suppress incorrect models.
+    - Cites Monteith & Mark, 2005; Monteith, Sherman, & Devine, 1998; Finucane et al., 2000; Kahnemann & Frederick, 2002
+- SH 26: Another way to overcome wrong concepts and models is to use the "bridging" strategy, using other existing prior knowledge to combat the incorrect prior knowledge.
+    - Cites Brown, 1992; Brown & Clement, 1989; Clement, 1993
+- SH 35: When there is a pattern of misapplication of prior knowledge, start by showing where and where not the prior knowledge applies. Heuristics are an excellent tool for this problem.
+- SH 37: Asking students to predict based on their inaccurate prior knowledge and then testing the results can help to more quickly overcome the inaccurate prior knowledge. Ask learners to justify the reasoning.
+
 
 **Question**: _Are people more likely to remember facts or stories?_
 
@@ -491,10 +292,16 @@ Key to source legend:
 
 **Question**: _Do emotional appeals help or hinder learning?_
 
+- SH 85: Show passion and enthusiasm for the subject, which will make the students more curious about the subject.
+
 **Question**: _Can expertise in the subject hinder teaching?_
 
 - SB 12: Experts can be very biased in favor of their expertise, even when unwarranted.
     - Cites Chi 2006, Uhalde and Strohl 2006.
+- SH 52: Experts can assume beginners share they knowledge organization when teaching, which can greatly hinder learning.
+- SH 55: Experts are much more likely to be able to classify information in more useful patterns, and are often unaware they are using these schemas.
+    - Cites DeGroot 1965; Gobet & Charness, 2006; Chase & Simon, 1973a, 1973b
+- SH 59: Before creating your course or lecture, develop a concept map of your own knowledge on the subject. This will force you to overcome your bias towards deeper organization and teach your own organization with the factual knowledge.
 
 
 
@@ -503,9 +310,14 @@ Key to source legend:
 
 **Question**: _How can analogies and examples activate prior knowledge?_
 
+- SH 33: Analogies and examples can strongly connect existing prior knowledge to new information.
+
 **Question**: _When are worked examples more effective than practice?_
 
 **Question**: _Do learners do better after observing expert practice?_
+
+- SH 58: Walking learners through the expert analytical reasoning of a problem can help them see stronger relationships and connections.
+    - Cites Gentner, Loewenstein, & Thompson, 2003; McDaniel & Donnelly, 1996
 
 
 
@@ -560,6 +372,9 @@ Key to source legend:
 
 **Question**: _How important is practice to effective learning? How much practice is effective?_
 
+- SB 9: Expertise requires extensive practice, often more than 10 years. However, expertise training can be sped up using training simulation to less than 1/5 the time.
+    - Cites Ericsson 2006 and Cites Gott & Lesgold 2000.
+
 **Question**: _How much repetition is necessary to remember a concept? For how long?_
 
 **Question**: _When does practice stop being effective?_
@@ -570,6 +385,8 @@ Key to source legend:
 
 **Question**: _Is relevance important to effective practice? What strategies are effective?_
 
+- SH 84: Demonstrate the relevance of the material to the learner's current and future self.
+
 **Question**: _How can learner's know what is most relevant in practice?_
 
 **Question**: _How does the challenge level impact learning?_
@@ -577,6 +394,9 @@ Key to source legend:
 **Question**: _What is the best way to choose an appropriate challenge level?_
 
 **Question**: _What strategies can be used to keep learners engaged and motivated?_
+
+- SH 86: Give learners many opportunities, especially early on, for low-risk success.
+- SH 86: Keep the level of challenge appriopriate to the learner to keep learners motivated. Preassessment can help identify the correct level of challenge.
 
 **Question**: _Is it effective to focus student attention? When is focusing student attention during practice effective?_
 
@@ -638,13 +458,26 @@ Key to source legend:
 
 **Question**: _How do patterns of error impact course design?_
 
+- SH 31: Looking for patterns of errors in what student's do can help to identify inappropriate and inaccurate prior knowledge.
+
 **Question**: _What types of feedback are most effective during practice? What feedback is not effective?_
+
+- SH 78: The way students look at their successes and failure, also known as attributions, will greatly alter their motivations. If a learner believes success and failure are something they control, they will be more motivated. If they believe their reason for success and failure is external, they will lose motiviation.
+    - Cites Weiner, 1986
+- SH 58: Asking learners to explain correct answers can speed up the development of their knowledge organization.
+    - Chi et al., 1989
 
 **Question**: _How much feedback is effective? How much feedback is too much?_
 
 **Question**: _Do student need positive reinforcement in feedback on errors?_
 
+- SH 88: Explain to learners in the feedback how their success and failure is in their control, and can be accomplished by effective studying to accomplish the goal. Explain that the results are not a result of personal characteristics.
+- SH 77: Learners must believe they are capable of achieving their goals.
+    - Cites Bandura, 1997
+
 **Question**: _When is feedback most effective?_
+
+- SH 87: Targeted and timely feedback will help motivate learners for future action.
 
 **Question**: _Is peer feedback effective? When and what situations?_
 
@@ -661,7 +494,14 @@ Key to source legend:
 
 **Question**: _Is asking learner to explain their reasoning for their answers effective? Is it more effective to ask learners to explain the correct answer?_
 
+- SH 19: Learners often perform procedures without understanding the ideas behind them.
+    - Cites Berry & Broadbent, 1988; Reber & Kotovsky, 1997; Sun, Merrill, & Peterson, 2001
+
 **Question**: _Are learner predictions effective?_
+
+- SH 33: Asking a learner to predict the outcome of a new context based on their existing prior knowledge can improve recall of the new information.
+- SH 44: Getting the right answer is often not as critical as using existing knowledge to organize and predict answers. Beginners often focus on the right answer over the reasoned answer; experts are the opposite.
+
 
 
 
@@ -671,6 +511,12 @@ Key to source legend:
 **Question**: _How effective is activating prior knowledge to learning?_
 
 - SB Ch8: Cites a variety of techniques, nearly all of which produce large effect sizes on learner performance.
+- SH 15: "Students must connect what they learn to what they already know, interpreting incoming information, and even sensory perception, through the lens of their existing knowledge, beliefs, and assumptions"
+    - Cites Vygotsky, 1978; National Research Council, 2000; Bransford & Johnson, 1972; Resnick, 1983
+- SH 16: Activated prior knowledge greatly improves recall, by nearly double. In particular elaborative interrogation, asking a series of "why" questions, has a great impact.
+    - Cites Morris et al 1981; Kole and Healy 2007; Woloshyn, Paivio, & Pressley 1994
+- SH 17: Asking students to recall knowledge from previous courses improve integration of knowledge.
+    - Cites Peeck, Van Den Bosch and Kruepeling 1982; Garfield, Del Mas, and Chance 2007
 
 **Question**: _What are the most effect strategies to activate prior knowledge?_
 
@@ -683,6 +529,7 @@ Key to source legend:
 
 **Question**: _Is it better to review in a randomized order, or to segment the review topically?_
 
+- SH 31: Beginning lessons with activation of prior knowledge, and explicitly linking old information to new information, can greatly improve a learner's ability to integration new information.
 
 **Question**: _Is spaced learning effective?_
 
@@ -699,6 +546,7 @@ Key to source legend:
 
 - SB 13: There is both routine expertise and adaptive expertise. Adaptive expertise can be applied to multiple contexts.
     - Cites Neitfeld, Finney, Schraw, & McCrudden 2007.
+- SH 83: Real-world tasks can help transition goals from extrinsic and attainment to intrinsic.
 
 **Question**: _How can projects be made relevant to the learner?_
 
@@ -738,11 +586,13 @@ Key to source legend:
 
 **Question**: _How can one learn effective planning strategies?_
 
+- SH 88: Provide learners with study strategies early in the course so they will stay motivated throughout the course.
+
 **Question**: _Is it effective to see a comparison of an expert strategy versus a self devised strategy?_
 
-**Question**: _Is required reflection effective?_
+**Question**: _Is required reflection effective? What strategies are effective for reflection activities?_
 
-**Question**: _What strategies are effective for reflection activities?_
+- SH 89: Provide moments for learners to reflect on their experiences to keep them motivated. Ask questions such as "What did you learn from this project?" and "What was the most valuable part of this assignment?" "How would you approach this differently in the future?"
 
 
 
@@ -758,6 +608,8 @@ Key to source legend:
 **Question**: _What is the best method to set performance expectations?_
 
 **Question**: _How can rubrics be used effectively? Where is evidence effective?_
+
+- SH 87: Providing rubrics can help learners plan the task and set positive expectations of their own performance, motivating them to complete the task.
 
 **Question**: _Can heuristics be effective? Can self-assessment with heuristics be effective?_
 
@@ -783,8 +635,33 @@ Key to source legend:
 
 - SB 154: Site maps can improve learning; hierarchical structures are more helpful to novices than experts.
    - Cites Shapiro 2005.
+- SH 46: Humans are pattern recognition machines; we focus on constructing casual relationships, shared meanings, and perceptual similarities.
+- SH 47: Organization of thought has very real impacts on social organization and outcomes.
+    - Cites Levi-Strauss, 1969; Stone, 2000
 
 **Question**: _Is setting learner expectations effective? What are the best strategies?_
+
+- SH 77: Learners must be able to expect a positive outcome from their learning.
+    - Cites Carver & Scheier, 1998
+
+**Question**: _Does asking learners their goals at the beginning of a course improve outcomes?_
+
+- SH 69: The three ways to understand and consider learner motivation is a) the value of the goal and b) their expectations of that goal and c) whether or not the environment is supportive.
+    - Cites Atkinson, 1957, 1964; Wigfield & Eccles, 1992, 2000
+- SH 71: Goals are the basis of "motivated behavior".
+    - Cites Ryan, 1970; Mitchell, 1982; Elliot & Fryer, 2008
+- SH 71: Often learners have performance goals to project their reputation. This can cause learners to to either seek high performance, or more often, avoid low performance.
+    - Cites Dweck & Leggett, 1988; Elliot, 1999; Elliot & McGregor, 2001
+- SH 72: Learners who focus on learning goals rather than performance goals have better outcomes.
+    - Cites Barron & Harackiewicz, 2001; Harackiewicz, Barron, Taucer, Carter, & Elliot, 2000; Miller, Greene, Montalvo, Ravindran, & Nichols, 1996; Somuncuoglu & Yildirim, 1999; McGregor & Elliot, 2002
+- SH 72: Some learners have a goal to minimize and avoid work.
+    - Cites Meece & Holt, 1993
+- SH 73: Learners with multiple goals do better than learners with one goal.
+    - Cites Ford, 1992; Valle et al., 2003
+- SH 74-75: The value of the goal can be a) attainment (accomplishment), b) intrinsic (internal, process), or c) extrinsic (praise, recognition, money).
+    - Cites Wigfield and Eccles 1992, 2000
+- SH 76: Learner goals change over the period of a course. Learners can transition from extrinsic and attainment goals to intrinsic goals.
+    - Cites Hidi & Renninger, 2006
 
 **Question**: _Do learners automatically integrate knowledge?_
 
@@ -798,10 +675,13 @@ Key to source legend:
 
 **Question**: _Do choices improve or hinder learning?_
 
+- SH 89: Give learners flexibility and small choices throughout the course to lead the learners to believe they are in control of their own learning.
 
 
 
 ### Modules: Diagnostic assessment and knowledge spaces
+
+
 
 **Question**: _How important is prior knowledge to learning?_
 
@@ -809,7 +689,7 @@ Key to source legend:
     - Cites Chase and Simon, 1973; Miller, 1956; Hamilton, Hockey, and Rejman, 1977; Sweller 2005
 - SB Ch8: Entire chapter is dedicated to prior knowledge activation; see "Review and spaced learning" section.
     - Cites Dochy Segers and Buehl, 1999: "Prior knowledge has a large influence on student performance, explaining up to 81 percent of the variance in post-test scores."
-- SH Ch1: Entire first chapter is devoted to prior knowledge. 
+- SH Ch1: Entire first chapter is devoted to prior knowledge.
     - New knowledge is essentially just an integration with prior knowledge.
         - Cites Vygotsky, 1978; National Research Council, 2000; Bransford & Johnson, 1972; Resnick, 1983.
 - SL 89-90: "Memory Is Better for Information That Relates to Prior Knowledge".
@@ -821,24 +701,32 @@ Key to source legend:
     - Cites Kalyuga 2008. When less is more in cognitive diagnosis: A rapid online method for diagnosing learner task-specific expertise. Journal of Educational Psychology, 100, 603–612.
 - SE 408: Diagnostic assessment when learners lack self-regulation and learners are diverse in their prior knowledge.
 - SH 28: Diagnostic assessment effectively identifies areas of missing or inappropriate prior knowledge. Authors also suggest concept inventory type of questions during diagnostic assessment.
+- SH 86: Keep the level of challenge appriopriate to the learner to keep learners motivated. Preassessment can help identify the correct level of challenge.
+- SH 28: Diagnostic assessment can help to channel and activate existing prior knowledge, find areas of weaknesses, and to identity inappropriate and inaccurate existing knowledge.
 
 **Question**: _What are the best types of diagnostic assessments?_
 
 - SB 62: Diagnostic assessments can be used to evaluate metacognitive skills. This can help to determine an appropriate level of learner control.
     - 321-322: Provides an example of this sort of diagnostic assessment.
-   
+- SH 30: A concept map strategy can speed up diagnostic assessment by helping to identify missing and misconnected knowledge.
+- SH 29: In diagnostic assessment, ask students if they are a) familiar, b) know the facts, c) can explain it, and d) can apply the information.
+
 **Question**: _How accurate is self-assessment of prior knowledge?_
 
 - SB 318: Several studies suggest self-assessment is very poor.
     - Cites Stone 2000; Glenberg, Sanokci, Epstein, and Morris 1987; Eva, Cunnington, Reiter, Keane, and Norman 200; Glenberg 1992
 - SB Ch14: Diagnostic assessment is an ongoing event. It helps the learner to accurately identify their own skill level.
 - SH 29: If you ask learners to assess their own prior knowledge, be sure to know if they are a) just familiar, b) factual, c) conceptual, d) able to apply to various contexts.
+- SH 18: Declarative knowledge (what), and procedural knowledge (how) are very different, and often assumed to be the same. Often learners confident in declarative knowledge will assume procedural knowledge they don't have.
+    - Cites Clement 1982
 
 **Question**: _Is remediation effective to improving learning outcomes?_
 
 - SB 148-149: Delivering expected prior knowledge in methods that account for novices (graphical presentation) improves performance.
 - SB 154: "Expository organizers" can greatly improve score for unfamiliar learners.
    - Cites Mayer, Mathias, and Wetzell 2002.
+- SH 34: Identifying required prior knowledge and remediating where appropriate can greatly improve performance. This required knowledge may include conceptual, procedural, and application knowledge in addition to factual knowledge.
+
 
 **Question**: _What methods can be used to assess learner organizational knowledge?_
 
@@ -880,6 +768,9 @@ Key to source legend:
 ### Community and Discussion: Mentoring
 
 **Question**: _Is mentoring effective for learning outcomes?_
+
+- SH 79: Whether or not the learner sees the environment as supportive will alter their belief that they control the outcomes.
+    - Cites Ford, 1992
 
 **Question**: _Is mentoring more effective synchronously or asynchronously?_
 
