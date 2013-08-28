@@ -121,6 +121,46 @@ Key to source legend:
     - Cites Marcus, Cooper, and Sweller (1996)
 - SB 105-106: To improve cognitive performance, describe visuals with audio narration.
     - Cites Mayer (2005), Ginns (2005), Harskamp, Mayer, & Suhre, 2007
+- SB 112: "Manage attention in the design of instructional environments in ways that (1) optimize attention capacity, (2) direct attention to important instructional content, and (3) minimize divided attention in order to devote limited cognitive resources to learning."
+- SB 115: "Attention during learning is influenced by (1) layout and features of the instructional materials and learning environment, (2) learner background knowledge, goals, and metacognitive skills, and (3) assignments during learning, such as questions."
+- SB 116: To support learner focus and attention, manage the environment. Good lighting and snacks help!
+- SB 116: To sustain learner attention, manage their fatigue. Alter between types of activities and build in regular breaks.
+- SB 117: To support learner attention, find the right balance of demands. Too much can be paralyzing, too little and there's no effort.
+- SB 117: Use competency demonstrations to keep learners focused and staying attention.
+- SB 118: Asking frequent questions can sustain learner attention and focus.
+- SB 118-119: Instructor contact with the learner can increase engagement by about 10%.
+    - Cites Rosenshine and Stevens (1986)
+- SB 119-120: Material pacing is critical to sustaining learner attention. A "relatively rapid pace" sustains attention.
+    - Cites Anderson & Torrey, 1995 and Brophy and Good, 1986
+- SB 120: Humans are excellent at filtering out distractions if we know where to focus.
+    - Cites Cherry, 1953
+- SB 121-124: Cueing, or signaling, can help to focus learner attention on critical aspects. Examples are arrows, bolding text, emphasizing spoken words...
+    - Cites de Koning et al 2007, Mautone and Mayer 2001, Brophy and Good 1986; Rickards, Fajen, Sullivan, & Gillespie, 1997
+- SB 124-128: Insert questions into information, presentation, or instruction. This helps to focus learner attention.
+    - Cites Van den Broek, Risden, Tzeng, Trabasso, and Brasche 2001; McCrudden and colleagues 2005
+- SB 128-129: Include the learning objectives to help learners focus their attention. Reiterate the learning objectives in information, practice, and assignments.
+    - Cites Rothkopf & Billington, 1979; Cavalier & Klein, 1998
+- SB 130: Removing divided attention relies on three factors: a) inputs and outputs, b) difficulty of task, c) prior experience.
+    - Cites Spelke, 1976
+- SB 131-134: Integrating text and graphics can help reduce distractions.
+    - Cites Mayer 2005, Tindall-Ford, Chandler, and Sweller 1997; Clark and Mayer 2008
+- SB 135: Keep all the instructions in one medium (computer, paper, etc).
+    - Cites Cerpa, Chandler, and Sweller (1996)
+- SB 141: "Be sure there is a knowledge base in working memory for integrating new content by: (1) activating appropriate prior knowledge, (2) compensating for missing prior knowledge, and (3) mini- mizing the activation of irrelevant prior knowledge."
+- SB 142-144: Presenting a relevant problem, and discussing it as a group, effectively activates prior knowledge.
+    - Cites Schmidy and Moust 2000
+- SB 144-145: Asking and answering questions about relevant prior knowledge will activate it. You can also ask learners to form their own questions. Particularly, rendering the relationships between prior knowledge is effective (concept maps).
+    - Cites Pressley, Wood, Woloshyn, Martin, King, & Menke, 1992; Gurlitt, Renkl, Motes, and Hauser 2006
+- SB 145-148: Use "comparative advance organizers" to activate prior knowledge. This is a presentation that relates new information to existing information. An effective organizer explicitly links concepts.
+    - Cites Ausubel & Youssef, 1963; Mayer and Wittrock 2006; Mayer, 1983; Kloster and Winne 1989
+- SB 150-153: A pre-lesson case analysis ask learners to read about a cases before presenting new information. This can help to activate prior knowledge. Using multiple cases can show different perspectives.
+    - Cites Bransford, Barron, Pea, Meltzoff, Kuhl, Bell, Stevens, Schwartz, Vye, Reeves, Roschelle, & Sabelli, 2006; Schwartz & Bransford, 1998
+- SB 153-155: An "expository advance organize" outlines relevant prior knowledge at the beginning of a lesson.
+    - Cites Mayer, Mathias, and Wetzell 2002; Clark and Mayer 2007; Shapiro 2005
+- SB 155-158: Avoid activating inappropropriate prior knowledge, such as seductive details. They can severely hinder learning.
+    - Cites Garner, Gillingham, & White, 1989; Mayer 2005; Clark & Mayer, 2008; Harp and Mayer 1998
+- SB 158: If the learners already have the prior knowledge, activating it might not be necessary.
+    - Clark, Nguyen, & Sweller, 2006
 
 
 
