@@ -90,18 +90,13 @@
 ## Routing
 
 - /, /login, /settings, /logout, /terms, /contact ...
-    - ui/index
+- /learn, /learn/*
+- /contribute, /contribute/*
+- /analyze, /analyze/*
+- /moderate, /moderate/*
+- /mentor, /mentor/*
+    - ui/index.html
 - /api/*
     - api/index.py
-- /learn, /learn/*
-    - ui/learn
-- /contribute, /contribute/*
-    - ui/contribute
-- /analyze, /analyze/*
-    - ui/analyze
-- /moderate, /moderate/*
-    - ui/moderate
-- /mentor, /mentor/*
-    - ui/mentor
 - /blog, /support, /questions, /feedback, /docs, /api/docs ...
     - External applications
