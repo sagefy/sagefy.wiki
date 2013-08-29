@@ -2,6 +2,7 @@
 - **Server**: [Chef](https://github.com/opscode/chef) with [Vagrant](http://www.vagrantup.com/)
     - **CDN**: [CloudFlare](https://www.cloudflare.com/)
         - Only the Core runs on a web-server, rest are just static to end users
+    - [uWSGI](http://uwsgi-docs.readthedocs.org/en/latest/) on [Nginx](http://wiki.nginx.org/Main)
     - Deployment
     - Local development
         - Development test data
