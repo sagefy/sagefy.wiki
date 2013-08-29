@@ -36,7 +36,7 @@
     - See [ember.js](http://emberjs.com/guides/models/the-rest-adapter/) models too
 - **Test suites**
     - Javascript: [Cucumber.js](https://github.com/cucumber/cucumber-js), [CasperJS](http://casperjs.org/), [Jasmine](http://pivotal.github.io/jasmine/)/[Mocha](http://visionmedia.github.io/mocha/)/[QUnit](http://qunitjs.com/) where needed, [JSHint](http://www.jshint.com/), [PhantomCSS](https://github.com/Huddle/PhantomCSS)
-    - Python: [unittest](http://docs.python.org/2/library/unittest.html), [Behave](http://pythonhosted.org/behave/), [pep8](http://www.python.org/dev/peps/pep-0008/)
+    - Python: [unittest](http://docs.python.org/2/library/unittest.html), [Behave](http://pythonhosted.org/behave/), [pep8](http://www.python.org/dev/peps/pep-0008/) [pep8.py](http://pep8.readthedocs.org/en/latest/intro.html)
 - **Transactional email** - [Mandrill](http://mandrill.com/) or [Amazon SES](http://aws.amazon.com/ses/)
 - **UIs**
     - Style compiler - [Stylus](http://learnboost.github.io/stylus/)
