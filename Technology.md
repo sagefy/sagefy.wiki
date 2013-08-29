@@ -12,8 +12,8 @@
 - **Memory, ORM caching**: [Redis](http://redis.io/documentation)
 - **Search**: Redis autocomplete, then [ElasticSearch](https://github.com/elasticsearch/elasticsearch)
 - **Primary ORM**: [SQLAlchemy](http://www.sqlalchemy.org/) with [Flask-SQLAlchemy](http://pythonhosted.org/Flask-SQLAlchemy/)
-- **Documentation**: Github Wiki, 
-    - **API Doc**: Some Markdown system for API, with TOC, Graphviz Dot, Code, and Templating support that builds statically
+- **Documentation**: Github Wiki
+    - **API Doc**: [Sphinx](http://sphinx-doc.org/) from inline docstrings using the [NumPy](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt) convention
     - **Versioning**: [SemVer](http://semver.org/)
 - **Version control**: [GitHub](http://github.com/)
 - **Machine learning**: [NumPy](http://www.numpy.org/) + [SciPy](http://www.scipy.org/) + [Scikit-Learn](http://scikit-learn.org/stable/)
