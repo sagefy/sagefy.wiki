@@ -161,7 +161,30 @@ Key to source legend:
     - Cites Garner, Gillingham, & White, 1989; Mayer 2005; Clark & Mayer, 2008; Harp and Mayer 1998
 - SB 158: If the learners already have the prior knowledge, activating it might not be necessary.
     - Clark, Nguyen, & Sweller, 2006
-
+- SE 133-141, 144-146: Either have text on screen, or narrate the graphics on screen. "Do not add on-screen text to narrated graphics." Learners will use their visual processing when it isn't needed and it will increase cognitive load.
+    - Cites Mayer 2001a, Mayer 2005b; Craig, Gholson, & Driscoll, 2002; Mayer, Heiser, & Lonn, 2001; Moreno & Mayer, 2002a; Kalyuga, Chandler, and Sweller 1999, 2000; Kalyuga, Chandler, and Sweller 2004; Jamet and Le Bohec 2007; Moreno and Mayer 2002b; Mayer and Johnson 2008
+- SE 137: Learning styles have no evidence to support altering instructional formats despite their popularity.
+    - Cites Pashler, McDaniel, Rohrer, and Bjork (2008)
+- SE 141-144: Some situations call for on screen text even when there is audio.
+    - a) If there is nothing visual to display.
+    - b) If the pacing is very slow
+    - c) Non-native speakers
+    - d) Learning disabilities
+    - e) New keywords
+    - f) Signaling the learner's attention
+    - Cites Mayer, 2005b, 2009
+- SE 151-154: Keep to the learning objectives; do not add material that does not support learning objectives.
+    - Cites Mayer and Moreno 2003; Garner, Gillingham, & White, 1989; Bishop, Amankwaita, and Cates (2008); Mayer & Johnson, 2010; Svetcov, 2000; Dewey 1913; Moreno and Mayer 2000a; Knez and Hygge 2002; Ransdell and Gilroy 2001; Mayer, 1993; Mayer, Sims, & Tajika, 1995; Dewey, 1913; Harp and Mayer 1998; Harp and Mayer 1998; Mayer, Heiser, and Lonn 2001; Sanchez and Wiley 2006; Butcher 2006; Scheiter, Gerjets, Huk, Imhof, and Kammerer 2009; Mayer, Hegarty, Mayer, and Campbell 2005
+- SE 153-159: Do not add extra audio, such as background music or sound effects. It will not improve engagement and it will increase cognitive load.
+    - Cites Bishop, Amankwaita, and Cates (2008); Mayer & Johnson, 2010; Svetcov, 2000; Dewey 1913; Moreno and Mayer 2000a; Knez and Hygge 2002; Ransdell and Gilroy 2001
+- SE 159-164: Do not add graphics that do not support the learning objectives. They can distract, disrupt, and seduce the learner and add cognitive load.
+    - Cites Mayer, 1993; Mayer, Sims, & Tajika, 1995; Dewey, 1913; Harp and Mayer 1998; Harp and Mayer 1998; Mayer, Heiser, and Lonn 2001; Sanchez and Wiley 2006
+- SE 164-166: Prefer simple graphics, such as basic line drawings, to detailed or complex graphics.
+    - Cites Butcher 2006; Scheiter, Gerjets, Huk, Imhof, and Kammerer 2009;  Mayer, Hegarty, Mayer, and Campbell 2005
+- SE 166-172: Do not add words to the lesson, either visually or graphically, that do not support learning objectives. An example is motivational stories.
+    - Cites Mayer, Heiser, and Lonn 2001; Lehman, Schraw, McCrudden, and Hartley 2007; Mayer, Griffith, Jurkowitz, and Rothman, 2008; Mayer, Bove, Bryman, Mars, & Tapangco, 1996; Mayer, 2001a; Mayer, Deleeuw, and Ayres 2007; Mayer and Jackson 2005
+- SE 173: "Signaling includes using headings, bold, italics, underlining, capital letters, larger font, color, white space, arrows, and related techniques to draw the learner’s attention to specific parts of the display or page."
+    - Cites de Koning, Tabbers, Rikers, & Paas, 2010; Harp & Mayer, 1997; Mautone & Mayer, 2001; Mautone & Mayer, 2001; Mayer, 2005b; Mayer & Moreno, 2003
 
 
 
