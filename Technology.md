@@ -12,7 +12,8 @@
 - **Memory, ORM caching**: [Redis](http://redis.io/documentation)
 - **Search**: Redis autocomplete, then [ElasticSearch](https://github.com/elasticsearch/elasticsearch)
 - **Primary ORM**: [SQLAlchemy](http://www.sqlalchemy.org/) with [Flask-SQLAlchemy](http://pythonhosted.org/Flask-SQLAlchemy/)
-- **Documentation**: Github Wiki, [Sphinx](http://sphinx-doc.org/) for API
+- **Documentation**: Github Wiki, 
+    - **API Doc**: Some Markdown system for API, with TOC, Graphviz Dot, Code, and Templating support that builds statically
     - **Versioning**: [SemVer](http://semver.org/)
 - **Version control**: [GitHub](http://github.com/)
 - **Machine learning**: [NumPy](http://www.numpy.org/) + [SciPy](http://www.scipy.org/) + [Scikit-Learn](http://scikit-learn.org/stable/)
@@ -44,8 +45,9 @@
     - JS utilities - [Select2](http://ivaynberg.github.io/select2/), [Moment](http://momentjs.com/), [Uglify](https://github.com/mishoo/UglifyJS), [Intro.js](http://usablica.github.io/intro.js/)
     - JS data visualization - [D3.js](http://d3js.org/)
     - JS boilerplate - Custom built
+    - JS documentation - [Docco](http://jashkenas.github.io/docco/)
     - JS templates - [Handlebars](http://handlebarsjs.com/)
-    - User content template system - [Markdown](http://daringfireball.net/projects/markdown/) with extensions for [Tex](http://www.tug.org/)
+    - User content template system - [Markdown](http://daringfireball.net/projects/markdown/) with extensions for [Tex](http://www.tug.org/), Footnotes, Tables, Code, Graphviz Dot, Media Embeds, Definition Lists, Super/subscript -- See [Pandoc](http://johnmacfarlane.net/pandoc/)
     - Compilation - [Grunt](http://gruntjs.com/) & [Bower](http://sindresorhus.com/bower-components/)
     - Search engine access - [Node seo server](https://npmjs.org/package/seoserver)
 - **Monitoring** - [Pingdom](https://www.pingdom.com/), [New Relic](http://newrelic.com/) (Free)
