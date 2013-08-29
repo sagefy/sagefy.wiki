@@ -45,6 +45,7 @@
     - JS data visualization - [D3.js](http://d3js.org/)
     - JS boilerplate - Custom built
     - JS templates - [Handlebars](http://handlebarsjs.com/)
+    - User content template system - [Markdown](http://daringfireball.net/projects/markdown/) with extensions for [Tex](http://www.tug.org/)
     - Compilation - [Grunt](http://gruntjs.com/) & [Bower](http://sindresorhus.com/bower-components/)
     - Search engine access - [Node seo server](https://npmjs.org/package/seoserver)
 - **Monitoring** - [Pingdom](https://www.pingdom.com/), [New Relic](http://newrelic.com/) (Free)
