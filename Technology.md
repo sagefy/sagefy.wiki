@@ -35,18 +35,18 @@
     - Put verbs in params: `_method`
     - See [ember.js](http://emberjs.com/guides/models/the-rest-adapter/) models too
 - **Test suites**
-    - Javascript: [Cucumber.js](https://github.com/cucumber/cucumber-js), [CasperJS](http://casperjs.org/), [Jasmine](http://pivotal.github.io/jasmine/)/[Mocha](http://visionmedia.github.io/mocha/)/[QUnit](http://qunitjs.com/) where needed, [JSHint](http://www.jshint.com/), [PhantomCSS](https://github.com/Huddle/PhantomCSS)
+    - Script: [Cucumber.js](https://github.com/cucumber/cucumber-js), [CasperJS](http://casperjs.org/)/[Jasmine](http://pivotal.github.io/jasmine/)/[Mocha](http://visionmedia.github.io/mocha/)/[QUnit](http://qunitjs.com/) where needed, [JSHint](http://www.jshint.com/), [PhantomCSS](https://github.com/Huddle/PhantomCSS), [Istanbul](https://github.com/gotwarlost/istanbul)
     - Python: [unittest](http://docs.python.org/2/library/unittest.html), [Behave](http://pythonhosted.org/behave/), [pep8](http://www.python.org/dev/peps/pep-0008/) [pep8.py](http://pep8.readthedocs.org/en/latest/intro.html), [Coverage.py](http://nedbatchelder.com/code/coverage/)
 - **Transactional email** - [Mandrill](http://mandrill.com/) or [Amazon SES](http://aws.amazon.com/ses/)
 - **UIs**
     - Style compiler - [Stylus](http://learnboost.github.io/stylus/)
     - Style framework, boilerplate - Custom, based on [TWBootstrap](http://getbootstrap.com/), [HTML5 B](http://html5boilerplate.com/), and [Foundation](http://foundation.zurb.com/)
-    - JS frameworks - [Coffeescript](http://coffeescript.org/), [jQuery](http://jquery.com/), [Ember.js](http://emberjs.com/) or [Backbone.js](http://backbonejs.org/), [Require.js](http://requirejs.org/), [Modernizr](http://modernizr.com/)
-    - JS utilities - [Select2](http://ivaynberg.github.io/select2/), [Moment](http://momentjs.com/), [Uglify](https://github.com/mishoo/UglifyJS), [Intro.js](http://usablica.github.io/intro.js/)
-    - JS data visualization - [D3.js](http://d3js.org/)
-    - JS boilerplate - Custom built
-    - JS documentation - [Docco](http://jashkenas.github.io/docco/)
-    - JS templates - [Handlebars](http://handlebarsjs.com/)
+    - Script frameworks - [Coffeescript](http://coffeescript.org/), [jQuery](http://jquery.com/), [Ember.js](http://emberjs.com/) or [Backbone.js](http://backbonejs.org/), [Require.js](http://requirejs.org/), [Modernizr](http://modernizr.com/)
+    - Script utilities - [Select2](http://ivaynberg.github.io/select2/), [Moment](http://momentjs.com/), [Uglify](https://github.com/mishoo/UglifyJS), [Intro.js](http://usablica.github.io/intro.js/)
+    - Script data visualization - [D3.js](http://d3js.org/)
+    - Script boilerplate - Custom built
+    - Script documentation - [Docco](http://jashkenas.github.io/docco/)
+    - Script templates - [Handlebars](http://handlebarsjs.com/)
     - User content template system - [Markdown](http://daringfireball.net/projects/markdown/) with extensions for [Tex](http://www.tug.org/), Footnotes, Tables, Code, Graphviz Dot, Media Embeds, Definition Lists, Super/subscript -- See [Pandoc](http://johnmacfarlane.net/pandoc/) & [MathJax](http://www.mathjax.org/)
     - Compilation - [Grunt](http://gruntjs.com/) & [Bower](http://sindresorhus.com/bower-components/)
     - Search engine access - [Node seo server](https://npmjs.org/package/seoserver)
