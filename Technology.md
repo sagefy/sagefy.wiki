@@ -37,16 +37,23 @@
 - **Test suites**
     - Python: 
         - BDD: [Behave](http://pythonhosted.org/behave/)
-        - Unit: [unittest](http://docs.python.org/2/library/unittest.html)
+        - Unit: [unittest](http://docs.python.org/2/library/unittest.html) via [nose](https://nose.readthedocs.org/en/latest/)
         - Lint: [pep8](http://www.python.org/dev/peps/pep-0008/) via [pep8.py](http://pep8.readthedocs.org/en/latest/intro.html)
         - Coverage: [Coverage.py](http://nedbatchelder.com/code/coverage/)
+        - Mock:
+        - Performance:
+        - Security:
+        - i18n:
     - Script: 
         - BDD: [Cucumber.js](https://github.com/cucumber/cucumber-js)
         - Unit: [CasperJS](http://casperjs.org/)/[Jasmine](http://pivotal.github.io/jasmine/)/[Mocha](http://visionmedia.github.io/mocha/)/[QUnit](http://qunitjs.com/) where needed
         - Lint: [JSHint](http://www.jshint.com/)
         - Coverage: [Istanbul](https://github.com/gotwarlost/istanbul)
+        - Mock:
+        - Performance:
+        - i18n:
     - Style:
-        - Diff: [PhantomCSS](https://github.com/Huddle/PhantomCSS)
+        - Visual: [PhantomCSS](https://github.com/Huddle/PhantomCSS)
 - **Transactional email** - [Mandrill](http://mandrill.com/) or [Amazon SES](http://aws.amazon.com/ses/)
 - **UIs**
     - Style compiler - [Stylus](http://learnboost.github.io/stylus/)
