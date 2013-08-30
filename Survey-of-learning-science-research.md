@@ -185,7 +185,51 @@ Key to source legend:
     - Cites Mayer, Heiser, and Lonn 2001; Lehman, Schraw, McCrudden, and Hartley 2007; Mayer, Griffith, Jurkowitz, and Rothman, 2008; Mayer, Bove, Bryman, Mars, & Tapangco, 1996; Mayer, 2001a; Mayer, Deleeuw, and Ayres 2007; Mayer and Jackson 2005
 - SE 173: "Signaling includes using headings, bold, italics, underlining, capital letters, larger font, color, white space, arrows, and related techniques to draw the learner’s attention to specific parts of the display or page."
     - Cites de Koning, Tabbers, Rikers, & Paas, 2010; Harp & Mayer, 1997; Mautone & Mayer, 2001; Mautone & Mayer, 2001; Mayer, 2005b; Mayer & Moreno, 2003
-
+- SH 95: "To develop mastery, students must acquire component skills, practice integrating them, and know when to apply what they have learned."
+- SH 96: There is a four-stage development cycle to mastery:
+    - a) unconscious incompetence
+    - b) conscious incompetence
+    - c) conscious competence
+    - d) unconscious competence
+    - Cites Sprague and Stuart 2000
+- SH 98: Experts organize information "into large, conceptual chucks" with aids with applying the knowledge flexibly; experts more quickly recognize patterns; experts are more likely to be able to traverse contexts
+    - Cites Chase & Simon, 1973b; Chase & Ericsson, 1982; Koedinger & Anderson, 1990; DeGroot, 1965; Anderson, 1992; Chase & Simon, 1973a; Koedinger & Anderson, 1990; Blessing & Anderson, 1996; Smith & Chamberlin, 1992; Lansdown, 2002; Beilock, Wierenga, & Carr, 2002; Chi, Feltovich, & Glaser, 1981; Larkin et al., 1980; Boster & Johnson, 1989
+- SH 99: The "expert blind spot" is when experts are "blind" to what learners fully need to know. Often seemingly simple skills are the combination of other skills.
+    - Cites Nickerson, 1999; Hinds, 1999; Nathan & Koedinger, 2000; Nathan & Petrosino, 2003
+- SH 100: Novices tend to have lower performance in part of lacking all the component skills.
+    - Cites Resnick, 1976; Lovett 2001
+- SH 100: Experts must be able to decompose their knowledge and complex tasks so learners can practice the individual component skills. Computer-based programs that strengthen weak component skills have been shown to greatly improve their performance.
+    - Cites Koedinger and Anderson 1990; Koedinger & Anderson, 1993; Lovett 2001; Anderson et al., 1995; Singley, 1995; Ritter et al., 2007; Anderson, Conrad, & Corbett, 1989
+- SH 102: Whole-task practice is preferable to componetization if the task is either simple or if the task can't be broken down.
+    - Cites Wightman & Lintern, 1985; Naylor & Briggs, 1963; Teague, Gittelman, & Park, 1994
+- SH 102: Usually, building component skills and then combining them is more effective that whole-task practice. The skill level of the learner will greatly impact how much break-down is needed.
+    - Cites White & Frederickson, 1990; Wightman & Lintern, 1985; Salden, Paas, & van Merrienboer, 2006; Clarke, Ayres, & Sweller, 2005; Kalyuga, Ayres, Chandler, & Sweller, 2003
+- SH 103: Humans can't multitask, the performance degrades when a learner is asked to do more than one thing at a time. Experts at skills are more likely to be able to perform multiple tasks at a time.
+    - Cites Kahnemann, 1973; Navon & Gopher, 1979; Wickens, 1991; Strayer and Johnston 2001; Smith & Chamberlin, 1992; Lansdown, 2002; Beilock, Wierenga, & Carr, 2002
+- SH 105: Scaffolding, or letting learners focus on one task at a time before integrating skills, is highly effective. Worked examples are an example of scaffolding.
+    - Cites Clarke, Ayres, and Sweller 2005, Sweller & Cooper, 1985; Cooper & Sweller, 1987; Paas & van Merrienboer, 1994
+- SH 106: Not all reductions to cognitive load promote learning; learners need to fully use their cognitive capacity on the task at hand rather than being distracted.
+    - Cites Paas, Renkl, & Sweller, 2003, 2004
+- SH 107: Asking learners to apply their knowledge promotes near- and far-transfer. Transfer, by human nature, is not automatic and less likely to work when the contexts vary more.
+    - Cites Singley & Anderson, 1989; McKeough, Lupart, & Marini, 1995; Thorndike & Woodworth, 1901; Reed, Ernst, & Banerji, 1974; Singley, 1995; Cognition and Technology Group at Vanderbilt, 1994; Singley & Anderson, 1989; Holyoak & Koh, 1987
+- SH 107: Learners often fail to apply knowledge to contexts due to context dependence of their knowledge.
+    - Cites Mason Spencer & Weisberg, 1986; Perfetto, Bransford, & Franks, 1983
+- SH 108: Learner can fail to apply knowledge when their do not have a sufficient knowledge of the component skills.
+- SH 109: Learners are more capable of applying knowledge when they can "combine concrete experience within particular contexts and abstract knowledge that crosscuts contexts". Practicing knowledge in multiple contexts promotes application and far-transfer.
+    - Cites Schwartz et al., 1999; Judd, 1908; Gick & Holyoak, 1983
+- SH 110: Structured comparisions promote transfer of knowledge to various contexts.
+    - Cites Loewenstein, Thompson, and Gentner 2003; Gentner, Holyoak, & Kokinov, 2001; Catrambone & Holyoak, 1989; Holyoak & Koh, 1987; Klahr & Carver, 1988; Biederman & Shiffrar, 1987; Brown & Kane, 1988
+- SH 111: Focusing learner attention during study and application questions and projects can also help promote far-transfer.
+    - Cites Gick & Holyoak, 1980; Perfetto et al., 1983; Klahr & Carver, 1988; Bassok, 1990
+- SH 113: Get help from an intermediate level learner, or someone outside your own discipline, to help decompose your expert knowledge.
+- SH 114: Review existing educational materials to discover ways to decompose tasks.
+- SH 114: Diagnosing and correctly weak component skills will help learners to develop mastery.
+- SH 115-116: Scaffolding, or isolated practice, can help learners be more ready to transfer knowledge to other contexts.
+- SH 115: Practice to the point of fluency is required before attempting application of knowledge.
+- SH 117: Performance criteria should explicitly require component integration to promote transfer.
+- SH 118: Ask learners to take an idea and generalize it over various contexts.
+- SH 118: Use compare and contrast to help learners transfer knowledge to appriopriate contexts.
+- SH 119: "Specify Context and Ask Students to Identify Relevant Skills or Knowledge" and "Specify Skills or Knowledge and Ask Students to Identify Contexts in Which They Apply"
 
 
 
