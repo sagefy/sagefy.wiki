@@ -7,6 +7,7 @@
 - Setup CI and test suite
 - Build contributor API (MVP)
 - Build contributor UI (MVP)
+    - [[Contributor Screen Requirements]]
 - Refine contributor API & UI
 - Build learner API (MVP)
 - Build learner UI (MVP)
