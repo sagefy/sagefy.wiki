@@ -1,9 +1,8 @@
 ## Ordering
 
 - √ Determine technological stacks
+- √ Create a style guide for all UIs
 - Setup servers and development process (deployment, local development)
-- Create a style guide for all UIs
-- Create a boilerplate for UIs
 - Create account process in core
 - Setup CI and test suite
 - Build contributor API (MVP)
