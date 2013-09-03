@@ -22,7 +22,3 @@
 ## Style guide
 
 - Currently available at `/` in the Grunt system; will be moved to `/styleguide`
-
-## Requirements and wireframes
-
-- Available on dropbox, will list URLs
