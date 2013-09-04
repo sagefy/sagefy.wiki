@@ -18,6 +18,7 @@
 - **Version control**: [GitHub](http://github.com/)
 - **Machine learning**: [NumPy](http://www.numpy.org/) + [SciPy](http://www.scipy.org/) + [Scikit-Learn](http://scikit-learn.org/stable/)
 - **Continuous integration**: [TravisCI](https://travis-ci.org/)
+- **Dependency manager**: [DavidDM](https://david-dm.org/)
 - **Blogging**: [Wordpress.com](http://wordpress.com)
 - **Feedback**: Github Issues, [StackOverflow](http://stackoverflow.com), [UserVoice](http://uservoice.com)
 - **Media page**: [Totemapp](http://totemapp.com)
