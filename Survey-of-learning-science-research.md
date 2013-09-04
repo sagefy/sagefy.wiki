@@ -230,7 +230,50 @@ Key to source legend:
 - SH 118: Ask learners to take an idea and generalize it over various contexts.
 - SH 118: Use compare and contrast to help learners transfer knowledge to appriopriate contexts.
 - SH 119: "Specify Context and Ask Students to Identify Relevant Skills or Knowledge" and "Specify Skills or Knowledge and Ask Students to Identify Contexts in Which They Apply"
-
+- SH 126-127: Practice and feedback are an endless loop towards a goal, and both are equally critical to developing skills.
+- SH 127-128: Deliberate practice is far more effective than general practice. Deliberate practice focuses on area of weakness while receiving observation and feedback. Deliberate practice is the defining difference between experts.
+    - Cites Ericsson, Krampe, & Tescher-Romer, 2003; Ericsson & Lehmann, 1996; Ericsson & Charness, 1994
+- SH 128: Targeted feedback helps learners to focus and greatly improves learning outcomes.
+    - Cites Rothkopf and Billington 1979
+- SH 128-129: Experts often do not make their feedback clear enough to learners, which interferes with deliberate practice. Tying the feedback to the learning objective can clarify the goal.
+- SH 129-130: Teachers can help target feedback more clearly by using a rubric, which supports deliberate practice.
+    - Cites Goodrich Andrade 2001; Nelson 1990
+- SH 130: Target feedback only works when the level of challenge is in the right balance for the learner.
+    - Cites Ericsson, Krampe, & Tesch-Romer, 2003
+- SH 131: One-on-one tutoring can greatly help teachers to identify a correct level of challenge for the learner.
+    - Cites Anderson, Corbett, Koedinger, & Pelletier, 1995; Bloom, 1984; Merrill, Reiser, Ranney, & Trafton, 1992
+- SH 131: Teachers who regularly adjust the challenge level at the group level improve learning outcomes.
+    - Cites Clarke, Ayres, and Sweller 2005
+- SH 132: Instructional scaffolding helps learners to target skills at the right challenge level. Scaffolding adds structure and support to the challenge, and slowly removes the support over time.
+    - Cites Palincsar and Brown 1984
+- SH 132-133: Scaffolds can be simple textual or diagram prompts; they do not necessarily need to be from a person directly.
+    - Cites Bereiter & Scardamalia, 1987
+- SH 133: Scaffolding supports learner motiviation.
+    - Cites Csikszentmihalyi, 1991
+- SH 133-136: Effective practice requires both quality and quantity. Often, beginning students are given too great a challenge, while advanced learners are given too little challenge.
+    - Cites Healy, Clawson, & McNamara, 1993; Martin, Klein, & Sullivan, 2007
+- SH 137-138: Targeted and goal-directed feedback provides learners with a map.
+- SH 139: There are two major types of feedback: formative and summative. Formative feedback tries to support the learner in future practiec, summative is the final assessment given.
+- SH 139-140: Feedback is more effective when it is specific rather than general.
+    - Cites Black & William, 1998; Cardelle & Corno, 1981; Balzer et al., 1989; McKendree, 1990
+- SH 140-141: Too much feedback can impose cognitive overload and hinder learning.
+    - Cites Lamburg, 1980; Shuman, 1979
+- SH 142 The most effective feedback tends to happen immediately; frequency is not as important as timeliness.
+    - Cites Hattie & Timperley, 2007; Traxler & Gernsbacher, 1992; Mathan & Koedinger, 2005
+- SH 145: A diagnostic assessment helps to support deliberate practice by providing the right level of challenge.
+- SH 145: Making goals explicit can help support deliberate practice via targeted feedback.
+- SH 146: Rubrics can help support deliberate practice by showing learners where to focus.
+- SH 146: Find opportunities to build more, and smaller scale, practice into the course.
+- SH 146-147: Add scaffolding to practice and application to support the appropriate level of challenge.
+- SH 147: Set expectations for how much practice is necessary to achieve the goal.
+- SH 147: Show examples of how much practice is required and what that practice looks like.
+- SH 147: When there is a pattern of misinterpretation of the goals, explicitly show what you do not want.
+- SH 147: Adjust the goals and criteria over the period of the course to the learners.
+- SH 149: Prioritize feedback to not overwhelm learners.
+- SH 149: Let learners also see their areas of strength and improvement to support motivation; learners are often unaware of their own progress.
+- SH 150: Design for frequent feedback opportunities.
+- SH 151: Use peer feedback with very explicit guidelines and criteria.
+- SH 151: Require learners to use their prior feedback and explain how they used it in future work.
 
 
 
