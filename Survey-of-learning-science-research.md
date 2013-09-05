@@ -274,6 +274,27 @@ Key to source legend:
 - SH 150: Design for frequent feedback opportunities.
 - SH 151: Use peer feedback with very explicit guidelines and criteria.
 - SH 151: Require learners to use their prior feedback and explain how they used it in future work.
+- SE 184-188: A formal tone does not indicate the seriousness of the subject. Learners are more effective when they feel they are in a conversation with a partner. Social presence engages deeper cognitive processes.
+    - Cites Beck, McKeown, Sandora, Kucan, & Worthy, 1996; Mayer, 2005d; Moreno and Mayer 2000b, Moreno and Mayer 2004; Mayer, Fennell, Farmer, & Campbell 2004; Kartel 2010
+- SE 188: A casual tone does not have to be overly personal, it only has to be conversational.
+- SE 188: People interact with computers as if they are human. Human voices do better than machine voices.
+    - Cites Reeves and Nass 1996; Mayer, Sobko, and Mautone 2003; Atkinson, Mayer, and Merrill 2005; Nass and Brave 2005
+- SE 188-189: People learner better from speakers without accents.
+    - Cites Mayer, Sobko, & Mautone, 2003
+- SE 189: Learners tend to learn better from male or female voices based on the stereotype of the subject (tech, relationships...); some contradictory evidence exists.
+    - Cites Nass & Brave, 2005;  Linek, Gerjets, and Scheiter 2010
+- SE 190: Polite wording improves learning, such as asking to continue instead of demanding it.
+    - Cites Brown and Levinson 1987; Mayer, Johnson, Shaw, and Sandhu 2006;  Wang, Johnson, Mayer, Rizzo, Shaw, and Collins 2008; McLaren, DeLeeuw, and Mayer 2011
+- SE 191-194: Teaching agents improve learning outcomes.
+    - Cites Cassell, Sullivan, Prevost, & Churchill, 2000; Graesser, Jeon, & Duffy, 2008; Moreno, 2005; Moreno, Mayer, Spires, & Lester, 2001; Atkinson, 2002; Atkinson, Mayer, & Merrill, 2005; Rickel & Johnson, 2000; Lester, Towns, Callaway, Voerman, & Fitzgerald, 2000; Atkinson, 2002; Graesser, Jeon, & Duffy, 2008; Moreno, 2005; Moreno & Mayer, 2000b; Moreno, Mayer, Spires, & Lester, 2001; Wouters, Paas, & van Merrienboer, 2008
+- SE 195: Learning agents do not need to be realistic; their behaviors are important however.
+    - Cites Moreno, Mayer, Spires, & Lester, 2001; Craig, Gholson, & Driscoll, 2002; Lusk and Atkinson 2007; Louwerse, Graesser, McNamara, and Lu 2009
+- SE 195-196: Learning agents need a realistic voice.
+    - Cites Moreno, Mayer, Spires, & Lester, 2001; Moreno & Mayer, 2004; Moreno and Mayer, 2000b; Atkinson, 2002; Atkinson, Mayer, and Merrill, 2005
+- SE 196: Learners do not need a choice of learning agents.
+    - Cites Moreno and Flowerday 2006
+- SE 197-201: Make the author of the content visible to the learner. This aids learner motivation.
+    - Cites Nolen, 1995; Paxton, 2002; Beck, McKeown, Sandora, Kucan, and Worthy, 1996; Inglese, Mayer, & Rigotti, 2007
 
 
 
