@@ -295,8 +295,10 @@ Key to source legend:
     - Cites Moreno and Flowerday 2006
 - SE 197-201: Make the author of the content visible to the learner. This aids learner motivation.
     - Cites Nolen, 1995; Paxton, 2002; Beck, McKeown, Sandora, Kucan, and Worthy, 1996; Inglese, Mayer, & Rigotti, 2007
-
-
+- SE 207-212: Break up large blocks of content into small, learner-controlled segments. Continuous presentation leads to cognitive overload.
+    - Cites Moreno and Mayer, 1999a; Mayer and Chandler 2001; Moreno, 2007; Mayer, Dow, & Mayer, 2003; Schar and Zimmermann 2007
+- SE 212-218: Before presenting processes, present the key concepts of the lesson first.
+    - Cites Clark and Kwinn, 2007; Mayer, Mathias, and Wetzell, 2002; Kester, Kirshner, & van Merrienboer, 2006; Pollock, Chandler, & Sweller, 2002
 
 
 
