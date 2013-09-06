@@ -299,7 +299,28 @@ Key to source legend:
     - Cites Moreno and Mayer, 1999a; Mayer and Chandler 2001; Moreno, 2007; Mayer, Dow, & Mayer, 2003; Schar and Zimmermann 2007
 - SE 212-218: Before presenting processes, present the key concepts of the lesson first.
     - Cites Clark and Kwinn, 2007; Mayer, Mathias, and Wetzell, 2002; Kester, Kirshner, & van Merrienboer, 2006; Pollock, Chandler, & Sweller, 2002
-
+- SB 165: Mental models, or schemas, are long-term memories that serve as the root of all expertise.
+- SB 167: Mental models are built by integrating new information in working memory into existing knowledge in long-term memory.
+- SB 168-169: Activities that focus on behavior do not produce as quality of results as a focus on cognitive processes.
+    - Cites Craig et al 2006
+- SB 168-173: Using simple, relevant, annotated graphics can help to support the building of mental models (schemas).
+    - Cites Clark and Mayer 2008; Mayer 2001; Butcher 2006; Brunye et al 2006; Brewer, Harvey, and Semmler 2004
+- SB 173-177: There are several types of graphics: a) decorative, b) representative, c) organizational, d) transformational, and e) interpretive. Visuals that explain relationships, organizationals, changes, and interpretation help build mental models implicitly. This is caused by dual encoding, or providing two memory sources in different channels.
+    - Cites Clark and Lyons 2004; Mayer, Sims, & Tajika, 1995; Woodward, 1993; Paivio 1986; Butcher 2006
+- SB 178-181: Use a conversational language and learning agent to support building mental models.
+    - Cites Clark and Mayer 2008; Moreno and Mayer 2000b, 2004
+- SB 181-182: Learning agents do not have to be realistic to be effective.
+    - Cites Moreno, Mayer, Spires, & Lester, 2001
+- SB 183-184: Learning agents should engage the learner in "deep-level questions and answers". In fact, emulating a dialog can be as effective, if not more so, than actual interaction.
+    - Cites Gholson and Craig 2006; Craig, Sullings, Witherspoon, and Gholson 2006
+- SB 185-187: Present examples to help build mental models.
+    - Cites Anderson, Farrell, & Sauers, 1984; Lefevre & Dixon, 1986; Chi, 2000; Chi, DeLeeuw, Chiu, & LaVancher, 1994; Renkl, Stark, Gruber, & Mandl, 1998; Stark, Mandl, Gruber, & Renkl, 2002
+- SB 187-189: Use analogies to promote building mental models. Analogies must draw on existing prior knowledge and draw from unrelated domains.
+    - Cites Stepich & Newby, 1988; Newby, Ertmer, & Stepich, 1995
+- SB 189-191: Show how processes work to help build mental models.
+    - Cites Kieras and Bovair, 1984
+- SB 191-192: Experts often do not need the cognitive support to build mental models that novices require.
+    - Cites Mayer and Gallini 1990; Kalyuga, Ayers, Chandler, and Sweller 2003
 
 
 * * *
