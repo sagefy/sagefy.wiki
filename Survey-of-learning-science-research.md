@@ -321,6 +321,47 @@ Key to source legend:
     - Cites Kieras and Bovair, 1984
 - SB 191-192: Experts often do not need the cognitive support to build mental models that novices require.
     - Cites Mayer and Gallini 1990; Kalyuga, Ayers, Chandler, and Sweller 2003
+- SB 199-198: Activity isn't necessarily always more effective than didactic learning.
+    - Cites Haidet, Morgan, O’Malley, Moran, and Richards, 2004
+- SB 199-200: Simluations can greatly improve longer term learning outcomes.
+    - Cites Taylor and Chi, 2006
+- SB 202-203: Deliberate practice, focusing on areas of weakness strategically, is much more effective than route practice.
+    - Cites Ericsson 2006; Simon & Gilmartin, 1973
+- SB 205-209: Maintence rehearsal simply maintains the current memory; elaborate rehearsal practices integrating new information with prior knowledge. Assign elaborate rehearsal to support longer term retention.
+    - Cites Taylor & Chi, 2006
+- SB 209: Ask learners to take a position on a topic or controversy to promote building mental models.
+    - Cites Wiley and Voss 1999
+- SB 209-211: While performance increases with practice, the returns of practice diminish over time. Deliberate practice helps to overcome the diminishing return.
+    - Cites Crossman, 1959; Keehner, Lippa, Montello, Tendick, & Hegary, 2006; Rosenbaum, Carlson, & Gilmore, 2001; Ericsson, 1990; Schnackenberg, Sullivan, Leader, and Jones, 1998
+- SB 212: Behavioral activity can actually interfere with learning, such as asking learning to generate their own organizers.
+    - Cites Stull and Mayer 2007
+- SB 213: Spaced practice takes less time and helps promote long term retention, up to years at a time. Spread out practice over time rather than keeping it all together.
+    - Cites National Research Council, 1991; Rohrer and Taylor 2006; Bahrick, 1987
+- SB 214-215: Use explanatory feedback to help support building correct mental models.
+    - Cites Moreno 2004
+- SB 215-217: Support intrinsic (question specific) feedback with instructional feedback (why the outcome occurred).
+- SB 217-219: Instead of focusing on fact-based questions, ask questions that connect information to help build mental models.
+    - Cites Gall & Artero-Bonare, 1995
+- SB 218: Wait at least three seconds after asking a question before going for the answer to promote building mental models.
+    - Cites Tobin 1987.
+- SB 219-220: Use graphics to promote building mental models.
+    - Cites Natter and Berry 2005; Stern, Aprea, and Ebner 2003; Cosmides and Tooby 1996; Stull and Mayer 2007
+- SB 220-221: Ask learners to explicitly explain the concepts in their own words.
+    - Cites De Bruin, Rikers, and Schmidt 2007
+- SB 221: Ask learners to explain the correct answer to questions.
+    - Cites Moreno and Mayer 2005
+- SB 222: Ask learners about specific steps of a process, and which concepts apply to that step.
+    - Cites Atkinson, Renkl, and Merrill, 2003
+- SB 223-224: In some conditions, learners can learn more effectively in small groups.
+    - Cites Cohen, 1994; Johnson, Johnson, & Smith, 2007; Lou, Abrami, & d’Apollonia, 2001; Qin, Johnson, & Johnson, 1995; Springer, Stanne, & Donovan, 1999
+    - The following requirements apply to effective group learning:
+        - a) Structured task
+        - b) Small groups less than 5
+        - c) Heterogenous groups
+        - d) Require input from each member
+        - e) Outcome is based on the group as well as individual contribution
+- SB 226-227: Note taking, and other purely behavioral activities, often removes focus from the learning event, and should be minimized. Instead, offer notes at the end of the lecture. Encourage elaborate rehearsal after lecture instead of route memorization.
+    - Cites Kiewra, 1989; Kobayashi, 2005; Benton, Kiewra, Whitefill, and Dennison 1993
 
 
 * * *
