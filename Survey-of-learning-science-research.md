@@ -362,7 +362,47 @@ Key to source legend:
         - e) Outcome is based on the group as well as individual contribution
 - SB 226-227: Note taking, and other purely behavioral activities, often removes focus from the learning event, and should be minimized. Instead, offer notes at the end of the lecture. Encourage elaborate rehearsal after lecture instead of route memorization.
     - Cites Kiewra, 1989; Kobayashi, 2005; Benton, Kiewra, Whitefill, and Dennison 1993
-
+- SB 233-234: Transfer of learning is rare.
+    - Cites Haskell 2001
+- SB 235-237: There are four major reasons why transfer of learning fails:
+    - 1) Poor organizational knowledge
+    - 2) Lack of specific creativity training
+    - 3) Not training why things are, just how
+    - 4) Not trained in context
+    - Cites Gick & Holyoak, 1980, 1983
+- SB 238-239: The environment of the expected performance must support transfer of learning.
+    - Cites Haskell 2001; Independent Commission Report, 1991
+- SB 239-240, 242: General problem solving activities do not improve problem solving in other contexts.
+    - Cites Mayer, 1999, 2004; Mayer and Wittrock 1996
+- SB 240: To be able to transfer knowledge to other contexts, you must be able to explain why something is the way it is, not just what it is or how to do it.
+    - Cites Kieras & Bovair, 1984
+- SB 240-241, 242: Knowledge and skills tend to be context-specific.
+    - Cites Haskell 2001, Thorndike and Woodworth 1901
+- SB 243: Transfer is not hopeless. If learning are asked to explain reasoning, given good organizational knowledge, and shown multiple contexts, transfer is much more likely to happen.
+    - Cites Mayer & Wittrock, 2006
+- SB 243-247: Transfer exists at a variety of levels. There can be no transfer, near transfer (near-identical), moderate transfer (routine), and far transfer (adaptive).
+    - Cites Bransford et al 2006, Weisberg 2006
+- SB 248-249: Transfer is highly dependent on expertise; intelligence and talent are not significant factors.
+    - Cites Schraw, 2006; Cattell 1943; Neitfeld, Finney, Schraw, & McCrudden, 2007
+- SB 255: When teaching procedures, mimic the context of application.
+- SB 255-257: To promote transfer to specific context, use simulations of that context.
+    - Cites Issenberg 2005
+- SB 257-258: Use learning aids, such as scaffolding or training wheels, to promote transfer without causing cognitive overload. Also try drilling on specific parts of the procedure before integrating them together.
+    - Cites Carroll 1992
+- SB 260: To promote moderate transfer, show how the specifics of the procedure can be generalized.
+    - Cites Mayer 2002
+- SB 260-262: To promote moderate transfer, teach how it works at the steps of the procedure.
+    - Cites Kieras and Bovair 1984
+- SB 263-265: To promote far transfer, practice in a variety of contexts.
+    - Cites Paas and van Merrienboer 1996; Quilici and Mayer 1996
+- SB 265-268: To promote far transfer, use compare and contrast of examples.
+    - Cites Gentner, Loewenstein, and Thompson 2003
+- SB 268-269: To promote far transfer, integrate why's and how's into the training.
+     - Cites Van Gog, Paas, and van Merrienboer 2004
+- SB 269-273: To promote far transfer, show examples first, then ask the learner to derive the content, rather than presenting information
+    - Cites Clark and Kwinn, 2007; Mayer 2002
+- SB 273-275: Guided discovery is more effective than open discovery, which cause too much cognitive overload. Start with a simple simulation, give explanatory feedback, optimize the pacing, and keep the interface simple.
+    - Cites Mayer, 2004; Clark & Mayer, 2008; Lee, Plass, and Homer, 2006; Moreno (2004); Moreno and Mayer (2005); Van Merrienboer and Kester (2005)
 
 * * *
 
