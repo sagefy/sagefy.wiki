@@ -403,6 +403,64 @@ Key to source legend:
     - Cites Clark and Kwinn, 2007; Mayer 2002
 - SB 273-275: Guided discovery is more effective than open discovery, which cause too much cognitive overload. Start with a simple simulation, give explanatory feedback, optimize the pacing, and keep the interface simple.
     - Cites Mayer, 2004; Clark & Mayer, 2008; Lee, Plass, and Homer, 2006; Moreno (2004); Moreno and Mayer (2005); Van Merrienboer and Kester (2005)
+- SE 223-229: Worked examples are preferred by learners, and can reduce the time it takes to understand a concept. Worked examples are useful both for procedural and strategic tasks.
+    - Cites  LeFevre and Dixon 1986; Atkinson, Renkl, and Merrill, 2003; Sweller & Cooper, 1985; Rourke & Sweller, 2009; Schworm & Renkl, 2007; van Gog, Paas, & van Merrienboer, 2008; Hilbert, Renkl, Kessler, & Reiss, 2008; Moreno & Ortegano-Layne, 2008; Moreno & Valdez, 2007
+- SE 227: An entire psychological model of learning is based on imitating others. Worked examples draw on this model.
+    - Cites Sweller 2004
+- SE 229-231: Smoothly transition from worked examples to problems. Ask learner more questions during the examples as time goes on. This is more applicable to novice learners
+    - Cites Clark, Nguyen, and Sweller, 2006; Atkinson, Renkl, and Merrill, 2003; Kalyuga, 2007
+- SE 231-234, 242-243: Ask learners to explain the steps during worked examples, and ensure learners know they will be asked to replicate.
+    - Cites Chi and others 1989; Atkinson, Renkl, and Merrill, 2003; Chi, Roy, and Hausmann 2008; Craig, Chi, & VanLehn, 2009; Schworm and Renkl 2007; Quilici and Mayer, 1996
+- SE 234-235: Explain the steps of the worked example, including why and how, when:
+    - a) Conceptual understanding is the goal
+    - b) There are no self-explanation questions
+    - c) Math
+    - Cites Renkl, Hilbert, & Schworm, 2009; Renkl 2011
+- SE 235-238: Present worked examples as simple graphics, integrated text, and with audio narration.
+    - Cites Moreno and Valdez 2007; Moreno and Ortegano-Layne 2008; Leahy, Chandler, and Sweller 2003
+- SE 238: Break the worked example into small segments with learner control.
+    - Cites Atkinson and Derry 2000
+- SE 238-239: Teach major concepts before going through a worked example.
+    - Cites Hilbert, Renkl, Kessler, and Reiss 2008; Renkl, Hilbert, and Schworm 2009
+- SE 240-242; 243-245: Show worked examples in a variety of contexts to support far transfer. Ask learners to compare varied contexts.
+    - Cites Duncker, 1945; Gick & Holyoak, 1980; Quilici and Mayer 1996; Gentner, Loewenstein, and Thompson 2003
+- SE 254-256: Avoid regurgitative practice questions. The amount of practice has a strong correspondence with performance; deliberate practice has an even more profound impact.
+    - Cites Sloboda, Davidson, Howe, and Moore 1996; Tuffiash, Roring, & Ericsson, 2007; Ericsson 2006
+- SE 256: There are five major elements to deliberate practice:
+    - a) Effort
+    - b) Intrinsic motivation
+    - c) Focus on areas of weakness
+    - d) Explanatory feedback
+    - e) Repetition
+    - Cites Kellogg & Whiteford, 2009
+- SE 257-262: Ensure there is enough practice with the learning object to acheive the objective.
+    - Cites Moreno and Mayer 2005, 2007
+- SE 259: There is a power law to practice, the benefits diminish with more practice.
+    - Cites Crossman, 1959; Rosenbaum, Carlson, & Gilmore, 2001
+- SE 260-261: The amount of practice needs to reflect how critical the task is.
+    - Cites Schnackenberg, Sullivan, Leader, & Jones, 1998; Schnackenberg & Sullivan, 2000
+- SE 261-262: Overlearning has little performance benefit and little impact on retention.
+    - Cites Rohrer and Taylor 2006
+- SE 262-263: Practice should mirror the context to which it is applied.
+- SE 263-265: Provide explanatory feedback during practice.
+    - Cites Hattie (2009); Kluger & DeNisi, 1996; Shute, 2008; Moreno (2004); Moreno and Mayer (2005)
+- SE 266: Focus learner attention to the task rather than themselves. “Praise usually contains little task-related information and is rarely converted into more engagement, commitment to the learning goals, enhanced self-efficacy, or understanding about the task”
+    - Cites Hattie and Gan (2011), Shute (1998), and Kluger and DeNisi (1996); Hattie and Gan (2011)
+- SE 266: Provide step by step feedback for processes.
+    - Cites Corbalan, Paas, and Cuypers (2010); Shute, 2008
+- SE 267: Do not provide feedback that compares learners with other learners.
+- SE 267: Add feedback that demonstrates progress over time.
+- SE 267: The feedback should be on the same view as the question, the answers, and the response.
+- SE 267: Include an explanation of the correct answer in feedback.
+- SE 267-269: Distribute practice across the learning object to improve long-term retention.
+    - Cites Ebbinghaus in 1913; Druckman and Bjork (1991); Bahrick, 1987; Seabrook, Brown, and Solity (2005); Rawson and Kintsch (2005); Rohrer and Taylor (2006)
+- SE 269-271: Mix up practice questions, do not block practice. It will lead to lower immediate performance, but higher long term performance.
+- SE 272: Keep practice questions in text for reference. Do not narrate practice questions, answers, responses, or feedback.
+- SE 272-273: Keep practice question content grouped logically and conveniently on the page.
+    - Cites Rey (2011)
+- SE 273: Remove content from practice questions that does not directly support the learning objective; such as complex grpahics, background music, sound effects, and detailed descriptions.
+    - Cites Knez & Hugge, 2002; Plant, Ericsson, Hill, & Asberg, 2005
+    - Cites Taylor and Rohrer (2010)
 
 * * *
 
