@@ -461,6 +461,70 @@ Key to source legend:
 - SE 273: Remove content from practice questions that does not directly support the learning objective; such as complex grpahics, background music, sound effects, and detailed descriptions.
     - Cites Knez & Hugge, 2002; Plant, Ericsson, Hill, & Asberg, 2005
     - Cites Taylor and Rohrer (2010)
+- SH 156: "As educators we are primarily concerned with fostering intellectual and creative skills in our students, but we must recognize that students are not only intellectual but also social and emotional beings, and that these dimensions interact within the classroom climate to influence learning and performance."
+- SH 157: "A negative climate may impede learning and performance, but a positive climate can energize students’ learning"
+    - Cites Pascarella & Terenzini, 1991
+- SH 160+: The chickering model of student development accounts for factors beyond content.
+    - a) Competence
+    - b) Emotions
+    - c) Autonomy
+    - d) Self-identity
+    - e) Relationships
+    - f) Purpose
+    - g) Integrity
+    - Cites Chickering (1969); Howe & Strauss, 2000; Chickering & Reisser, 1993; Ambrose et al., 1997; Hall, 1982
+- SH 163+: The Perry model of intellectual development demonstrates the process often learners go through to attain expertise.
+    - a) Stage one: Everything is right or wrong, black or white, true or untrue
+    - b) Stage two: Everything is an opinion, subjective, everything is equal
+    - c) Stage three: Not all opinions are equal, some are more developed than others
+    - d) Stage four: Commitment to a foundation, informed and nuanced
+    - Cites Perry (1968); Belenky et al., 1986; Baxter-Magolda, 1992; Kohlberg (1976) and Gilligan (1977
+- SH 166+: Social development is part of intellectual development. A positive self-identity is the goal of social development.
+    -  Cites Erikson, 1950; Marcia, 1966; (Cross, 1995), Kim, 1981; Hayes-Bautista, 1974; Kandel, 1986; Adams et al., 1997; Cass, 1979; Onken & Slaten, 2000
+- SH 167-170: The Hardiman and Jackson model of social development breaks up people into two groups; dominant and minority learners. Their development mirrors
+    - Cites Hardiman and Jackson 1992
+    - a) Early childhood: Naive, unconcerned with social groupings
+    - b) Messages are accepted about certain groups; minorities may adapt negative messages of their own group
+    - c) Messages are challenged, resisted. Dominant groups feel guilt, minority pride and zealousness
+    - d) Immersion, withdrawing to ones own grouping
+        - Cites Fries-Britt (2000); Beverly Daniel Tatum (1997); Helms (1993); D’Augelli (1994); Rankin (2003)
+    - e) Redefinition and Internalization, moving beyond majority/minority categories
+- SH 171-174: There is a continuum between supportive and marginalizing learning environments.
+    - Cites DeSurra and Church (1994), focused on LGBT learners
+    - a) Explicitly marginalizing > hostile and unwelcoming
+    - b) Implicitly marginalizing > sending a message that minority-based discussions not welcome
+    - c) Implicitly centralizing > unplanned messages that validate minority-based perspectives
+    - d) Explicitly centralizing > minority-based perspectives are integrated
+    - Also cites (other groups) Hall, 1982; Hall & Sandler, 1984; and Sandler & Hall, 1986; Hall, 1982; Watson et al., 2002, and Hurtado et al., 1999); Pascarella and others (1997); Whitt and others (1999)
+- SH 174-176: Stereotypes can be very damaging to the learning environment.
+    - Cites Steele & Aronson, 1995; Gonzales, Blanton, & Williams, 2002; Shih et al., 1999; Inzlicht & Ben-Zeev, 2000; Levy, 1996; Croizet & Claire, 1998; Major et al., 1998
+- SH 176-177: Tone can also impact the learning environment, even as early as the syllabus. Punitive, scolding, sarcasm, denigration, and ridicule will damage learning outcomes.
+    - Cites Ishiyama and Hartlaub (2002); Rubin (1985); Seymour and Hewitt (1997); Boice (1998)
+- SH 177-178: Faculty-student interactions can help greatly to support learner motivation.
+    - Cites Astin (1993); Seymour and Hewitt (1997); Pascarella and Terenzini (1977)
+- SH 178-180: Course content can impact the learning environment. If only the majority view is shown, or the majority view dominates, this can adversely impact outcomes.
+    - Cites Marchesani and Adams (1992); Seymour and Hewitt (1997); Astin 1993
+- SH 180: Support uncertainy and ambiguity. Resist a single fact or correct answer.
+- SH 181: Ask learners to give evidence of their opinions to foster a more supportive learning environment.
+- SH 181-182: Examine your own assumptions about learners.
+- SH 182: Avoid messages that suggest low-ability of the learner.
+- SH 182: Don't ask minorities to be spokespeople of their group. Focus on the individual
+- SH 182-183: Don't make learners feel anonymous; support the learning environment with involvement.
+- SH 183: Demonstrate inclusive "language, behavior, and attitudes." Use diverse examples.
+- SH 183-184: To create a supportive social learning environment, establish ground rules for discussion.
+- SH 184: Establish feedback channels on the social learning environment.
+- SH 185-186: Address tensions early by turning discord into a learning opportunity. Encourage active listening.
+
+
+
+
+
+
+
+
+
+
+
 
 * * *
 
