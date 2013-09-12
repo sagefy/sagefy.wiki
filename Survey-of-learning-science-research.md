@@ -514,7 +514,59 @@ Key to source legend:
 - SH 183-184: To create a supportive social learning environment, establish ground rules for discussion.
 - SH 184: Establish feedback channels on the social learning environment.
 - SH 185-186: Address tensions early by turning discord into a learning opportunity. Encourage active listening.
-
+- SH 191: "To become self-directed learners, students must learn to assess the demands of the task, evaluate their own knowledge and skills, plan their approach, monitor their progress, and adjust their strategies as needed."
+- SH 191: One of the greatest challenges of learning is managing one's own learning.
+    - Cites Pascarella & Terenzini, 2005
+- SH 192: Many models exist to describe metacognitive learning. All of which describe processes to monitor and control learning.
+    - Cites Brown et al., 1983; Butler, 1997; Pintrich, 2000; Winne & Hadwin, 1998; Zimmerman, 2001
+- SH 192-193: There are essentially five cyclical steps to metacognition:
+    - a) Assess the task
+    - b) Evaluate the self
+    - c) Plan
+    - d) Apply and monitor
+    - e) Reflect
+- SH 194: Learners often fail to assess the task at hand, instead relying own their previous experiences. Learners often need assistance knowing how to assess tasks, and need feedback on task assessment.
+    - Cites Carey, Flower, Hayes, and others (1989)
+- SH 195: People are generally weak at evaluating their own strengths and weaknesses. Novice learners are more likely to evaluate themselves poorly than experts. This interferes with metacognitive processes.
+    - Cites Dunning, 2007; Hacker et al., 2000
+- SH 196: Learners are just as likely to plan incorrectly as we are to underplan.
+    - Cites Chi et al., 1989; Hayes & Flower, 1986; Schoenfeld, 1987; Carey et al., 1989
+- SH 197-198: Learners should be prompted regularly, either by themselves or externally, "Is this plan working, or would something else work better?" This greatly supports metacognitive processes.
+    - Cites Chi et al., 1989; Bielaczyc, Pirolli, & Brown, 1995; Chi et al., 1994; Palinscar & Brown, 1984
+- SH 199: Good problems solvers change strategies more frequently.
+    - Cites National Research Council, 2001, p. 78; Hayes & Flower, 1986
+- SH 199: Many learners will stick to a moderately successful strategy rather than using a new strategy.
+    - Cites Fu & Gray, 2004
+- SH 200: Learner's beliefs about themselves will change their learning outcomes. If learners believe they are in control of their intelligence, self-efficacy, motivation, strategies, and behaviors, they are more likely to succeed.
+    - Cites Schommer, 1994; Henderson & Dweck, 1990; Aronson, Fried, & Good, 2002
+- SH 204: Be very explicit with assignments including the goals of the assignment.
+- SH 205: Assess the learner's understand of the task first.
+- SH 205: Include performance criteria with assignments to support metacognitive development.
+- SH 206: Give learners early assessments so they are more effectively able to evaluate their own strengths and weaknesses.
+- SH 206: Give learners opportunities in the course to evaluate themselves.
+- SH 207: Try assignments where either learners are asked to a) only form a plan or b) implement a plan already provided.
+- SH 207: Make planning an explicit part of the assignment.
+- SH 208: Give learners a self-correction heuristic before submission to help support their metacognitive development.
+- SH 209: Require learners to reflect on their experiences and keep a log of their work to help support development of strategies. Such questions as
+    - What did you learn?
+    - What do you need to wkro on?
+    - What would you do differently?
+    - How have you progressed?
+- SH 209-210: Have learners evaluate peer work to support their own metacognitive development. Ensure there is specific criteria for evaluation.
+- SH 210-211: Ask learners to complete a "exam wrapper" to evaluate their own study skills. Ask learners:
+    - What type of errors do you make?
+    - How did you study?
+    - What would you do differently?
+- SH 211: Show learners multiple strategies to the same issue to support metacogntive development.
+- SH 212: Directly intervene on student's beliefs about their own learning to support the idea that they are in control of their learning.
+- SH 212: Teach learners there is more to learning than memorizing facts, that there is declarative knowledge, procedural knowledge, and contextual knowledge.
+- SH 213: Help learners to set realistic expectations of themselves to support motivation and metacognition.
+- SH 214: Show learners your own metacognitive processes.
+- SH 215: Scaffold learners in their metacognitive processes by starting with a ton of aids, and gradually weaning them off.
+- SH 230: Concept Maps > Read Novak (1998)
+- SH 232: Rubrics > Read Stevens and Levi (2005)
+- SH 244: Learning objectives > Read Miller, 1987 and Anderson & Krathwohl, 2001
+- SH 250: Discussion ground rules > Read Brookfield & Preskill (2005)
 
 
 
