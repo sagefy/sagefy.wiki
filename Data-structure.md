@@ -32,6 +32,7 @@
         - Slideshow with Audio
         - Video
         - Interactive
+        - Timeline
     - Question interjection in each format to assess comprehension
     - Multiple per component: languages, formats, approaches
     - Additional types of information presentation:
