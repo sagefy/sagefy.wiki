@@ -14,6 +14,8 @@
 ## Gamification
 - [The Gamification of Education - Knewton](http://www.knewton.com/gamification-education/)
 - [Gamification 101 - Bunchball](http://www.bunchball.com/sites/default/files/downloads/gamification101.pdf)
+- [Gamification in Enterprise Technology](http://www.slideshare.net/Rypple/work-better-play-together-on-enterprise-gamification)
+
 
 ## Statistics
 
