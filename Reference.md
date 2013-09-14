@@ -12,12 +12,14 @@
 ### Knowledge spaces
 
 ## Gamification
-- http://www.knewton.com/gamification-education/
-- http://www.bunchball.com/sites/default/files/downloads/gamification101.pdf
+- [The Gamification of Education - Knewton](http://www.knewton.com/gamification-education/)
+- [Gamification 101 - Bunchball](http://www.bunchball.com/sites/default/files/downloads/gamification101.pdf)
 
 ## Statistics
 
 ## Data science and machine learning
+
+- [Concurrent Editing Without Locking](http://jim-mcbeath.blogspot.com/2009/02/concurrent-editing-without-locking.html)
 
 ## Natural language processing
 
