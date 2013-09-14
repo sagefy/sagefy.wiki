@@ -60,8 +60,9 @@
     - Style compiler - [Stylus](http://learnboost.github.io/stylus/)
     - Style framework, boilerplate - Custom, based on [TWBootstrap](http://getbootstrap.com/), [HTML5 B](http://html5boilerplate.com/), and [Foundation](http://foundation.zurb.com/)
     - Script frameworks - [Coffeescript](http://coffeescript.org/), [jQuery](http://jquery.com/), [Ember.js](http://emberjs.com/) or [Backbone.js](http://backbonejs.org/), [Require.js](http://requirejs.org/), [Modernizr](http://modernizr.com/)
-    - Script utilities - [Select2](http://ivaynberg.github.io/select2/), [Moment](http://momentjs.com/), [Uglify](https://github.com/mishoo/UglifyJS), [Intro.js](http://usablica.github.io/intro.js/)
+    - Script utilities - [Select2](http://ivaynberg.github.io/select2/), [Moment](http://momentjs.com/), [Uglify](https://github.com/mishoo/UglifyJS), [Intro.js](http://usablica.github.io/intro.js/), [Selectize](http://brianreavis.github.io/selectize.js/), [Backgrid](http://backgridjs.com/)
     - Script data visualization - [D3.js](http://d3js.org/)
+    - Form validation plugin - ???
     - Script boilerplate - Custom built
     - Script documentation - [Docco](http://jashkenas.github.io/docco/)
     - Script templates - [Handlebars](http://handlebarsjs.com/)
