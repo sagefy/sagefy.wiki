@@ -569,7 +569,74 @@ Key to source legend:
 - SH 250: Discussion ground rules > Read Brookfield & Preskill (2005)
 
 
-
+- SB 282: Problem-based learning is actually quite old.
+    - Cites Dewey (1916)
+- SB 283: A problem-centered design meets the following criteria:
+    - A problem is presented in the intro
+    - Authentic tasks specific to the domain
+    - Problem is the "focal point" of teaching
+- SB 283: Problem-centered design promotes transfer
+- SB 284: Learners rate problem-centered design more highly
+    - Cites Vernon and Blake (1993)
+- SB 284: Problems prompt learners to engage
+- SB 285: Problem-centered design can cause cognitive overload to novices
+    - Cites Kirschner, Sweller, & Clark. 2006
+- SB 285: Problem-centered design helps to integrate knowledge
+- SB 287-289: Problem-based learning: focused around investigation of a case. There are four criteria:
+    - Student-centered
+    - Problem presented first, before anything else
+    - Small group work to investigate
+    - Problem used to identify knowledge needed
+    - Cites Hmelo-Silver 2004, Norman 2004; Schmidt & Moust, 2000; Dochy, Segers, Van den Bossche, & Gijbels, 2003; Mamede, Schmidt, and Norman (2006)
+- SB 290: Problem-based learning doesn't yield better factual knowledge, but learners like it better and learn better problem sovling skills.
+    - Cites Dochy, Segers, Van den Bossche, & Gijbels, 2003; Hmelo-Silver 2004; Dolmans and Schmidt (2006)
+- SB 291-294: For problem-based learning, the problem should be open-ended, expert-guided, specified group tasks, available resources
+    - Cites Hmelo-Silver (2004); Dolmans and Schmidt (2006); Mamede, Schmidt, and Norman (2006); Kumta, Psang, Hung, and Chenge (2003)
+- SB 294: Four Component Instructional Design:
+    - a) Far-transfer tasks
+    - b) Supportive information
+    - c) Near-transfer tasks
+    - d) Drill and practice
+    - Cites Van Merrienboer (1997) and van Merrienboer and Kester (2005); van Merrienboer, Kester, & Paas, 2006; van Merrienboer & Sweller, 2005, Nadolski and others (2001)
+- SB 296: Four Component Instructional Design can impose cognitive overload.
+    - Cites van Merrienboer, Kester, and Paas (2006)
+- SB 297-298: Sequencing tasks from simple to complex; provide process worksheets and steps; use worked examples; use small group learning
+    - Cites Hummel, Paas, and Koper (2006)
+- Case based learning
+    - Cites Srinivasan, Wilkes, Stevenson, Nguyen, & Slavin, 2007
+- SB 299: Sherlock > Read Gott & Lesgold, 2000
+- SB 300: Low complexity problem-based learning can be more practical and still effective.
+- SB 301: Other examples of problem based learning: cognitive task analysis (Cites Feldon 2007), simulation (cites Ericsson 2006), focusing on problem-solving processes.
+- SB 304: Some of the issues with problem-centered instruction include problem quality (cites Schmidy and Moust 2000), not enough supports, and no opporunites for reflection or collaboration.
+- SB 315: Routine expertise focuses on solving problems based on existing schemas. Adaptive expertise can reform schemas to problems.
+- SB 316: Defines four components of metacognitive skills: a) setting goals, b) planning, 3) monitoring, and 4) making adjustments.
+    - Cites Greene and Azevedo (2007)
+- SB 318: Most of us are very poor at self-assessment, which hurts developing metacognitive skills.
+    - Cites Stone, 2000; Glenberg, Sanocki, Epstein, and Morris (1987); Eva, Cunnington, Reiter, Keane, and Norman (2004); Glenberg (1992); Violato and Luckyer (2006)
+- SB 319: Learners are poor at assessing the style that best suits them.
+    - Cites Schnackenberg, Sullivan, Leader, and Jones (1998)
+- SB 320: Metacognitive skills are not hopeless.
+    - Cites Hacker, Bol, Horgan, and Rakow (2000)
+- SB 321: Provide learners with explicit opportunities to practice their metacognitive skills.
+    - a) Ask learners to assess themselves
+    - b) Provide support during training
+    - c) Design training to support metacognitive skills
+- SB 324: Supporting metacognitive skills improves transfer.
+    - Cites Azevedo and Cromley, 2004
+- SB 324: Learner control depends on their metacognitive skills. Novices should be provided with a recommended path and provide a default path early on.
+    - Cites Clark & Mayer, 2008; Schnackenberg and Sullivan (2000)
+- SB 326: Include how to study the content in the learning object; and include forced monitoring of progress in the course.
+- SB 327-328: Metacognitive skills are highly domain-specific.
+    - Cites Perkins & Saloman, 1989; Gott & Lesgold, 2000
+- SB 328: Experts vary greatly in their metacogntive processes; experts spend more time on analysis, planning, and verification whereas novices focus on exploring.
+    - Cites Schoenfeld, 1987
+- SB 329-330: Include worked examples of metacognitive practice. Talk your thought process aloud as you work through a problem.
+    - Cites Schoenfeld (1987); Lin, Hmelo, Kinzer, & Secules, 1999; Bielaczyc, Pirolli, and Brown (1995)
+- SB 330-331: Ask learners questions as they practice to develop their self-monitoring skills.
+- SB 331-332: To support metacognitive development, create an environment where mistakes are okay.
+    - Cites Gott & Lesgold, 2000
+- SB 332-333: To support metacognitive developer, teach learners deliberate practice.
+    - Cites Ericsson, 2006; Zimmerman (2006)
 
 
 
