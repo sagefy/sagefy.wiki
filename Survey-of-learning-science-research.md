@@ -567,8 +567,6 @@ Key to source legend:
 - SH 232: Rubrics > Read Stevens and Levi (2005)
 - SH 244: Learning objectives > Read Miller, 1987 and Anderson & Krathwohl, 2001
 - SH 250: Discussion ground rules > Read Brookfield & Preskill (2005)
-
-
 - SB 282: Problem-based learning is actually quite old.
     - Cites Dewey (1916)
 - SB 283: A problem-centered design meets the following criteria:
@@ -637,7 +635,94 @@ Key to source legend:
     - Cites Gott & Lesgold, 2000
 - SB 332-333: To support metacognitive developer, teach learners deliberate practice.
     - Cites Ericsson, 2006; Zimmerman (2006)
-
+- SE 281: Cooperative learning under very specific circumstances can improve learning outcomes.
+    - Cites Slavin 2011, Johnson Johnson and Smith 2007, Hattie 2009
+- SE 281: Individual learning more often trumps cooperative learning.
+    - Cites Kirschner, Paas, and Kirschner (2009)
+- SE 281-283: There are three criteria to effective cooperative learning:
+    - a) Every member depends on every other member
+        - Cites Slavin 2011
+    - b) The goals are designed well and suit team learning
+        - Cites Lou, Abrami, and d’Apollonia (2001); Tutty and Klein (2008) and by Krause, Stark, and Mandl (2009)
+    - c) All members forced to make contributions and dialog
+        - Cites Fonseca and Chi (2011)
+- SE 284-287: Computer-supported collaborative learning supports learner collaboration via: blogs, social media, breakout rooms, chats, email, message board, conferencing, and wikis.
+    - Cites Clark and Kwinn, 2007
+- SE 288-289: Computer-supported collaborative learning is difficult to research. There are a few suggestions:
+    - Have an incentive for mutual support
+        - Cites Resta and Laferriere (2007)
+    - Structure the assignment for dialog and deeper processing
+    - Team _creative_ output is substantially better than individual
+        - Lou, Abrami, and D’Apollonia (2001)
+    - Virtual collaboration can result in better outcomes
+    - Make heterogeneous teams
+    - Pairs make sense for most activities, three to five for creative activities
+    - Increase social presence to increase satisfaction
+        - Sitzmann, Brown, Casper, Ely, & Zimmerman, 2008
+- SE 290-291: There are nine factors impacting computer-supported collaborative learning:
+    - Outcome of collaboration (individual v group requirements)
+        - Cites Lou, Abrami, & d’Apollonia (2001); meta-analysis; Jonassen, Lee, Yang, & Laffey (2005)
+    - Group composition (size, prior knowledge)
+        - Cites Lou, Abrami, & d’Apollonia (2001); meta-analysis
+    - Technology
+        - Cites Kirschner, Strijbos, Kreijns, & Beers (2004); Suthers, Vatrapu, Medina, Joseph, & Dwyer (2008); McGill, Nicol, Littlejohn, Gierson, Juster, & Ion (2005); Jonassen, Lee, Yang, & Laffey (2005)
+    - Task assignment based on transfer level
+        - Cites Jonassen, Lee, Yang, & Laffey (2005); Kirschner, Strijbos, Kreijns, & Beers (2004); Uribe, Klein, & Sullivan (2003); Yetter, Gutkin, Saunders, Galloway, Sobansky, & Song (2006)
+    - Group roles, processes and instructions
+        - Cites Campbell & Stasser (2006); De Wever, Van Winckel, & Valche (2006); Nussbaum (2005); Nussbaum & Kardash (2005)
+    - Time
+        - Cites Campbell & Stasser (2006)
+    - Team skills training
+        - Cites Prichard, Bizo, & Stratford (2006)
+    - Prior knowledge
+        - Cites Uribe, Klein, & Sullivan (2003)
+    - Incentives
+        - Cites Mayer (2007); Slavin, Hurley, & Chamberlain (2003)
+- SE 293: Group leanring is more suitable when there is no single correct answer.
+    - Cites Jonassen, Lee, Yang, and Laffey (2005); Uribe, Klein, and Sullivan (2003)
+- SE 293-295: The difference between in-person group learning and online group learning is a draw. Virtual produces better projects, face-to-face test scores.
+    - Cites Tutty and Klein (2008)
+- SE 295: Online teams produce better decisions
+    - Cites Campbell and Stasser (2006)
+- SE 296-298: The difference between social tools for group learning makes little difference.
+    - Cites Suthers, Vatrapu, Medina, Joseph, and Dwyer (2008)
+- SE 298-300: Online discussion are more effective with student moderates rather than instructor moderators.
+    - Cites De Wever, Van Winckel, and Valcke (2006)
+- SE 300: Online group learning needs structure. One such structure is structured controversy; where a pro team and con team are formed, and then a synthesis happens at the end.
+    - Cites Johnson and Johnson (1992)
+- SE 302: Worked examples of argument discussion improve performance learning outcomes.
+    - Cites Schworm and Renkl (2007); Yeh and She (2010)
+- SE 303: There is still a huge need for research in online group learning.
+    - Cites 2005 Jonassen, Lee, Yang, and Laffey
+- SE 311-313: In elearning, learners can be completely in control of their learning. There are three basic types:
+    - Content sequencing
+    - Pacing
+    - Learning support
+- SE 313: A few common learners controls:
+    - Menus
+    - Links
+    - Popups
+    - Linear navigation (back, next, pause, play, quit)
+    - Guided tours
+    - Linked objects
+- SE 316, 318: Our low ability to self-assessment impacts our ability to make effective learning decisions
+    - Cites Stone, 2000; Glenberg, Sanocki, Epstein, and Morris (1987); Eva, Cunnington, Reiter, Keane, and Norman (2004); Violato and Lockyer (2006); Moos and Azevedo (2008)
+- SE 317: Adding questions can help learners to better self-assess their own knowledge.
+    - Cites Walczyk and Hall (1989)
+- SE 317: Learner satistifaction has a low correlation with learning outcomes.
+    - Cites Sitzmann, Brown, Casper, Ely, and Zimmerman (2008); Schnackenberg, Sullivan, Leader, and Jones (1998)
+- SE 319-322: Learners with experience should be given more control over their learning. Novices should be more directed.
+    - Cites Steinberg, 1989; Gay (1986); Young (1996); Lee and Lee (1991)
+- SE 322-323: Make defaults available to learners when they are presented with choices.
+    - Cites Schnackenberg and Sullivan (2000)
+- SE 323-327: Make learning control adaptive to the skill level of the learner.
+    - Cites (Kalyuga, 2005); Salden, Paas, Broers, and Van Merrienboer (2004); Corbalan, Kester, and van Merrienboer (2008); Kalyuga (2008); Salden, Aleven, Schwonke, and Renkl (2010)
+- SE 327-328: All learners should be given control over the pacing of the course.
+    - Cites Mayer and Chandler (2001), Mayer, Dow, and Mayer (2003), and Mayer and Jackson (2005); Tabbers and de Koeijer (2010)
+- SE 329: Use on screen navigational elements such as headers. Use links sparingly.
+    - Cites Lorch, Lorch, Ritchey, McGovern, and Coleman (2001); Mayer (2005b); Neiderhauser, Reynolds, Salmen, and Skolmoski (2000); Shapiro (2008)
+- SE 330: Provide maps of the site and course. Use a simple hierarchical structure.
+    - Cites Nilsson and Mayer (2002); Potelle and Rouet, 2003; Neiderhauser, Reynolds, Salmen, and Skolmoski (2000); Shapiro (2005, 2008)
 
 
 
