@@ -723,7 +723,51 @@ Key to source legend:
     - Cites Lorch, Lorch, Ritchey, McGovern, and Coleman (2001); Mayer (2005b); Neiderhauser, Reynolds, Salmen, and Skolmoski (2000); Shapiro (2008)
 - SE 330: Provide maps of the site and course. Use a simple hierarchical structure.
     - Cites Nilsson and Mayer (2002); Potelle and Rouet, 2003; Neiderhauser, Reynolds, Salmen, and Skolmoski (2000); Shapiro (2005, 2008)
-
+- SB 338: Motivation is very important to learning outcomes.
+    - Cites Means, Jonassen, & Dwyer, 1997
+- SB 340: There are five theories about motivation:
+    - a) Expectations of likelihood of success and value of success.
+        - Cites Eccles & Wigfield, 2002
+    - b) Confidence: are you in control?
+        - Cites Robbins, Lauver, Le, Davis, Langley, & Carlstrom, 2004
+    - c) Type of goal: mastery or comparative
+        - Cites Eccles and Wigfield (2002); Hidi and Renninger (2006); Dickey (2005); Thiagarajan, 2006; Wacker & Silverman, 2003
+    - d) Interest: personal, situational, emotional, cognitive
+        - Cites Hidi & Renninger, 2006; Zimmerman, 2006
+    - e) Attribution: why the outcome happened
+        - Cites Weiner (2000)
+- SB 342: Learner place value into their goals, and can be grouped as attainment, intrinsic, or utility.
+- SB 342-343: The belief that you can accomplish your goal and are in control of it will greatly improve learning outcomes.
+    - Cites Robbins, Lauver, Le, Davis, Langley, & Carlstrom, 2004
+- SB 343-344: The type of learner interest in the goal will impact how the learner approaches their goal.
+    - Cites Eccles and Wigfield (2002); Hidi and Renninger (2006); Dickey (2005); Thiagarajan, 2006; Wacker & Silverman, 2003
+- SB 345: Highly emotional appeals tend to not motivate learners, or can distract them.
+    - Cites Clark & Mayer, 2008; Sadoski, Goetz, & Rodriguez, 2000; Schraw & Lehman, 2001
+- SB 348: Learner goals have a few dimensions: Challenge, Focus, Target, Achievement Orientation, & Drivers.
+- SB 350: Finding the right level of challenge for the learner's goal is critical to motivation.
+    - Cites Locke and Latham’s (2002); (Malone & Lepper, 1987)
+- SB 351: Very specific goals are more likely to be met.
+    - Cites Zimmerman, 2006; Grudowski, p. 73
+- SB 351-352: Focusing on mastery rather than performance leads to better learning strategies.
+    - Cites Schunk and Zimmerman (2006)
+- SB 352-353: Intrinsic goals lead to better commitment to the goal.
+    - Cites Greene & Azevedo, 2007; Vansteenkiste, Simons, Lens, Soenens, Matos, and Lacante (2004)
+- SB 360: To support self-confidence, provide tasks at the right challenge.
+- SB 360-361: To support self-confidence, match the learning architecture (e.g. directed, guided discovery) to the learner's background.
+    - Cites Kalyuga 2007
+- SB 361-362: To support self-confidence, build guidance and feedback into practice
+    - Cites Moreno 2004
+- SB 362: To support self-confidence, include learning agents that describe their strategies.
+- SB 362: To support self-confidence, provide specific prerequisites.
+- SB 364: To support mastery-based goals, measure learners against the learning objectives rather than each other.
+- SB 364-365: To support mastery-based goals, encourage learners to attribute success and failure to things within their control.
+- SB 365: To support mastery-based goals, assess both process and outcomes.
+- SB 366: Avoid creating emotional interest; instead focus on building situational interest. Use simple, minimal content; use vivid language and examples; and make things human and personal.
+    - Cites Sadoski, Goetz, & Fritz, 1993; Strun and White 2000; Moreno and Mayer (2000b); Clark and Mayer (2008)
+- SB 370: To support motivation, present new ideas in familiar terms.
+    - Cites Stepich & Newby, 1988
+- SB 371: Add situational interest to support motivation.
+    - Cites Means, Jonassen, and Dwyer (1997); Hidi and Renninger (2006); Means, Jonassen, and Dwyer,1997
 
 
 
