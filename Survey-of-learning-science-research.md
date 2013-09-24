@@ -768,7 +768,38 @@ Key to source legend:
     - Cites Stepich & Newby, 1988
 - SB 371: Add situational interest to support motivation.
     - Cites Means, Jonassen, and Dwyer (1997); Hidi and Renninger (2006); Means, Jonassen, and Dwyer,1997
-
+- SE 341, 343: Trying to teach general thinking skills only has a mild effect.
+    - Cites Scott, Leritz, & Mumford, 2004; Mayer (2008), Ritchhart and Perkins (2005), and Scott, Leritz, and Mumford (2004)
+- SE 342: There are three types of thinking in terms of learning: creative, critical, metacognitive.
+- SE 345-355: A strategy to develop metacognitive skills is whole-task design, where a problem is given, and then broken into tasks to be reintegrated.
+    - Cites Schmidt and Moust, 2000; Lajoie, 2009; Schmidt, Van der Molen, te Winkel, and Wijnen (2009); Albanese (2010); Lim, Reiser, and Olina (2009)
+- SE 355-360: To help learners develop metacognitive skills, explicitly present thinking. Focus learners on expert thinking models.
+    - Cites Schoenfeld, 1987; Moreno (2009); Van Gog, Sluijsmans, Joosten-ten Brinke, and Prins (2010)
+- SE 360: To help learners develop metacognitive skills, ask them to reflect on their experiences.
+- SE 361: When asking learners to assess a task, try one of the following techniques:
+    - Concurrent reporting (verbalize thoughts during)
+    - Retrospective reporting (verbalize thoughts after)
+    - Cued retrospective reporting (verbalize thoughts after, while recording)
+    - Critical decision method (learner interviews expert)
+    - Structured expert interview
+- SE 363: "Through the cognitive task analysis, you define: (1) scenarios to serve as learning cases, (2) criteria that distinguish scenarios of more or less complexity, (3) the normal tools and resources available to the worker, and (4) alternative solution paths and rationale."
+    - Cites Lajoie, Azevedo, and Fleiszer (1998); Van Gog, Sluijsmans, Joosten-ten Brinke, and Prins (2010)
+- SE 373: Games are very popular in online learning.
+    - Cites Issenberg, McGaghie, Petrusa, Gordon, & Scalese, 2005; Anderson and Lawton (2009); Carson (2009)
+- SE 379: Games and simulations in online learning often do not support learning objectives.
+    - Cites Rieber (2005)
+- SE 381: The type of game (shooter, adventure, racing etc) should match the learning objective.
+    - Cites Van Eck (2007)
+- SE 382: When gaming to learn, make learning required to play the game.
+    - Cites Belanich, Sibley, and Orvis (2004)
+- SE 383: When using game for online learning, use the same principles to other forms of online learning; such as explanatory feedback and ask learners to explain results.
+    - Cites Belanich, Sibley, and Orvis, 2004; Issenberg, McGaghie, Petrusa, Gordon, & Scalese, 2005; Moreno (2004); Moreno and Mayer (2005); Mayer and Johnson (2010)
+- SE 386: When using games for online learning, avoid open architectures, and instead direct the learner.
+    - Cites (Mayer, 2004); De Jong (2011); Mayer, Mautone, and Prothero (2002); Rieber, Tzeng, and Tribble (2004)
+- SE 390-393: When using games for online learning, prefer simple games to manage cognitive load. Slowly add new features, adapt to prior knowledge, keep a good pacing, and conduct usability testing.
+    - Cites Carson (2009); Carroll (2000); Ju & Wagner, 1997; Mayer and Jackson (2005; Mayer and Johnson (2010; Holzinger, Kickmeier-Rust, Wassentheurer, and Hessinger (2009); Lazonder, Hagemans, and De Jong (2010); Lee, Plass, and Homer (2006)
+- SE 394: When using games for online learning, keep the game relevant to the objective.
+    - Cites Malone & Lepper, 1987
 
 
 
