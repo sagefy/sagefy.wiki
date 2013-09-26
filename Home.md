@@ -32,7 +32,7 @@ Currently in research and planning stage; all contents will change dramatically.
   - Contributor
   - Mentor
   - Moderator
-- **[[Survey of learning science research]]** - 10%
+- **[[Survey of learning science research]]** - 20%
   - Information
   - Practice & Assessment
   - Application & Projects
