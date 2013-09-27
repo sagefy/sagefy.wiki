@@ -40,7 +40,7 @@ Key to source legend:
 
 
 
-### Organizing...
+### Still to place in areas
 
 - SB 142-144: Presenting a relevant problem, and discussing it as a group, effectively activates prior knowledge.
     - Cites Schmidy and Moust 2000
@@ -459,7 +459,7 @@ Key to source legend:
 
 
 
-### To organize...
+### To put into questions
 
 
 
