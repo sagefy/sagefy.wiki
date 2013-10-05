@@ -36,6 +36,7 @@
 - body
 - action
 - action_url
+- seen
 
 ### Message
 - id
@@ -47,3 +48,103 @@
 - to_user_id
 - subject
 - body
+- read
+
+## Screen Requirements
+
+### Home Screen
+- Logo and Title
+- Short description
+- a) Login or Signup
+- b) Section selector: Learn, Contribute, Moderate, Mentor, Analyze
+- Terms link
+
+### Menu
+- Login/logout
+- Settings
+- Contact
+- Inbox
+- Terms
+
+### Login
+- Username or email
+    - Error
+- Password
+    - Error
+    - I forgot my password
+- Login Button
+- Create Account link
+
+### Create Account
+- Username
+    - Validate unique; error
+- Email
+    - Validate unique; error
+- Password
+    - Requirements; error
+- You agree to TOS
+- Create account button
+- Login link
+- Success: Check inbox, spam, support link; validate email address
+    - => Then login, Thanks for making account!
+
+### New Password
+- Wizard steps
+    - 1) Enter email
+    - 2) Check inbox
+    - 3) Create password
+- 1) Email (to confirm you own account), send token button
+- 2) Check inbox, few minutes, check spam, support link
+- 3) Password field (requirements/errors), update password
+    - => Then login, notify user of new password
+
+### Settings
+- Autosave fields
+- Username (validate unique)
+- Email (validate unique; errors; warnings; confirm ownership)
+- Password => link to create a new password
+- Avatar (requirements, errors, etc)
+- Notifications settings, for each:
+    - Site notification
+    - Email
+    - Timing (immediate, daily, weekly...)
+
+### Terms
+- List terms and privacy policy
+
+### Contact
+- List methods of contact
+
+### Inbox (Messages and Notifications)
+- List notifications
+    - Filter notifications by type
+    - Each notification:
+        - Image
+        - Subject
+        - Body
+        - Action
+        - Seen/unseen status
+        - Time ago
+- Unread messages
+    - Time ago
+    - From
+    - Subject
+- All messages
+    - Time ago
+    - From
+    - Subject
+    - Unread/read status
+- Sent messages
+    - Time ago
+    - From
+    - Subject
+- View message
+    - From, To
+    - Subject
+    - Body
+    - Reply to message
+- Create message
+    - To
+    - Subject
+    - Body
+    - Send
