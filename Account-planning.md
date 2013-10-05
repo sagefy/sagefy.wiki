@@ -22,6 +22,7 @@
 - notification settings
 - role
 - status
+- avatar
 
 ### Notification
 - id
