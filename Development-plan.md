@@ -1,8 +1,11 @@
 ## Ordering
 
 - √ Determine technological stacks
+    - See [[Technology]]
 - √ Create a style guide for all UIs
+    - Currently available at `/` in the Grunt system; will be moved to `/styleguide`
 - Setup servers and development process (deployment, local development)
+    - See [[Technology]]
 - Create account API and UI (MVP)
     - [[Account Planning]]
 - Setup CI and test suite
@@ -15,7 +18,3 @@
 - Build moderator API & UI (MVP)
 - Build analytics
 - Define developer workflow
-
-## Style guide
-
-- Currently available at `/` in the Grunt system; will be moved to `/styleguide`
