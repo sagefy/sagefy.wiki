@@ -18,7 +18,7 @@
 - username
 - email
 - password
-- ips
+- ip
 - notification settings
 - role
 - status
