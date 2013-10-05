@@ -61,6 +61,7 @@
 - Terms link
 
 ### Menu
+- Home
 - Login/logout
 - Settings
 - Contact
