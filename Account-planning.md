@@ -9,7 +9,9 @@
 - Notifications
 - Messages
 
-## User Model
+## Models
+
+### User
 - id
 - created
 - modified
@@ -21,7 +23,7 @@
 - role
 - status
 
-## Notification Model
+### Notification
 - id
 - created
 - modified
@@ -34,7 +36,7 @@
 - action
 - action_url
 
-### Message Model
+### Message
 - id
 - created
 - modified
