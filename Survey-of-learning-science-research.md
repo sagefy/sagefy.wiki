@@ -39,11 +39,8 @@ Key to source legend:
 * * *
 
 
+### To put into sections:
 
-### Still to place in areas
-
-- SB 142-144: Presenting a relevant problem, and discussing it as a group, effectively activates prior knowledge.
-    - Cites Schmidy and Moust 2000
 - SB 144-145: Asking and answering questions about relevant prior knowledge will activate it. You can also ask learners to form their own questions. Particularly, rendering the relationships between prior knowledge is effective (concept maps).
     - Cites Pressley, Wood, Woloshyn, Martin, King, & Menke, 1992; Gurlitt, Renkl, Motes, and Hauser 2006
 - SB 145-148: Use "comparative advance organizers" to activate prior knowledge. This is a presentation that relates new information to existing information. An effective organizer explicitly links concepts.
@@ -61,8 +58,6 @@ Key to source legend:
     - Cites Wightman & Lintern, 1985; Naylor & Briggs, 1963; Teague, Gittelman, & Park, 1994
 - SH 102: Usually, building component skills and then combining them is more effective that whole-task practice. The skill level of the learner will greatly impact how much break-down is needed.
     - Cites White & Frederickson, 1990; Wightman & Lintern, 1985; Salden, Paas, & van Merrienboer, 2006; Clarke, Ayres, & Sweller, 2005; Kalyuga, Ayres, Chandler, & Sweller, 2003
-- SH 105: Scaffolding, or letting learners focus on one task at a time before integrating skills, is highly effective. Worked examples are an example of scaffolding.
-    - Cites Clarke, Ayres, and Sweller 2005, Sweller & Cooper, 1985; Cooper & Sweller, 1987; Paas & van Merrienboer, 1994
 - SH 106: Not all reductions to cognitive load promote learning; learners need to fully use their cognitive capacity on the task at hand rather than being distracted.
     - Cites Paas, Renkl, & Sweller, 2003, 2004
 - SH 107: Asking learners to apply their knowledge promotes near- and far-transfer. Transfer, by human nature, is not automatic and less likely to work when the contexts vary more.
@@ -75,7 +70,6 @@ Key to source legend:
 - SH 110: Structured comparisions promote transfer of knowledge to various contexts.
     - Cites Loewenstein, Thompson, and Gentner 2003; Gentner, Holyoak, & Kokinov, 2001; Catrambone & Holyoak, 1989; Holyoak & Koh, 1987; Klahr & Carver, 1988; Biederman & Shiffrar, 1987; Brown & Kane, 1988
 - SH 114: Review existing educational materials to discover ways to decompose tasks.
-- SH 115-116: Scaffolding, or isolated practice, can help learners be more ready to transfer knowledge to other contexts.
 - SH 115: Practice to the point of fluency is required before attempting application of knowledge.
 - SH 117: Performance criteria should explicitly require component integration to promote transfer.
 - SH 118: Ask learners to take an idea and generalize it over various contexts.
@@ -85,18 +79,10 @@ Key to source legend:
     - Cites Anderson, Corbett, Koedinger, & Pelletier, 1995; Bloom, 1984; Merrill, Reiser, Ranney, & Trafton, 1992
 - SH 131: Teachers who regularly adjust the challenge level at the group level improve learning outcomes.
     - Cites Clarke, Ayres, and Sweller 2005
-- SH 132: Instructional scaffolding helps learners to target skills at the right challenge level. Scaffolding adds structure and support to the challenge, and slowly removes the support over time.
-    - Cites Palincsar and Brown 1984
-- SH 132-133: Scaffolds can be simple textual or diagram prompts; they do not necessarily need to be from a person directly.
-    - Cites Bereiter & Scardamalia, 1987
-- SH 133: Scaffolding supports learner motiviation.
-    - Cites Csikszentmihalyi, 1991
 - SH 133-136: Effective practice requires both quality and quantity. Often, beginning students are given too great a challenge, while advanced learners are given too little challenge.
     - Cites Healy, Clawson, & McNamara, 1993; Martin, Klein, & Sullivan, 2007
 - SH 146: Find opportunities to build more, and smaller scale, practice into the course.
-- SH 146-147: Add scaffolding to practice and application to support the appropriate level of challenge.
 - SH 147: Set expectations for how much practice is necessary to achieve the goal.
-- SH 147: Show examples of how much practice is required and what that practice looks like.
 - SH 147: When there is a pattern of misinterpretation of the goals, explicitly show what you do not want.
 - SH 147: Adjust the goals and criteria over the period of the course to the learners.
 - SH 149: Let learners also see their areas of strength and improvement to support motivation; learners are often unaware of their own progress.
@@ -125,10 +111,6 @@ Key to source legend:
     - Cites Clark and Mayer 2008; Moreno and Mayer 2000b, 2004
 - SB 181-182: Learning agents do not have to be realistic to be effective.
     - Cites Moreno, Mayer, Spires, & Lester, 2001
-- SB 185-187: Present examples to help build mental models.
-    - Cites Anderson, Farrell, & Sauers, 1984; Lefevre & Dixon, 1986; Chi, 2000; Chi, DeLeeuw, Chiu, & LaVancher, 1994; Renkl, Stark, Gruber, & Mandl, 1998; Stark, Mandl, Gruber, & Renkl, 2002
-- SB 187-189: Use analogies to promote building mental models. Analogies must draw on existing prior knowledge and draw from unrelated domains.
-    - Cites Stepich & Newby, 1988; Newby, Ertmer, & Stepich, 1995
 - SB 189-191: Show how processes work to help build mental models.
     - Cites Kieras and Bovair, 1984
 - SB 191-192: Experts often do not need the cognitive support to build mental models that novices require.
@@ -166,29 +148,20 @@ Key to source legend:
 - SB 255: When teaching procedures, mimic the context of application.
 - SB 255-257: To promote transfer to specific context, use simulations of that context.
     - Cites Issenberg 2005
-- SB 257-258: Use learning aids, such as scaffolding or training wheels, to promote transfer without causing cognitive overload. Also try drilling on specific parts of the procedure before integrating them together.
-    - Cites Carroll 1992
 - SB 260: To promote moderate transfer, show how the specifics of the procedure can be generalized.
     - Cites Mayer 2002
 - SB 260-262: To promote moderate transfer, teach how it works at the steps of the procedure.
     - Cites Kieras and Bovair 1984
 - SB 263-265: To promote far transfer, practice in a variety of contexts.
     - Cites Paas and van Merrienboer 1996; Quilici and Mayer 1996
-- SB 265-268: To promote far transfer, use compare and contrast of examples.
-    - Cites Gentner, Loewenstein, and Thompson 2003
 - SB 268-269: To promote far transfer, integrate why's and how's into the training.
     - Cites Van Gog, Paas, and van Merrienboer 2004
 - SE 259: There is a power law to practice, the benefits diminish with more practice.
     - Cites Crossman, 1959; Rosenbaum, Carlson, & Gilmore, 2001
 - SE 260-261: The amount of practice needs to reflect how critical the task is.
     - Cites Schnackenberg, Sullivan, Leader, & Jones, 1998; Schnackenberg & Sullivan, 2000
-- SE 261-262: Overlearning has little performance benefit and little impact on retention.
-    - Cites Rohrer and Taylor 2006
-- SE 262-263: Practice should mirror the context to which it is applied.
 - SE 266: Focus learner attention to the task rather than themselves. “Praise usually contains little task-related information and is rarely converted into more engagement, commitment to the learning goals, enhanced self-efficacy, or understanding about the task”
     - Cites Hattie and Gan (2011), Shute (1998), and Kluger and DeNisi (1996); Hattie and Gan (2011)
-- SE 272-273: Keep practice question content grouped logically and conveniently on the page.
-    - Cites Rey (2011)
 - SH 156: "As educators we are primarily concerned with fostering intellectual and creative skills in our students, but we must recognize that students are not only intellectual but also social and emotional beings, and that these dimensions interact within the classroom climate to influence learning and performance."
 - SH 157: "A negative climate may impede learning and performance, but a positive climate can energize students’ learning"
     - Cites Pascarella & Terenzini, 1991
@@ -207,34 +180,12 @@ Key to source legend:
     - c) Stage three: Not all opinions are equal, some are more developed than others
     - d) Stage four: Commitment to a foundation, informed and nuanced
     - Cites Perry (1968); Belenky et al., 1986; Baxter-Magolda, 1992; Kohlberg (1976) and Gilligan (1977
-- SH 166+: Social development is part of intellectual development. A positive self-identity is the goal of social development.
-    -  Cites Erikson, 1950; Marcia, 1966; (Cross, 1995), Kim, 1981; Hayes-Bautista, 1974; Kandel, 1986; Adams et al., 1997; Cass, 1979; Onken & Slaten, 2000
-- SH 167-170: The Hardiman and Jackson model of social development breaks up people into two groups; dominant and minority learners. Their development mirrors
-    - Cites Hardiman and Jackson 1992
-    - a) Early childhood: Naive, unconcerned with social groupings
-    - b) Messages are accepted about certain groups; minorities may adapt negative messages of their own group
-    - c) Messages are challenged, resisted. Dominant groups feel guilt, minority pride and zealousness
-    - d) Immersion, withdrawing to ones own grouping
-        - Cites Fries-Britt (2000); Beverly Daniel Tatum (1997); Helms (1993); D’Augelli (1994); Rankin (2003)
-    - e) Redefinition and Internalization, moving beyond majority/minority categories
-- SH 171-174: There is a continuum between supportive and marginalizing learning environments.
-    - Cites DeSurra and Church (1994), focused on LGBT learners
-    - a) Explicitly marginalizing > hostile and unwelcoming
-    - b) Implicitly marginalizing > sending a message that minority-based discussions not welcome
-    - c) Implicitly centralizing > unplanned messages that validate minority-based perspectives
-    - d) Explicitly centralizing > minority-based perspectives are integrated
-    - Also cites (other groups) Hall, 1982; Hall & Sandler, 1984; and Sandler & Hall, 1986; Hall, 1982; Watson et al., 2002, and Hurtado et al., 1999); Pascarella and others (1997); Whitt and others (1999)
-- SH 176-177: Tone can also impact the learning environment, even as early as the syllabus. Punitive, scolding, sarcasm, denigration, and ridicule will damage learning outcomes.
-    - Cites Ishiyama and Hartlaub (2002); Rubin (1985); Seymour and Hewitt (1997); Boice (1998)
-- SH 177-178: Faculty-student interactions can help greatly to support learner motivation.
-    - Cites Astin (1993); Seymour and Hewitt (1997); Pascarella and Terenzini (1977)
 - SH 180: Support uncertainy and ambiguity. Resist a single fact or correct answer.
 - SH 181: Ask learners to give evidence of their opinions to foster a more supportive learning environment.
 - SH 181-182: Examine your own assumptions about learners.
 - SH 182: Avoid messages that suggest low-ability of the learner.
 - SH 182: Don't ask minorities to be spokespeople of their group. Focus on the individual
 - SH 182-183: Don't make learners feel anonymous; support the learning environment with involvement.
-- SH 183: Demonstrate inclusive "language, behavior, and attitudes." Use diverse examples.
 - SH 183-184: To create a supportive social learning environment, establish ground rules for discussion.
 - SH 185-186: Address tensions early by turning discord into a learning opportunity. Encourage active listening.
 - SH 191: One of the greatest challenges of learning is managing one's own learning.
@@ -252,16 +203,10 @@ Key to source legend:
 - SH 199: Many learners will stick to a moderately successful strategy rather than using a new strategy.
     - Cites Fu & Gray, 2004
 - SH 204: Be very explicit with assignments including the goals of the assignment.
-- SH 205: Include performance criteria with assignments to support metacognitive development.
 - SH 206: Give learners opportunities in the course to evaluate themselves.
 - SH 207: Try assignments where either learners are asked to a) only form a plan or b) implement a plan already provided.
 - SH 207: Make planning an explicit part of the assignment.
 - SH 208: Give learners a self-correction heuristic before submission to help support their metacognitive development.
-- SH 209: Require learners to reflect on their experiences and keep a log of their work to help support development of strategies. Such questions as
-    - What did you learn?
-    - What do you need to wkro on?
-    - What would you do differently?
-    - How have you progressed?
 - SH 209-210: Have learners evaluate peer work to support their own metacognitive development. Ensure there is specific criteria for evaluation.
 - SH 210-211: Ask learners to complete a "exam wrapper" to evaluate their own study skills. Ask learners:
     - What type of errors do you make?
@@ -271,9 +216,7 @@ Key to source legend:
 - SH 212: Directly intervene on student's beliefs about their own learning to support the idea that they are in control of their learning.
 - SH 212: Teach learners there is more to learning than memorizing facts, that there is declarative knowledge, procedural knowledge, and contextual knowledge.
 - SH 214: Show learners your own metacognitive processes.
-- SH 215: Scaffold learners in their metacognitive processes by starting with a ton of aids, and gradually weaning them off.
 - SH 230: Concept Maps > Read Novak (1998)
-- SH 250: Discussion ground rules > Read Brookfield & Preskill (2005)
 - SB 282: Problem-based learning is actually quite old.
     - Cites Dewey (1916)
 - SB 283: Problem-centered design promotes transfer
@@ -301,14 +244,12 @@ Key to source legend:
     - Cites Van Merrienboer (1997) and van Merrienboer and Kester (2005); van Merrienboer, Kester, & Paas, 2006; van Merrienboer & Sweller, 2005, Nadolski and others (2001)
 - SB 296: Four Component Instructional Design can impose cognitive overload.
     - Cites van Merrienboer, Kester, and Paas (2006)
-- SB 297-298: Sequencing tasks from simple to complex; provide process worksheets and steps; use worked examples; use small group learning
-    - Cites Hummel, Paas, and Koper (2006)
 - Case based learning
     - Cites Srinivasan, Wilkes, Stevenson, Nguyen, & Slavin, 2007
 - SB 299: Sherlock > Read Gott & Lesgold, 2000
 - SB 300: Low complexity problem-based learning can be more practical and still effective.
 - SB 301: Other examples of problem based learning: cognitive task analysis (Cites Feldon 2007), simulation (cites Ericsson 2006), focusing on problem-solving processes.
-- SB 304: Some of the issues with problem-centered instruction include problem quality (cites Schmidy and Moust 2000), not enough supports, and no opporunites for reflection or collaboration.
+- SB 304: Some of the issues with problem-centered instruction include problem quality (cites Schmidy and Moust 2000), not enough supports, and no opportunites for reflection or collaboration.
 - SB 315: Routine expertise focuses on solving problems based on existing schemas. Adaptive expertise can reform schemas to problems.
 - SB 316: Defines four components of metacognitive skills: a) setting goals, b) planning, 3) monitoring, and 4) making adjustments.
     - Cites Greene and Azevedo (2007)
@@ -316,8 +257,6 @@ Key to source legend:
     - Cites Hacker, Bol, Horgan, and Rakow (2000)
 - SB 324: Supporting metacognitive skills improves transfer.
     - Cites Azevedo and Cromley, 2004
-- SB 324: Learner control depends on their metacognitive skills. Novices should be provided with a recommended path and provide a default path early on.
-    - Cites Clark & Mayer, 2008; Schnackenberg and Sullivan (2000)
 - SB 327-328: Metacognitive skills are highly domain-specific.
     - Cites Perkins & Saloman, 1989; Gott & Lesgold, 2000
 - SB 328: Experts vary greatly in their metacogntive processes; experts spend more time on analysis, planning, and verification whereas novices focus on exploring.
@@ -325,99 +264,10 @@ Key to source legend:
 - SB 330-331: Ask learners questions as they practice to develop their self-monitoring skills.
 - SB 331-332: To support metacognitive development, create an environment where mistakes are okay.
     - Cites Gott & Lesgold, 2000
-- SE 281: Cooperative learning under very specific circumstances can improve learning outcomes.
-    - Cites Slavin 2011, Johnson Johnson and Smith 2007, Hattie 2009
-- SE 281: Individual learning more often trumps cooperative learning.
-    - Cites Kirschner, Paas, and Kirschner (2009)
-- SE 281-283: There are three criteria to effective cooperative learning:
-    - a) Every member depends on every other member
-        - Cites Slavin 2011
-    - b) The goals are designed well and suit team learning
-        - Cites Lou, Abrami, and d’Apollonia (2001); Tutty and Klein (2008) and by Krause, Stark, and Mandl (2009)
-    - c) All members forced to make contributions and dialog
-        - Cites Fonseca and Chi (2011)
-- SE 284-287: Computer-supported collaborative learning supports learner collaboration via: blogs, social media, breakout rooms, chats, email, message board, conferencing, and wikis.
-    - Cites Clark and Kwinn, 2007
-- SE 288-289: Computer-supported collaborative learning is difficult to research. There are a few suggestions:
-    - Have an incentive for mutual support
-        - Cites Resta and Laferriere (2007)
-    - Structure the assignment for dialog and deeper processing
-    - Team _creative_ output is substantially better than individual
-        - Lou, Abrami, and D’Apollonia (2001)
-    - Virtual collaboration can result in better outcomes
-    - Make heterogeneous teams
-    - Pairs make sense for most activities, three to five for creative activities
-    - Increase social presence to increase satisfaction
-        - Sitzmann, Brown, Casper, Ely, & Zimmerman, 2008
-- SE 290-291: There are nine factors impacting computer-supported collaborative learning:
-    - Outcome of collaboration (individual v group requirements)
-        - Cites Lou, Abrami, & d’Apollonia (2001); meta-analysis; Jonassen, Lee, Yang, & Laffey (2005)
-    - Group composition (size, prior knowledge)
-        - Cites Lou, Abrami, & d’Apollonia (2001); meta-analysis
-    - Technology
-        - Cites Kirschner, Strijbos, Kreijns, & Beers (2004); Suthers, Vatrapu, Medina, Joseph, & Dwyer (2008); McGill, Nicol, Littlejohn, Gierson, Juster, & Ion (2005); Jonassen, Lee, Yang, & Laffey (2005)
-    - Task assignment based on transfer level
-        - Cites Jonassen, Lee, Yang, & Laffey (2005); Kirschner, Strijbos, Kreijns, & Beers (2004); Uribe, Klein, & Sullivan (2003); Yetter, Gutkin, Saunders, Galloway, Sobansky, & Song (2006)
-    - Group roles, processes and instructions
-        - Cites Campbell & Stasser (2006); De Wever, Van Winckel, & Valche (2006); Nussbaum (2005); Nussbaum & Kardash (2005)
-    - Time
-        - Cites Campbell & Stasser (2006)
-    - Team skills training
-        - Cites Prichard, Bizo, & Stratford (2006)
-    - Prior knowledge
-        - Cites Uribe, Klein, & Sullivan (2003)
-    - Incentives
-        - Cites Mayer (2007); Slavin, Hurley, & Chamberlain (2003)
-- SE 293-295: The difference between in-person group learning and online group learning is a draw. Virtual produces better projects, face-to-face test scores.
-    - Cites Tutty and Klein (2008)
-- SE 295: Online teams produce better decisions
-    - Cites Campbell and Stasser (2006)
-- SE 296-298: The difference between social tools for group learning makes little difference.
-    - Cites Suthers, Vatrapu, Medina, Joseph, and Dwyer (2008)
-- SE 298-300: Online discussion are more effective with student moderates rather than instructor moderators.
-    - Cites De Wever, Van Winckel, and Valcke (2006)
-- SE 300: Online group learning needs structure. One such structure is structured controversy; where a pro team and con team are formed, and then a synthesis happens at the end.
-    - Cites Johnson and Johnson (1992)
-- SE 302: Worked examples of argument discussion improve performance learning outcomes.
-    - Cites Schworm and Renkl (2007); Yeh and She (2010)
-- SE 303: There is still a huge need for research in online group learning.
-    - Cites 2005 Jonassen, Lee, Yang, and Laffey
-- SE 311-313: In elearning, learners can be completely in control of their learning. There are three basic types:
-    - Content sequencing
-    - Pacing
-    - Learning support
-- SE 313: A few common learners controls:
-    - Menus
-    - Links
-    - Popups
-    - Linear navigation (back, next, pause, play, quit)
-    - Guided tours
-    - Linked objects
-- SE 317: Learner satistifaction has a low correlation with learning outcomes.
-    - Cites Sitzmann, Brown, Casper, Ely, and Zimmerman (2008); Schnackenberg, Sullivan, Leader, and Jones (1998)
-- SE 319-322: Learners with experience should be given more control over their learning. Novices should be more directed.
-    - Cites Steinberg, 1989; Gay (1986); Young (1996); Lee and Lee (1991)
-- SE 323-327: Make learning control adaptive to the skill level of the learner.
-    - Cites (Kalyuga, 2005); Salden, Paas, Broers, and Van Merrienboer (2004); Corbalan, Kester, and van Merrienboer (2008); Kalyuga (2008); Salden, Aleven, Schwonke, and Renkl (2010)
-- SE 327-328: All learners should be given control over the pacing of the course.
-    - Cites Mayer and Chandler (2001), Mayer, Dow, and Mayer (2003), and Mayer and Jackson (2005); Tabbers and de Koeijer (2010)
-- SE 329: Use on screen navigational elements such as headers. Use links sparingly.
-    - Cites Lorch, Lorch, Ritchey, McGovern, and Coleman (2001); Mayer (2005b); Neiderhauser, Reynolds, Salmen, and Skolmoski (2000); Shapiro (2008)
 - SE 330: Provide maps of the site and course. Use a simple hierarchical structure.
     - Cites Nilsson and Mayer (2002); Potelle and Rouet, 2003; Neiderhauser, Reynolds, Salmen, and Skolmoski (2000); Shapiro (2005, 2008)
 - SB 338: Motivation is very important to learning outcomes.
     - Cites Means, Jonassen, & Dwyer, 1997
-- SB 340: There are five theories about motivation:
-    - a) Expectations of likelihood of success and value of success.
-        - Cites Eccles & Wigfield, 2002
-    - b) Confidence: are you in control?
-        - Cites Robbins, Lauver, Le, Davis, Langley, & Carlstrom, 2004
-    - c) Type of goal: mastery or comparative
-        - Cites Eccles and Wigfield (2002); Hidi and Renninger (2006); Dickey (2005); Thiagarajan, 2006; Wacker & Silverman, 2003
-    - d) Interest: personal, situational, emotional, cognitive
-        - Cites Hidi & Renninger, 2006; Zimmerman, 2006
-    - e) Attribution: why the outcome happened
-        - Cites Weiner (2000)
 - SB 342: Learner place value into their goals, and can be grouped as attainment, intrinsic, or utility.
 - SB 342-343: The belief that you can accomplish your goal and are in control of it will greatly improve learning outcomes.
     - Cites Robbins, Lauver, Le, Davis, Langley, & Carlstrom, 2004
@@ -428,8 +278,6 @@ Key to source legend:
 - SB 348: Learner goals have a few dimensions: Challenge, Focus, Target, Achievement Orientation, & Drivers.
 - SB 350: Finding the right level of challenge for the learner's goal is critical to motivation.
     - Cites Locke and Latham’s (2002); (Malone & Lepper, 1987)
-- SB 351: Very specific goals are more likely to be met.
-    - Cites Zimmerman, 2006; Grudowski, p. 73
 - SB 351-352: Focusing on mastery rather than performance leads to better learning strategies.
     - Cites Schunk and Zimmerman (2006)
 - SB 352-353: Intrinsic goals lead to better commitment to the goal.
@@ -440,28 +288,13 @@ Key to source legend:
 - SB 362: To support self-confidence, include learning agents that describe their strategies.
 - SB 362: To support self-confidence, provide specific prerequisites.
 - SB 364-365: To support mastery-based goals, encourage learners to attribute success and failure to things within their control.
-- SB 370: To support motivation, present new ideas in familiar terms.
-    - Cites Stepich & Newby, 1988
-- SB 371: Add situational interest to support motivation.
-    - Cites Means, Jonassen, and Dwyer (1997); Hidi and Renninger (2006); Means, Jonassen, and Dwyer,1997
-- SE 341, 343: Trying to teach general thinking skills only has a mild effect.
-    - Cites Scott, Leritz, & Mumford, 2004; Mayer (2008), Ritchhart and Perkins (2005), and Scott, Leritz, and Mumford (2004)
-- SE 342: There are three types of thinking in terms of learning: creative, critical, metacognitive.
-- SE 345-355: A strategy to develop metacognitive skills is whole-task design, where a problem is given, and then broken into tasks to be reintegrated.
-    - Cites Schmidt and Moust, 2000; Lajoie, 2009; Schmidt, Van der Molen, te Winkel, and Wijnen (2009); Albanese (2010); Lim, Reiser, and Olina (2009)
-- SE 355-360: To help learners develop metacognitive skills, explicitly present thinking. Focus learners on expert thinking models.
-    - Cites Schoenfeld, 1987; Moreno (2009); Van Gog, Sluijsmans, Joosten-ten Brinke, and Prins (2010)
-- SE 360: To help learners develop metacognitive skills, ask them to reflect on their experiences.
-- SE 363: "Through the cognitive task analysis, you define: (1) scenarios to serve as learning cases, (2) criteria that distinguish scenarios of more or less complexity, (3) the normal tools and resources available to the worker, and (4) alternative solution paths and rationale."
-    - Cites Lajoie, Azevedo, and Fleiszer (1998); Van Gog, Sluijsmans, Joosten-ten Brinke, and Prins (2010)
 
 
 
 
 
-### To put into questions
 
-
+### To put into questions:
 
 
 
@@ -502,6 +335,23 @@ Key to source legend:
     - Cites Sprague and Stuart 2000
 - SB 165: Mental models, or schemas, are long-term memories that serve as the root of all expertise.
 - SB 167: Mental models are built by integrating new information in working memory into existing knowledge in long-term memory.
+- SE 363: "Through the cognitive task analysis, you define: (1) scenarios to serve as learning cases, (2) criteria that distinguish scenarios of more or less complexity, (3) the normal tools and resources available to the worker, and (4) alternative solution paths and rationale."
+    - Cites Lajoie, Azevedo, and Fleiszer (1998); Van Gog, Sluijsmans, Joosten-ten Brinke, and Prins (2010)
+- SE 342: There are three types of thinking in terms of learning: creative, critical, metacognitive.
+- SB 340: There are five theories about motivation:
+    - a) Expectations of likelihood of success and value of success.
+        - Cites Eccles & Wigfield, 2002
+    - b) Confidence: are you in control?
+        - Cites Robbins, Lauver, Le, Davis, Langley, & Carlstrom, 2004
+    - c) Type of goal: mastery or comparative
+        - Cites Eccles and Wigfield (2002); Hidi and Renninger (2006); Dickey (2005); Thiagarajan, 2006; Wacker & Silverman, 2003
+    - d) Interest: personal, situational, emotional, cognitive
+        - Cites Hidi & Renninger, 2006; Zimmerman, 2006
+    - e) Attribution: why the outcome happened
+        - Cites Weiner (2000)
+
+
+
 
 
 
@@ -516,7 +366,8 @@ Key to source legend:
 - SH 244: Learning objectives > Read Miller, 1987 and Anderson & Krathwohl, 2001
 - SB 326: Include how to study the content in the learning object; and include forced monitoring of progress in the course.
 - SH 145: Making goals explicit can help support deliberate practice via targeted feedback.
-
+- SB 351: Very specific goals are more likely to be met.
+    - Cites Zimmerman, 2006; Grudowski, p. 73
 
 
 
@@ -595,8 +446,12 @@ Key to source legend:
 - SH 100: Experts must be able to decompose their knowledge and complex tasks so learners can practice the individual component skills. Computer-based programs that strengthen weak component skills have been shown to greatly improve their performance.
     - Cites Koedinger and Anderson 1990; Koedinger & Anderson, 1993; Lovett 2001; Anderson et al., 1995; Singley, 1995; Ritter et al., 2007; Anderson, Conrad, & Corbett, 1989
 - SH 113: Get help from an intermediate level learner, or someone outside your own discipline, to help decompose your expert knowledge.
-
-
+- SB 371: Add situational interest to support motivation.
+    - Cites Means, Jonassen, and Dwyer (1997); Hidi and Renninger (2006); Means, Jonassen, and Dwyer,1997
+- SB 370: To support motivation, present new ideas in familiar terms.
+    - Cites Stepich & Newby, 1988
+- SE 329: Use on screen navigational elements such as headers. Use links sparingly.
+    - Cites Lorch, Lorch, Ritchey, McGovern, and Coleman (2001); Mayer (2005b); Neiderhauser, Reynolds, Salmen, and Skolmoski (2000); Shapiro (2008)
 
 
 
@@ -632,6 +487,21 @@ Key to source legend:
     - Cites Atkinson and Derry 2000
 - SE 240-242; 243-245: Show worked examples in a variety of contexts to support far transfer. Ask learners to compare varied contexts.
     - Cites Duncker, 1945; Gick & Holyoak, 1980; Quilici and Mayer 1996; Gentner, Loewenstein, and Thompson 2003
+- SE 355-360: To help learners develop metacognitive skills, explicitly present thinking. Focus learners on expert thinking models.
+    - Cites Schoenfeld, 1987; Moreno (2009); Van Gog, Sluijsmans, Joosten-ten Brinke, and Prins (2010)
+- SB 187-189: Use analogies to promote building mental models. Analogies must draw on existing prior knowledge and draw from unrelated domains.
+    - Cites Stepich & Newby, 1988; Newby, Ertmer, & Stepich, 1995
+- SB 297-298: Sequencing tasks from simple to complex; provide process worksheets and steps; use worked examples; use small group learning
+    - Cites Hummel, Paas, and Koper (2006)
+- SE 302: Worked examples of argument discussion improve performance learning outcomes.
+    - Cites Schworm and Renkl (2007); Yeh and She (2010)
+- SH 147: Show examples of how much practice is required and what that practice looks like.
+- SB 185-187: Present examples to help build mental models.
+    - Cites Anderson, Farrell, & Sauers, 1984; Lefevre & Dixon, 1986; Chi, 2000; Chi, DeLeeuw, Chiu, & LaVancher, 1994; Renkl, Stark, Gruber, & Mandl, 1998; Stark, Mandl, Gruber, & Renkl, 2002
+- SB 265-268: To promote far transfer, use compare and contrast of examples.
+    - Cites Gentner, Loewenstein, and Thompson 2003
+- SH 183: Demonstrate inclusive "language, behavior, and attitudes." Use diverse examples.
+
 
 
 
@@ -756,6 +626,26 @@ Key to source legend:
 - SH 206: Give learners early assessments so they are more effectively able to evaluate their own strengths and weaknesses.
 - SE 317: Adding questions can help learners to better self-assess their own knowledge.
     - Cites Walczyk and Hall (1989)
+- SE 341, 343: Trying to teach general thinking skills only has a mild effect.
+    - Cites Scott, Leritz, & Mumford, 2004; Mayer (2008), Ritchhart and Perkins (2005), and Scott, Leritz, and Mumford (2004)
+- SE 329: Use on screen navigational elements such as headers. Use links sparingly.
+    - Cites Lorch, Lorch, Ritchey, McGovern, and Coleman (2001); Mayer (2005b); Neiderhauser, Reynolds, Salmen, and Skolmoski (2000); Shapiro (2008)
+- SE 262-263: Practice should mirror the context to which it is applied.
+- SE 272-273: Keep practice question content grouped logically and conveniently on the page.
+    - Cites Rey (2011)
+- SH 105: Scaffolding, or letting learners focus on one task at a time before integrating skills, is highly effective. Worked examples are an example of scaffolding.
+    - Cites Clarke, Ayres, and Sweller 2005, Sweller & Cooper, 1985; Cooper & Sweller, 1987; Paas & van Merrienboer, 1994
+- SH 115-116: Scaffolding, or isolated practice, can help learners be more ready to transfer knowledge to other contexts.
+- SH 132: Instructional scaffolding helps learners to target skills at the right challenge level. Scaffolding adds structure and support to the challenge, and slowly removes the support over time.
+    - Cites Palincsar and Brown 1984
+- SH 132-133: Scaffolds can be simple textual or diagram prompts; they do not necessarily need to be from a person directly.
+    - Cites Bereiter & Scardamalia, 1987
+- SH 133: Scaffolding supports learner motiviation.
+    - Cites Csikszentmihalyi, 1991
+- SH 146-147: Add scaffolding to practice and application to support the appropriate level of challenge.
+- SB 257-258: Use learning aids, such as scaffolding or training wheels, to promote transfer without causing cognitive overload. Also try drilling on specific parts of the procedure before integrating them together.
+    - Cites Carroll 1992
+- SH 215: Scaffold learners in their metacognitive processes by starting with a ton of aids, and gradually weaning them off.
 
 
 
@@ -857,7 +747,8 @@ Key to source legend:
     - Cites Mayer, 2004; Clark & Mayer, 2008; Lee, Plass, and Homer, 2006; Moreno (2004); Moreno and Mayer (2005); Van Merrienboer and Kester (2005)
 - SH 151: Require learners to use their prior feedback and explain how they used it in future work.
 - SB 365: To support mastery-based goals, assess both process and outcomes.
-
+- SE 345-355: A strategy to develop metacognitive skills is whole-task design, where a problem is given, and then broken into tasks to be reintegrated.
+    - Cites Schmidt and Moust, 2000; Lajoie, 2009; Schmidt, Van der Molen, te Winkel, and Wijnen (2009); Albanese (2010); Lim, Reiser, and Olina (2009)
 
 
 
@@ -872,6 +763,12 @@ Key to source legend:
     - Cites Ebbinghaus in 1913; Druckman and Bjork (1991); Bahrick, 1987; Seabrook, Brown, and Solity (2005); Rawson and Kintsch (2005); Rohrer and Taylor (2006)
 - SB 213: Spaced practice takes less time and helps promote long term retention, up to years at a time. Spread out practice over time rather than keeping it all together.
     - Cites National Research Council, 1991; Rohrer and Taylor 2006; Bahrick, 1987
+- SB 142-144: Presenting a relevant problem, and discussing it as a group, effectively activates prior knowledge.
+    - Cites Schmidy and Moust 2000
+- SE 261-262: Overlearning has little performance benefit and little impact on retention.
+    - Cites Rohrer and Taylor 2006
+
+
 
 
 
@@ -912,7 +809,8 @@ Key to source legend:
 - SE 159-164: Do not add graphics that do not support the learning objectives. They can distract, disrupt, and seduce the learner and add cognitive load.
     - Cites Mayer, 1993; Mayer, Sims, & Tajika, 1995; Dewey, 1913; Harp and Mayer 1998; Harp and Mayer 1998; Mayer, Heiser, and Lonn 2001; Sanchez and Wiley 2006
 - SH 128-129: Experts often do not make their feedback clear enough to learners, which interferes with deliberate practice. Tying the feedback to the learning objective can clarify the goal.
-
+- SB 371: Add situational interest to support motivation.
+    - Cites Means, Jonassen, and Dwyer (1997); Hidi and Renninger (2006); Means, Jonassen, and Dwyer,1997
 
 
 
@@ -929,6 +827,65 @@ Key to source legend:
         - c) Heterogenous groups
         - d) Require input from each member
         - e) Outcome is based on the group as well as individual contribution
+- SB 142-144: Presenting a relevant problem, and discussing it as a group, effectively activates prior knowledge.
+    - Cites Schmidy and Moust 2000
+- SE 293-295: The difference between in-person group learning and online group learning is a draw. Virtual produces better projects, face-to-face test scores.
+    - Cites Tutty and Klein (2008)
+- SE 295: Online teams produce better decisions
+    - Cites Campbell and Stasser (2006)
+- SE 296-298: The difference between social tools for group learning makes little difference.
+    - Cites Suthers, Vatrapu, Medina, Joseph, and Dwyer (2008)
+- SE 298-300: Online discussion are more effective with student moderates rather than instructor moderators.
+    - Cites De Wever, Van Winckel, and Valcke (2006)
+- SE 300: Online group learning needs structure. One such structure is structured controversy; where a pro team and con team are formed, and then a synthesis happens at the end.
+    - Cites Johnson and Johnson (1992)
+- SE 281: Cooperative learning under very specific circumstances can improve learning outcomes.
+    - Cites Slavin 2011, Johnson Johnson and Smith 2007, Hattie 2009
+- SE 281: Individual learning more often trumps cooperative learning.
+    - Cites Kirschner, Paas, and Kirschner (2009)
+- SE 281-283: There are three criteria to effective cooperative learning:
+    - a) Every member depends on every other member
+        - Cites Slavin 2011
+    - b) The goals are designed well and suit team learning
+        - Cites Lou, Abrami, and d’Apollonia (2001); Tutty and Klein (2008) and by Krause, Stark, and Mandl (2009)
+    - c) All members forced to make contributions and dialog
+        - Cites Fonseca and Chi (2011)
+- SE 284-287: Computer-supported collaborative learning supports learner collaboration via: blogs, social media, breakout rooms, chats, email, message board, conferencing, and wikis.
+    - Cites Clark and Kwinn, 2007
+- SE 288-289: Computer-supported collaborative learning is difficult to research. There are a few suggestions:
+    - Have an incentive for mutual support
+        - Cites Resta and Laferriere (2007)
+    - Structure the assignment for dialog and deeper processing
+    - Team _creative_ output is substantially better than individual
+        - Lou, Abrami, and D’Apollonia (2001)
+    - Virtual collaboration can result in better outcomes
+    - Make heterogeneous teams
+    - Pairs make sense for most activities, three to five for creative activities
+    - Increase social presence to increase satisfaction
+        - Sitzmann, Brown, Casper, Ely, & Zimmerman, 2008
+- SE 290-291: There are nine factors impacting computer-supported collaborative learning:
+    - Outcome of collaboration (individual v group requirements)
+        - Cites Lou, Abrami, & d’Apollonia (2001); meta-analysis; Jonassen, Lee, Yang, & Laffey (2005)
+    - Group composition (size, prior knowledge)
+        - Cites Lou, Abrami, & d’Apollonia (2001); meta-analysis
+    - Technology
+        - Cites Kirschner, Strijbos, Kreijns, & Beers (2004); Suthers, Vatrapu, Medina, Joseph, & Dwyer (2008); McGill, Nicol, Littlejohn, Gierson, Juster, & Ion (2005); Jonassen, Lee, Yang, & Laffey (2005)
+    - Task assignment based on transfer level
+        - Cites Jonassen, Lee, Yang, & Laffey (2005); Kirschner, Strijbos, Kreijns, & Beers (2004); Uribe, Klein, & Sullivan (2003); Yetter, Gutkin, Saunders, Galloway, Sobansky, & Song (2006)
+    - Group roles, processes and instructions
+        - Cites Campbell & Stasser (2006); De Wever, Van Winckel, & Valche (2006); Nussbaum (2005); Nussbaum & Kardash (2005)
+    - Time
+        - Cites Campbell & Stasser (2006)
+    - Team skills training
+        - Cites Prichard, Bizo, & Stratford (2006)
+    - Prior knowledge
+        - Cites Uribe, Klein, & Sullivan (2003)
+    - Incentives
+        - Cites Mayer (2007); Slavin, Hurley, & Chamberlain (2003)
+- SE 303: There is still a huge need for research in online group learning.
+    - Cites 2005 Jonassen, Lee, Yang, and Laffey
+- SH 250: Discussion ground rules > Read Brookfield & Preskill (2005)
+
 
 
 
@@ -964,6 +921,14 @@ Key to source legend:
     - Cued retrospective reporting (verbalize thoughts after, while recording)
     - Critical decision method (learner interviews expert)
     - Structured expert interview
+- SE 360: To help learners develop metacognitive skills, ask them to reflect on their experiences.
+- SH 209: Require learners to reflect on their experiences and keep a log of their work to help support development of strategies. Such questions as
+    - What did you learn?
+    - What do you need to wkro on?
+    - What would you do differently?
+    - How have you progressed?
+- SH 215: Scaffold learners in their metacognitive processes by starting with a ton of aids, and gradually weaning them off.
+
 
 
 
@@ -992,6 +957,7 @@ Key to source legend:
 - SH 146: Rubrics can help support deliberate practice by showing learners where to focus.
 - SH 232: Rubrics > Read Stevens and Levi (2005)
 - SB 365: To support mastery-based goals, assess both process and outcomes.
+- SH 205: Include performance criteria with assignments to support metacognitive development.
 
 
 
@@ -1017,6 +983,28 @@ Key to source legend:
     - Cites Stone, 2000; Glenberg, Sanocki, Epstein, and Morris (1987); Eva, Cunnington, Reiter, Keane, and Norman (2004); Violato and Lockyer (2006); Moos and Azevedo (2008)
 - SE 322-323: Make defaults available to learners when they are presented with choices.
     - Cites Schnackenberg and Sullivan (2000)
+- SE 317: Learner satistifaction has a low correlation with learning outcomes.
+    - Cites Sitzmann, Brown, Casper, Ely, and Zimmerman (2008); Schnackenberg, Sullivan, Leader, and Jones (1998)
+- SE 311-313: In elearning, learners can be completely in control of their learning. There are three basic types:
+    - Content sequencing
+    - Pacing
+    - Learning support
+- SE 313: A few common learner controls:
+    - Menus
+    - Links
+    - Popups
+    - Linear navigation (back, next, pause, play, quit)
+    - Guided tours
+    - Linked objects
+- SE 319-322: Learners with experience should be given more control over their learning. Novices should be more directed.
+    - Cites Steinberg, 1989; Gay (1986); Young (1996); Lee and Lee (1991)
+- SE 323-327: Make learning control adaptive to the skill level of the learner.
+    - Cites (Kalyuga, 2005); Salden, Paas, Broers, and Van Merrienboer (2004); Corbalan, Kester, and van Merrienboer (2008); Kalyuga (2008); Salden, Aleven, Schwonke, and Renkl (2010)
+- SE 327-328: All learners should be given control over the pacing of the course.
+    - Cites Mayer and Chandler (2001), Mayer, Dow, and Mayer (2003), and Mayer and Jackson (2005); Tabbers and de Koeijer (2010)
+- SB 324: Learner control depends on their metacognitive skills. Novices should be provided with a recommended path and provide a default path early on.
+    - Cites Clark & Mayer, 2008; Schnackenberg and Sullivan (2000)
+
 
 
 
@@ -1051,7 +1039,26 @@ Key to source legend:
 - SE 293: Group learning is more suitable when there is no single correct answer.
     - Cites Jonassen, Lee, Yang, and Laffey (2005); Uribe, Klein, and Sullivan (2003)
 - SH 184: Establish feedback channels on the social learning environment.
-
+- SH 250: Discussion ground rules > Read Brookfield & Preskill (2005)
+- SH 171-174: There is a continuum between supportive and marginalizing learning environments.
+    - Cites DeSurra and Church (1994), focused on LGBT learners
+    - a) Explicitly marginalizing > hostile and unwelcoming
+    - b) Implicitly marginalizing > sending a message that minority-based discussions not welcome
+    - c) Implicitly centralizing > unplanned messages that validate minority-based perspectives
+    - d) Explicitly centralizing > minority-based perspectives are integrated
+    - Also cites (other groups) Hall, 1982; Hall & Sandler, 1984; and Sandler & Hall, 1986; Hall, 1982; Watson et al., 2002, and Hurtado et al., 1999); Pascarella and others (1997); Whitt and others (1999)
+- SH 166+: Social development is part of intellectual development. A positive self-identity is the goal of social development.
+    -  Cites Erikson, 1950; Marcia, 1966; (Cross, 1995), Kim, 1981; Hayes-Bautista, 1974; Kandel, 1986; Adams et al., 1997; Cass, 1979; Onken & Slaten, 2000
+- SH 167-170: The Hardiman and Jackson model of social development breaks up people into two groups; dominant and minority learners. Their development mirrors
+    - Cites Hardiman and Jackson 1992
+    - a) Early childhood: Naive, unconcerned with social groupings
+    - b) Messages are accepted about certain groups; minorities may adapt negative messages of their own group
+    - c) Messages are challenged, resisted. Dominant groups feel guilt, minority pride and zealousness
+    - d) Immersion, withdrawing to ones own grouping
+        - Cites Fries-Britt (2000); Beverly Daniel Tatum (1997); Helms (1993); D’Augelli (1994); Rankin (2003)
+    - e) Redefinition and Internalization, moving beyond majority/minority categories
+- SH 176-177: Tone can also impact the learning environment, even as early as the syllabus. Punitive, scolding, sarcasm, denigration, and ridicule will damage learning outcomes.
+    - Cites Ishiyama and Hartlaub (2002); Rubin (1985); Seymour and Hewitt (1997); Boice (1998)
 
 
 
@@ -1061,7 +1068,8 @@ Key to source legend:
     - Cites Rosenshine and Stevens (1986)
 - SE 184-188: A formal tone does not indicate the seriousness of the subject. Learners are more effective when they feel they are in a conversation with a partner. Social presence engages deeper cognitive processes.
     - Cites Beck, McKeown, Sandora, Kucan, & Worthy, 1996; Mayer, 2005d; Moreno and Mayer 2000b, Moreno and Mayer 2004; Mayer, Fennell, Farmer, & Campbell 2004; Kartel 2010
-
+- SH 177-178: Faculty-student interactions can help greatly to support learner motivation.
+    - Cites Astin (1993); Seymour and Hewitt (1997); Pascarella and Terenzini (1977)
 
 
 
