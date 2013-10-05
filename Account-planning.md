@@ -1,5 +1,6 @@
 ## Account Screens
 - Home Screen
+- Menu
 - Login
 - Sign Up
 - New Password
