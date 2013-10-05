@@ -14,8 +14,9 @@
 
 ## Contrib Models
 
-_Versioning, Proposals_
+_Versioning
 
+- Proposal
 - Component
 - Integration
 - Module
