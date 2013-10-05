@@ -3,19 +3,16 @@
 - √ Determine technological stacks
 - √ Create a style guide for all UIs
 - Setup servers and development process (deployment, local development)
-- Create account process in core
+- Create account API and UI (MVP)
+    - [[Account Planning]]
 - Setup CI and test suite
-- Build contributor API (MVP)
-- Build contributor UI (MVP)
-    - [[Contributor Screen Requirements]]
+- Build contributor API and UI (MVP)
+    - [[Contributor Planning]]
 - Refine contributor API & UI
-- Build learner API (MVP)
-- Build learner UI (MVP)
+- Build learner API and UI (MVP)
 - Refine learner API & UI
-- Build mentor API (MVP)
-- Build mentor UI (MVP)
-- Build moderator API (MVP)
-- Build moderator UI (MVP)
+- Build mentor API & UI (MVP)
+- Build moderator API & UI (MVP)
 - Build analytics
 - Define developer workflow
 
