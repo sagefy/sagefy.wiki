@@ -55,7 +55,7 @@
         - i18n:
     - Style:
         - Visual: [PhantomCSS](https://github.com/Huddle/PhantomCSS)
-- **Transactional email** - [Mandrill](http://mandrill.com/) or [Amazon SES](http://aws.amazon.com/ses/)
+- **Transactional email** - [Mandrill](http://mandrill.com/), then [Postfix](http://www.postfix.org/)
 - **UIs**
     - Style compiler - [Stylus](http://learnboost.github.io/stylus/)
     - Style framework, boilerplate - Custom, based on [TWBootstrap](http://getbootstrap.com/), [HTML5 B](http://html5boilerplate.com/), and [Foundation](http://foundation.zurb.com/)
