@@ -14,6 +14,7 @@
 - Refine contributor API & UI
 - Build learner API and UI (MVP)
 - Refine learner API & UI
+- Add more formats for instruction, practice, and application
 - Build mentor API & UI (MVP)
 - Build moderator API & UI (MVP)
 - Build analytics
