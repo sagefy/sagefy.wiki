@@ -14,18 +14,18 @@
 
 ## Contrib Models
 
-_Versioning
+_Versioning_
 
-- Proposal
-- Component
-- Integration
-- Module
-- Learning Objective
-- Information
-- Practice
-    - Question
-    - Answer
-    - Feedback
-- Practice Set
-- Application
-- Discussion
+### Proposal
+### Component
+### Integration
+### Module
+### Learning Objective
+### Information
+### Practice
+#### Practice: Question
+#### Practice: Answer
+#### Practice: Feedback
+#### Practice: Practice Set
+### Application
+### Discussion
