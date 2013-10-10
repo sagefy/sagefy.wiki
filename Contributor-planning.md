@@ -1,4 +1,4 @@
-At first, there will only be video information with multiple choice questions. Later stages will add more formats.
+At first, there will only be video information with multiple choice questions with textual questions, answers, and feedback. Later stages will add more formats.
 
 ## Contrib Screens
 - Section Selector
@@ -54,35 +54,41 @@ _Versioning_
 - parent_id
 - parent_type
 - body (copy, text)
+- ordinal (order)
 
 - Internationalization?
+- Subobjective?
 
 ### Information
 - id
 - created
 - modified
+- format
+- learning_objective_id
+
+#### Information: Video Format
+- id
+- created
+- modified
+- duration
+- url
 
 ### Practice
-
-#### Practice: Question
 - id
 - created
 - modified
+- learning_objective_id
+- format
 
-#### Practice: Answer
+- Answers?
+- Feedback?
+- Practice Sets?
+
+### Practice: (Traditional) Multiple Choice
 - id
 - created
 - modified
-
-#### Practice: Feedback
-- id
-- created
-- modified
-
-#### Practice: Practice Set
-- id
-- created
-- modified
+- question
 
 ### Application
 - id
