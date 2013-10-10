@@ -1,3 +1,5 @@
+At first, there will only be video information with multiple choice questions. Later stages will add more formats.
+
 ## Contrib Screens
 - Section Selector
 - Contributor Home
@@ -20,26 +22,38 @@ _Versioning_
 - id
 - created
 - modified
+- object_id
+- object_type
+- subject (title, name)
+- body (description)
 
 ### Component
 - id
 - created
 - modified
+- name (title, topic, subject)
 
 ### Integration
 - id
 - created
 - modified
+- name (title, topic, subject)
 
 ### Module
 - id
 - created
 - modified
+- name (title, topic, subject)
 
 ### Learning Objective
 - id
 - created
 - modified
+- parent_id
+- parent_type
+- body (copy, text)
+
+- Internationalization?
 
 ### Information
 - id
