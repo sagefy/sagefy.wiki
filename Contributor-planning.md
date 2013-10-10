@@ -32,12 +32,14 @@ _Versioning_
 - created
 - modified
 - name (title, topic, subject)
+- prerequisite_ids (array)
 
 ### Integration
 - id
 - created
 - modified
 - name (title, topic, subject)
+- prerequisite_ids (array)
 
 ### Module
 - id
