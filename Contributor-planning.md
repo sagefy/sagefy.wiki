@@ -55,7 +55,7 @@ _Versioning_
 - parent_type
 - body (copy, text)
 - ordinal (order)
-
+- -
 - Internationalization?
 - Subobjective?
 
@@ -79,7 +79,7 @@ _Versioning_
 - modified
 - learning_objective_id
 - format
-
+- -
 - Answers?
 - Feedback?
 - Practice Sets?
