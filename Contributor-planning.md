@@ -1,6 +1,6 @@
 At first, there will only be video information with multiple choice questions with textual questions, answers, and feedback. Later stages will add more formats.
 
-## Contrib Screens
+## Contributor Screens
 - Section Selector
 - Contributor Home
 - Contributor Search (Modules, Components, Information...)
@@ -14,7 +14,7 @@ At first, there will only be video information with multiple choice questions wi
     - Amend
     - Agree, Consent, Discuss, Dissent...
 
-## Contrib Models
+## Contributor Models
 
 _Versioning_
 
@@ -106,3 +106,7 @@ _Versioning_
 - modified
 - Threads?
 - Related Object?
+
+## Contributor Screen Requirements
+
+## Contributor Wireframes
