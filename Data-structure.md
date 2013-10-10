@@ -96,7 +96,7 @@
     - Basic layout:
         - **Proposal**: Description of the task.
         - **Assess**: Ensure learner's comprehension of the task.
-        - **Evaluate**: Evaluate the task, break it into parts.
+        - **Evaluate**: Evaluate the task, break it into parts. Evaluate self for tasks.
         - **Plan**: Ask learner to form a plan to act on the task
         - **Action**: Learn implements plan. 
         - **Evaluation**: Evaluate other's work on the same task.
