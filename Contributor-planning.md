@@ -78,17 +78,23 @@ _Versioning_
 - created
 - modified
 - learning_objective_id
-- format
-- -
-- Answers?
-- Feedback?
-- Practice Sets?
+- question_format
+- answers_format
+- feedback_format (?)
 
-### Practice: (Traditional) Multiple Choice
+
+### Practice: Textual Question
 - id
 - created
 - modified
 - question
+
+### Practice: Multiple Choice Answer
+- id
+- created
+- modified
+- Feedback?
+- Practice Sets?
 
 ### Application
 - id
