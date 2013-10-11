@@ -36,6 +36,7 @@ At first, there will only be video information with multiple choice questions wi
 - fields (changes, updates)
 - -
 - votes (agree, consent, discuss, disagree...)
+- amendments
 
 ### Component
 - id
