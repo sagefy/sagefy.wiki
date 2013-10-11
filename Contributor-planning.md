@@ -21,6 +21,7 @@ At first, there will only be video information with multiple choice questions wi
 - _Notifications_
 - _Flagging_
 - _Discussion_
+- _No prereq cycles_
 
 ### Proposal
 - id
