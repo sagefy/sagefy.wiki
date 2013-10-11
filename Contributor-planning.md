@@ -70,7 +70,6 @@ _Versioning_
 - categories (worked example, application, motivational, compare and contrast...)
 - Internationalization?
 
-
 #### Information: Video Format
 - id
 - created
@@ -80,28 +79,47 @@ _Versioning_
 - - 
 - Question interjection?
 
-
 ### Practice
 - id
 - created
 - modified
 - learning_objective_id
-- question_format
-- answers_format
-- feedback_format (?)
 
-### Practice: Textual Question
+### Practice: Question
+- id
+- created
+- modified
+
+### Practice: Question: Textual
 - id
 - created
 - modified
 - question
 
-### Practice: Multiple Choice Answer
+### Practice: Answer
 - id
 - created
 - modified
-- Feedback?
-- Practice Sets?
+
+### Practice: Answer: Multiple Choice
+- id
+- created
+- modified
+
+### Practice: Feedback
+- id
+- created
+- modified
+
+### Practice: Feedback: Textual
+- id
+- created
+- modified
+
+### Practice Set
+- id
+- created
+- modified
 
 ### Application
 - id
