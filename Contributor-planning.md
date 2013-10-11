@@ -17,6 +17,7 @@ At first, there will only be video information with multiple choice questions wi
 ## Contributor Models
 
 _Versioning_
+_Internationalization and Translation_
 
 ### Proposal
 - id
@@ -41,13 +42,23 @@ _Versioning_
 - created
 - modified
 - name (title, topic, subject)
-- prerequisite_ids (array)
+- left_type
+- left_id
+- right_type
+- right_id
+- -
+- no learning objectives
 
 ### Module
 - id
 - created
 - modified
 - name (title, topic, subject)
+- body (description)
+- component_ids (array)
+- submodule_ids (array)
+- -
+- and/or logic?
 
 ### Learning Objective
 - id
@@ -84,6 +95,8 @@ _Versioning_
 - created
 - modified
 - learning_objective_id
+- -
+- number of attempts allowed
 
 ### Practice: Question
 - id
@@ -105,13 +118,16 @@ _Versioning_
 - id
 - created
 - modified
+- answers
+- correct_answer
+- radio v checkbox
 
 ### Practice: Feedback
 - id
 - created
 - modified
 
-### Practice: Feedback: Textual
+### Practice: Feedback: Multiple Choice: Textual
 - id
 - created
 - modified
@@ -120,11 +136,18 @@ _Versioning_
 - id
 - created
 - modified
+- practice_ids (array)
 
 ### Application
 - id
 - created
 - modified
+- parent_type (component, integration, module)
+- parent_id
+- -
+- proposal (information formats), assess (practice formats), evaluate (practice formats), plan (practice formats), act (practice formats), evaluate (practice formats), review (practice formats), reflect (practice formats)
+- rubrics
+- est duration
 
 ### Discussion
 - id
