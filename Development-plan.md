@@ -19,8 +19,11 @@
     - [[Formats Planning]]
 - Build mentor API & UI (MVP)
     - [[Mentor Planning]]
+- Refine mentor API & UI
 - Build moderator API & UI (MVP)
     - [[Moderator Planning]]
+- Refine moderator API & UI
 - Build analytics
     - [[Analytics Planning]]
+- Refine analytics
 - Define developer workflow
