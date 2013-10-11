@@ -22,6 +22,7 @@ At first, there will only be video information with multiple choice questions wi
 - _Flagging_
 - _Discussion_
 - _No prereq cycles_
+- _Split and merge_
 
 ### Proposal
 - id
@@ -33,6 +34,8 @@ At first, there will only be video information with multiple choice questions wi
 - body (description)
 - type (create, update, delete)
 - fields (changes, updates)
+- -
+- votes (agree, consent, discuss, disagree...)
 
 ### Component
 - id
