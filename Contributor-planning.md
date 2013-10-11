@@ -154,6 +154,7 @@ At first, there will only be video information with multiple choice questions wi
 - rubrics
 - est duration
 - learner reviews
+- tech requirements
 
 ### Discussion
 - id
