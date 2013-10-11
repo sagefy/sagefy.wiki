@@ -13,9 +13,14 @@
     - [[Contributor Planning]]
 - Refine contributor API & UI
 - Build learner API and UI (MVP)
+    - [[Learner Planning]]
 - Refine learner API & UI
 - Add more formats for instruction, practice, and application
+    - [[Formats Planning]]
 - Build mentor API & UI (MVP)
+    - [[Mentor Planning]]
 - Build moderator API & UI (MVP)
+    - [[Moderator Planning]]
 - Build analytics
+    - [[Analytics Planning]]
 - Define developer workflow
