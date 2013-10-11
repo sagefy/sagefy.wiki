@@ -39,6 +39,152 @@ Key to source legend:
 * * *
 
 
+### To put into questions:
+
+
+
+
+### Theoretical Only
+
+
+
+
+
+
+
+#### Learning Objectives
+
+
+
+
+#### Information
+
+
+
+#### Information: Analogies and examples
+
+
+
+
+
+
+#### Information: Formats
+
+
+
+
+
+#### Information: Neutral point of view
+
+
+
+
+#### Practice
+
+
+
+
+
+#### Practice Formats
+
+
+
+
+
+#### Practice Feedback
+
+
+
+
+
+
+#### Practice Sets
+
+
+
+
+
+#### Practice Review and Spaced Learning
+
+
+
+
+
+
+#### Application
+
+
+
+
+#### Application Individual v group work
+
+
+
+
+
+
+#### Application Process
+
+
+
+
+
+#### Application Peer review, Rubrics
+
+
+
+
+
+#### Application Learning by teaching
+
+
+
+
+
+#### Modules, Organization, and Integration
+
+
+
+
+
+#### Diagnostic assessment and knowledge spaces
+
+
+
+
+
+#### Terminal assessment
+
+
+
+
+
+#### Discussion
+
+
+
+
+#### Mentoring
+
+
+
+
+
+#### Consensus and validity
+
+
+
+
+#### Analytics
+
+
+
+
+
+#### Games
+
+
+
 ### To put into sections:
 
 - SB 144-145: Asking and answering questions about relevant prior knowledge will activate it. You can also ask learners to form their own questions. Particularly, rendering the relationships between prior knowledge is effective (concept maps).
@@ -294,12 +440,30 @@ Key to source legend:
 
 
 
-### To put into questions:
+
+## Background
+
+**Question**: _What is learning?_
+
+- SE 32: Defines learning as "a change in the learner's knowledge due to experience", defines instruction as  "manipulation of the learner's experiences to foster learning".
+- SH 3: Learning is a process that leads to change, a result of experience. Learning is not done to students, but something students to do themselves.
+    - Cites Mayer 2002
+
+**Question**: _Is learning in person or online more effective?_
+
+- SE 12-15: Despite decades promises of improvements over classroom teaching, and decades of resistance to new media, learning outcomes are roughly the same regardless of the medium. Instructional strategies are far greater predictors of learning outcomes.
+    - Cites Hall and Cushing 1947, Clark 1994, Dillon & Gabbard 1998, Bernard et al. 2004, Tallent-Runnels, Thomas, Lan, Cooper, Ahern, Shaw and Liu 2006.
+- SB 18: There  are no significant differences between learning based on format.
+    - Cites Hall & Cushing, 1947, Bernard, Abrami, Lou, Borokhovski, Wade, Wozney, Wallet, Fishet, & Huang 2004, Tallent-Runnels, Thomas, Lan, Cooper, Ahren, Shaw, and Liu 2006.
+
+**Question**: _What teaching strategies exist? What are the advantages and disadvantages?_
+
+- SB 21-23: Describes three views of learning: 1) absorptive, 2) behavioral, and 3) constructive. Most courses orient towards the absorptive view due to constraints and ease of development. Constructive-based courses are the least common. The three views support four "architectures": receptive, directive, guided discovery, and exploratory.
+    - Cites Mayer 2001
 
 
+_File_
 
-
-### Theoretical Only
 
 - SB 50-52: There are essentially two major types of memory: working (short-term), and long-term. Working memory focuses on the task at hand, and is limited by a small number of items. Because working memory is limited, there is a requirement for a great deal of focus and removing cognitive load for effective learning.
 - SB 52-53: What's stored in long-term memory will greatly impact the amount of information that can reside in working memory at one time. There are two major types of long-term memories: declarative (factual) and procedural (how). The ways these types of memories are connected, or schemas, have a profound impact on being able to use in working memory. Transfer from working memory to long-term memory is the goal of transfer, and several strategies exist to promote transfer.
@@ -353,784 +517,6 @@ Key to source legend:
 
 
 
-
-
-#### Learning Objectives
-
-- SB 128-129: Include the learning objectives to help learners focus their attention. Reiterate the learning objectives in information, practice, and assignments.
-    - Cites Rothkopf & Billington, 1979; Cavalier & Klein, 1998
-- SE 151-154: Keep to the learning objectives; do not add material that does not support learning objectives.
-    - Cites Mayer and Moreno 2003; Garner, Gillingham, & White, 1989; Bishop, Amankwaita, and Cates (2008); Mayer & Johnson, 2010; Svetcov, 2000; Dewey 1913; Moreno and Mayer 2000a; Knez and Hygge 2002; Ransdell and Gilroy 2001; Mayer, 1993; Mayer, Sims, & Tajika, 1995; Dewey, 1913; Harp and Mayer 1998; Harp and Mayer 1998; Mayer, Heiser, and Lonn 2001; Sanchez and Wiley 2006; Butcher 2006; Scheiter, Gerjets, Huk, Imhof, and Kammerer 2009; Mayer, Hegarty, Mayer, and Campbell 2005
-- SE 166-172: Do not add words to the lesson, either visually or graphically, that do not support learning objectives. An example is motivational stories.
-    - Cites Mayer, Heiser, and Lonn 2001; Lehman, Schraw, McCrudden, and Hartley 2007; Mayer, Griffith, Jurkowitz, and Rothman, 2008; Mayer, Bove, Bryman, Mars, & Tapangco, 1996; Mayer, 2001a; Mayer, Deleeuw, and Ayres 2007; Mayer and Jackson 2005
-- SH 244: Learning objectives > Read Miller, 1987 and Anderson & Krathwohl, 2001
-- SB 326: Include how to study the content in the learning object; and include forced monitoring of progress in the course.
-- SH 145: Making goals explicit can help support deliberate practice via targeted feedback.
-- SB 351: Very specific goals are more likely to be met.
-    - Cites Zimmerman, 2006; Grudowski, p. 73
-
-
-
-#### Information
-
-- SE 77: Graphics can serve as "topic organizers", essentially acting as a way of showing the relationship between learning objectives.
-- SB 75: Experts often overload learners who do not have developed schemas, and therefore the difference in working memory capacity is greater.
-- SB 75-77: When working memory is overloaded, the rate of processing new information declines dramatically.
-    - Cites Hamilton and others 1977
-- SB 77: Automaticity, or automated response, occurs when schemas are highly developed; this bypasses working memory. The price is that experts are no longer able to explain these processes because they are not in working memory.
-    - Cites Chao & Salvendy, 1994; Feldon 2007
-- SB 79-80 : Working memory has both visual and auditory components as well as an executive component. Elderly and disabled people are less able to use both at the same time.
-    - Cites Baddeley & Logie, 1999
-- SB 89-90: Aids, or small notes or reference cards, can help to manage cognitive load.
-- SB 92: Embed instructional aids and reference into the user interface early on.
-- SB 94: To manage cognitive load, minimize the content. Write concisely. Omit details.
-    - Cites Mayer, Bove, Bryman, Mars, and Tapangco (1996); Clark and Mayer, 2008; Mayer and Jackson (2005)
-- SB 95-96: To reduce cognitive load, remove sound effects and all background music.
-    - Cites Moreno & Mayer, 2000; Gibbons, 2007; Kenz and Hugge (2002); Gilroy (2001)
-- SB 97: To reduce cognitive load, remove seductive details and tangential stories.
-    - Cites Mayer (2005)
-- SB 97-98: To reduce cognitive load, do not duplicate content between modes (audio and visual). Either have text or narration, not both.
-    - Cites Clark & Mayer, 2008
-- SB 100-101: To reduce cognitive load, start the lesson by teaching concepts first,  then start doing practice exercises.
-    - Cites Mayer, Mathias, and Wetzell (2002)
-- SB 101-102: To reduce cognitive load, segment lessons into short chunks; and let learners be in control of the pace of the segments.
-    - Cites Mayer and Chandler (2001)
-- SB 117: To support learner attention, find the right balance of demands. Too much can be paralyzing, too little and there's no effort.
-- SB 118: Asking frequent questions can sustain learner attention and focus.
-- SB 121-124: Cueing, or signaling, can help to focus learner attention on critical aspects. Examples are arrows, bolding text, emphasizing spoken words...
-    - Cites de Koning et al 2007, Mautone and Mayer 2001, Brophy and Good 1986; Rickards, Fajen, Sullivan, & Gillespie, 1997
-- SB 128-129: Include the learning objectives to help learners focus their attention. Reiterate the learning objectives in information, practice, and assignments.
-    - Cites Rothkopf & Billington, 1979; Cavalier & Klein, 1998
-- SB 124-128: Insert questions into information, presentation, or instruction. This helps to focus learner attention.
-    - Cites Van den Broek, Risden, Tzeng, Trabasso, and Brasche 2001; McCrudden and colleagues 2005
-- SB 141: "Be sure there is a knowledge base in working memory for integrating new content by: (1) activating appropriate prior knowledge, (2) compensating for missing prior knowledge, and (3) mini- mizing the activation of irrelevant prior knowledge."
-- SB 153-155: An "expository advance organize" outlines relevant prior knowledge at the beginning of a lesson.
-    - Cites Mayer, Mathias, and Wetzell 2002; Clark and Mayer 2007; Shapiro 2005
-- SH 178-180: Course content can impact the learning environment. If only the majority view is shown, or the majority view dominates, this can adversely impact outcomes.
-    - Cites Marchesani and Adams (1992); Seymour and Hewitt (1997); Astin 1993
-- SE 184-188: A formal tone does not indicate the seriousness of the subject. Learners are more effective when they feel they are in a conversation with a partner. Social presence engages deeper cognitive processes.
-    - Cites Beck, McKeown, Sandora, Kucan, & Worthy, 1996; Mayer, 2005d; Moreno and Mayer 2000b, Moreno and Mayer 2004; Mayer, Fennell, Farmer, & Campbell 2004; Kartel 2010
-- SB 366: Avoid creating emotional interest; instead focus on building situational interest. Use simple, minimal content; use vivid language and examples; and make things human and personal.
-    - Cites Sadoski, Goetz, & Fritz, 1993; Strun and White 2000; Moreno and Mayer (2000b); Clark and Mayer (2008)
-- SB 218: Wait at least three seconds after asking a question before going for the answer to promote building mental models.
-    - Cites Tobin 1987.
-- SB 150-153: A pre-lesson case analysis ask learners to read about a cases before presenting new information. This can help to activate prior knowledge. Using multiple cases can show different perspectives.
-    - Cites Bransford, Barron, Pea, Meltzoff, Kuhl, Bell, Stevens, Schwartz, Vye, Reeves, Roschelle, & Sabelli, 2006; Schwartz & Bransford, 1998
-- SH 174-176: Stereotypes can be very damaging to the learning environment.
-    - Cites Steele & Aronson, 1995; Gonzales, Blanton, & Williams, 2002; Shih et al., 1999; Inzlicht & Ben-Zeev, 2000; Levy, 1996; Croizet & Claire, 1998; Major et al., 1998
-- SB 183-184: Learning agents should engage the learner in "deep-level questions and answers". In fact, emulating a dialog can be as effective, if not more so, than actual interaction.
-    - Cites Gholson and Craig 2006; Craig, Sullings, Witherspoon, and Gholson 2006
-- SE 188-189: People learner better from speakers without accents.
-    - Cites Mayer, Sobko, & Mautone, 2003
-- SE 151-154: Keep to the learning objectives; do not add material that does not support learning objectives.
-    - Cites Mayer and Moreno 2003; Garner, Gillingham, & White, 1989; Bishop, Amankwaita, and Cates (2008); Mayer & Johnson, 2010; Svetcov, 2000; Dewey 1913; Moreno and Mayer 2000a; Knez and Hygge 2002; Ransdell and Gilroy 2001; Mayer, 1993; Mayer, Sims, & Tajika, 1995; Dewey, 1913; Harp and Mayer 1998; Harp and Mayer 1998; Mayer, Heiser, and Lonn 2001; Sanchez and Wiley 2006; Butcher 2006; Scheiter, Gerjets, Huk, Imhof, and Kammerer 2009; Mayer, Hegarty, Mayer, and Campbell 2005
-- SE 166-172: Do not add words to the lesson, either visually or graphically, that do not support learning objectives. An example is motivational stories.
-    - Cites Mayer, Heiser, and Lonn 2001; Lehman, Schraw, McCrudden, and Hartley 2007; Mayer, Griffith, Jurkowitz, and Rothman, 2008; Mayer, Bove, Bryman, Mars, & Tapangco, 1996; Mayer, 2001a; Mayer, Deleeuw, and Ayres 2007; Mayer and Jackson 2005
-- SB 326: Include how to study the content in the learning object; and include forced monitoring of progress in the course.
-- SE 159-164: Do not add graphics that do not support the learning objectives. They can distract, disrupt, and seduce the learner and add cognitive load.
-    - Cites Mayer, 1993; Mayer, Sims, & Tajika, 1995; Dewey, 1913; Harp and Mayer 1998; Harp and Mayer 1998; Mayer, Heiser, and Lonn 2001; Sanchez and Wiley 2006
-- SE 141-144: Some situations call for on screen text even when there is audio.
-    - a) If there is nothing visual to display.
-    - b) If the pacing is very slow
-    - c) Non-native speakers
-    - d) Learning disabilities
-    - e) New keywords
-    - f) Signaling the learner's attention
-    - Cites Mayer, 2005b, 2009
-- SH 99: The "expert blind spot" is when experts are "blind" to what learners fully need to know. Often seemingly simple skills are the combination of other skills.
-    - Cites Nickerson, 1999; Hinds, 1999; Nathan & Koedinger, 2000; Nathan & Petrosino, 2003
-- SE 196: Learners do not need a choice of learning agents.
-    - Cites Moreno and Flowerday 2006
-- SH 98: Experts organize information "into large, conceptual chucks" with aids with applying the knowledge flexibly; experts more quickly recognize patterns; experts are more likely to be able to traverse contexts
-    - Cites Chase & Simon, 1973b; Chase & Ericsson, 1982; Koedinger & Anderson, 1990; DeGroot, 1965; Anderson, 1992; Chase & Simon, 1973a; Koedinger & Anderson, 1990; Blessing & Anderson, 1996; Smith & Chamberlin, 1992; Lansdown, 2002; Beilock, Wierenga, & Carr, 2002; Chi, Feltovich, & Glaser, 1981; Larkin et al., 1980; Boster & Johnson, 1989
-- SH 100: Experts must be able to decompose their knowledge and complex tasks so learners can practice the individual component skills. Computer-based programs that strengthen weak component skills have been shown to greatly improve their performance.
-    - Cites Koedinger and Anderson 1990; Koedinger & Anderson, 1993; Lovett 2001; Anderson et al., 1995; Singley, 1995; Ritter et al., 2007; Anderson, Conrad, & Corbett, 1989
-- SH 113: Get help from an intermediate level learner, or someone outside your own discipline, to help decompose your expert knowledge.
-- SB 371: Add situational interest to support motivation.
-    - Cites Means, Jonassen, and Dwyer (1997); Hidi and Renninger (2006); Means, Jonassen, and Dwyer,1997
-- SB 370: To support motivation, present new ideas in familiar terms.
-    - Cites Stepich & Newby, 1988
-- SE 329: Use on screen navigational elements such as headers. Use links sparingly.
-    - Cites Lorch, Lorch, Ritchey, McGovern, and Coleman (2001); Mayer (2005b); Neiderhauser, Reynolds, Salmen, and Skolmoski (2000); Shapiro (2008)
-
-
-
-#### Information: Analogies and examples
-
-- SB 102-104: To reduce cognitive load, replace some practice exercises early on with worked examples.
-    - Cites Sweller and Cooper (1985)
-- SB 117: Use competency demonstrations to keep learners focused and staying attention.
-- SB 329-330: Include worked examples of metacognitive practice. Talk your thought process aloud as you work through a problem.
-    - Cites Schoenfeld (1987); Lin, Hmelo, Kinzer, & Secules, 1999; Bielaczyc, Pirolli, and Brown (1995)
-- SE 238-239: Teach major concepts before going through a worked example.
-    - Cites Hilbert, Renkl, Kessler, and Reiss 2008; Renkl, Hilbert, and Schworm 2009
-- SE 173: "Signaling includes using headings, bold, italics, underlining, capital letters, larger font, color, white space, arrows, and related techniques to draw the learner’s attention to specific parts of the display or page."
-    - Cites de Koning, Tabbers, Rikers, & Paas, 2010; Harp & Mayer, 1997; Mautone & Mayer, 2001; Mautone & Mayer, 2001; Mayer, 2005b; Mayer & Moreno, 2003
-- SE 235-238: Present worked examples as simple graphics, integrated text, and with audio narration.
-    - Cites Moreno and Valdez 2007; Moreno and Ortegano-Layne 2008; Leahy, Chandler, and Sweller 2003
-- SB 269-273: To promote far transfer, show examples first, then ask the learner to derive the content, rather than presenting information
-    - Cites Clark and Kwinn, 2007; Mayer 2002
-- SE 223-229: Worked examples are preferred by learners, and can reduce the time it takes to understand a concept. Worked examples are useful both for procedural and strategic tasks.
-    - Cites  LeFevre and Dixon 1986; Atkinson, Renkl, and Merrill, 2003; Sweller & Cooper, 1985; Rourke & Sweller, 2009; Schworm & Renkl, 2007; van Gog, Paas, & van Merrienboer, 2008; Hilbert, Renkl, Kessler, & Reiss, 2008; Moreno & Ortegano-Layne, 2008; Moreno & Valdez, 2007
-- SE 227: An entire psychological model of learning is based on imitating others. Worked examples draw on this model.
-    - Cites Sweller 2004
-- SE 229-231: Smoothly transition from worked examples to problems. Ask learner more questions during the examples as time goes on. This is more applicable to novice learners
-    - Cites Clark, Nguyen, and Sweller, 2006; Atkinson, Renkl, and Merrill, 2003; Kalyuga, 2007
-- SE 231-234, 242-243: Ask learners to explain the steps during worked examples, and ensure learners know they will be asked to replicate.
-    - Cites Chi and others 1989; Atkinson, Renkl, and Merrill, 2003; Chi, Roy, and Hausmann 2008; Craig, Chi, & VanLehn, 2009; Schworm and Renkl 2007; Quilici and Mayer, 1996
-- SE 234-235: Explain the steps of the worked example, including why and how, when:
-    - a) Conceptual understanding is the goal
-    - b) There are no self-explanation questions
-    - c) Math
-    - Cites Renkl, Hilbert, & Schworm, 2009; Renkl 2011
-- SE 238: Break the worked example into small segments with learner control.
-    - Cites Atkinson and Derry 2000
-- SE 240-242; 243-245: Show worked examples in a variety of contexts to support far transfer. Ask learners to compare varied contexts.
-    - Cites Duncker, 1945; Gick & Holyoak, 1980; Quilici and Mayer 1996; Gentner, Loewenstein, and Thompson 2003
-- SE 355-360: To help learners develop metacognitive skills, explicitly present thinking. Focus learners on expert thinking models.
-    - Cites Schoenfeld, 1987; Moreno (2009); Van Gog, Sluijsmans, Joosten-ten Brinke, and Prins (2010)
-- SB 187-189: Use analogies to promote building mental models. Analogies must draw on existing prior knowledge and draw from unrelated domains.
-    - Cites Stepich & Newby, 1988; Newby, Ertmer, & Stepich, 1995
-- SB 297-298: Sequencing tasks from simple to complex; provide process worksheets and steps; use worked examples; use small group learning
-    - Cites Hummel, Paas, and Koper (2006)
-- SE 302: Worked examples of argument discussion improve performance learning outcomes.
-    - Cites Schworm and Renkl (2007); Yeh and She (2010)
-- SH 147: Show examples of how much practice is required and what that practice looks like.
-- SB 185-187: Present examples to help build mental models.
-    - Cites Anderson, Farrell, & Sauers, 1984; Lefevre & Dixon, 1986; Chi, 2000; Chi, DeLeeuw, Chiu, & LaVancher, 1994; Renkl, Stark, Gruber, & Mandl, 1998; Stark, Mandl, Gruber, & Renkl, 2002
-- SB 265-268: To promote far transfer, use compare and contrast of examples.
-    - Cites Gentner, Loewenstein, and Thompson 2003
-- SH 183: Demonstrate inclusive "language, behavior, and attitudes." Use diverse examples.
-
-
-
-
-
-#### Information: Formats
-
-- SB 35-40: Graphics can greatly improve learning, 1) especially for novice learners, and 2) when the graphic directly supports the learning objective.
-    - Cites Clark and Mayer, 2008; Mayer and Gallini, 1990
-- SE 67: Include both words and graphics.
-    - Cites Halpern, Graesser, & Hackel, 2007; Pashler, Bain, Bottage, Graesser, Koedinger, McDaniel, & Metcalfe, 2007
-- SE 71-74: Use graphics that support learning. Clark describes six types of graphics in learning environments: 1) decorative, 2) representational, 3) relational, 4) organizational, 5) transformational, and 6) interpretive. She recommends limiting decorative and representational graphics, and instead using relational, organizational, transformational, and interpretive graphics.
-- SE 74-77: There are five types of graphics contents: a) fact, b) concept, c) process, d) procedure, and e) principle.
-- SE 79-82: Graphics with narration usually outperforms narration alone. States this is perhaps the most significant principle of e-learning.
-    - Cites Mayer, 1989b; Mayer & Anderson, 1991, 1992; Mayer, Bove, Bryman, Mars, & Tapangco, 1996; Mayer & Gallini, 1990; Moreno & Mayer, 1999b, 2002b; Halpern, Graesser, and Hakel 2007; Institute of Education Sciences 2007; McCrudden, Schraw, & Lehman, 2009; McCrudden, Schraw, Lehman, & Poliquin, 2007; Moreno & Ortegano-Layne, 2008
-- SE 81: Simple, line-based drawings tend to produce better learning outcomes than complex or details graphics. The details can increase cognitive load.
-- SE 83: Graphics with narration words better for novices, more familiar learners don't need graphics quite as much.
-    - Cites Mayer and Gallini (1990); Ollerenshaw, Aidman, and Kidd (1997); Kalyuga, Chandler, & Sweller, 1998, 2000; Mayer & Gallini, 1990; Ollerenshaw, Aidman, & Kidd, 1997; Kalyuga, 2005; Kalyuga, Ayres, Chandler, & Sweller 2003
-- SE 84-85: A series of static frames is more effective in most cases than true animations. Animations require more cognitive load to process, and take away learner control. Static frames provide learner control of pacing, and have lower cognitive load. There are exceptions.
-    - Cites Betrancourt, 2005; Hegarty, Kriz, & Cate, 2003; Mayer, Hegarty, Mayer, & Campbell, 2005; Tversky, Morrison, & Betrancourt, 2002
-- SE 86: While most content is better presented as a series of static frames, motor skills (hands-on) are often better trained by animations.
-    - Cites ChanLin, 1998; Wong, Marcus, Ayres, Smith, Cooper, Paas, & Sweller, 2009; Ayres, Marcus, Chan, & Qian, 2009
-- SE 93-95: Embed words next to relevant parts of the graphics. Avoid separating text and graphics both between screens and within screens. When necessary, tooltips and hovers are preferable to separated graphics. Do not use legends.
-    - Cites (on 106) Mayer, 1989b; Mayer, Steinhoff, Bower, & Mars, 1995; Moreno & Mayer, 1999a; (on 107) Chandler & Sweller, 1991; Paas & Van Merrienboer, 1994; Sweller & Chandler, 1994; Sweller, Chandler, Tierney, & Cooper, 1990; Pociask & Morrison, 2008; Florax & Ploetzner, 2010; Erhel and Jamet (2006); Ginns (2006); (on 108) Hegarty, Carpenter, & Just, 1996; Schmidt-Weigand, Kohnert, & Glowalla, 2010
-- SE 96: Avoid separating text and graphics on screens with scrollbars. Try to let the user see both at the same time by embedding text, or use side-by-side text and images. This applies more to novices.
-    - Cites (on 108) Holsanova, Holmberg, & Holmqvist, 2009; Mayer, Steinhoff, Bower, & Mars, 1995
-- SE 99: Avoid using external links, prefer embedding external content or having external content come up in a small window that can be moved around.
-- SE 99-100: Don't put caption text below images. Embed text or put it to the side.
-- SE 101: Avoid animations while the learner is reading. Allow the learner to play the animation on command.
-- SE 102: Keep the narration and graphics that correspond with the narration in sync and on screen/in audio at the same time.
-    - Cites (on 109) Mayer & Anderson, 1991, 1992; Mayer, Moreno, Boire, & Vagge, 1999; Mayer & Sims, 1994; Baggett 1984; Baggett and Ehrenfeucht 1983; Ginns 2006
-- SE 109: Keeping the audio and images in sync is broken when the presentation is long and students can't control the pacing.
-    - Cites Mayer, Moreno, Boire, & Vagge, 1999; Micas & Berry, 2000
-- SE Ch6 : Narrate text (audio only) rather than presenting text on screen whenever possible. Learners have two channels, auditory and visual, to receive information, and two methods of processing, verbal and spatial. Narration with simple graphics and symbols utilizes both channels and methods efficiently. This applies more to novice learners.
-    - Cites Craig, Gholson, & Driscoll, 2002; Mayer, Dow, & Mayer, 2003; Mayer & Moreno, 1998; Moreno & Mayer, 1999a; Moreno, Mayer, Spires, & Lester, 2001; Moreno & Mayer 2002b; O’Neil, Mayer, Herl, Niemi, Olin, & Thurman, 2000; Harskamp, Mayer, & Suhre, 2007; Schmidt-Weigand, Kohnert, & Glowalla, 2010a, 2010b; Seufert, Schutze, & Brunken, 2009; Ginns 2005
-- SB 98-99: To reduce cognitive load, minimize the use of animations. A series of static frames where the user has control of pacing is often produces better outcomes.
-    - Cites Mayer, Hegarty, Mayer, and Campbell (2005); Schar & Zimmermann, 2007
-- SB 104-105: To reduce cognitive load, represent spatial content with graphics rather than text.
-    - Cites Marcus, Cooper, and Sweller (1996)
-- SB 105-106: To improve cognitive performance, describe visuals with audio narration.
-    - Cites Mayer (2005), Ginns (2005), Harskamp, Mayer, & Suhre, 2007
-- SB 131-134: Integrating text and graphics can help reduce distractions.
-    - Cites Mayer 2005, Tindall-Ford, Chandler, and Sweller 1997; Clark and Mayer 2008
-- SE 137: Learning styles have no evidence to support altering instructional formats despite their popularity.
-    - Cites Pashler, McDaniel, Rohrer, and Bjork (2008)
-- SE 133-141, 144-146: Either have text on screen, or narrate the graphics on screen. "Do not add on-screen text to narrated graphics." Learners will use their visual processing when it isn't needed and it will increase cognitive load.
-    - Cites Mayer 2001a, Mayer 2005b; Craig, Gholson, & Driscoll, 2002; Mayer, Heiser, & Lonn, 2001; Moreno & Mayer, 2002a; Kalyuga, Chandler, and Sweller 1999, 2000; Kalyuga, Chandler, and Sweller 2004; Jamet and Le Bohec 2007; Moreno and Mayer 2002b; Mayer and Johnson 2008
-- SE 164-166: Prefer simple graphics, such as basic line drawings, to detailed or complex graphics.
-    - Cites Butcher 2006; Scheiter, Gerjets, Huk, Imhof, and Kammerer 2009;  Mayer, Hegarty, Mayer, and Campbell 2005
-- SB 168-173: Using simple, relevant, annotated graphics can help to support the building of mental models (schemas).
-    - Cites Clark and Mayer 2008; Mayer 2001; Butcher 2006; Brunye et al 2006; Brewer, Harvey, and Semmler 2004
-- SB 173-177: There are several types of graphics: a) decorative, b) representative, c) organizational, d) transformational, and e) interpretive. Visuals that explain relationships, organizationals, changes, and interpretation help build mental models implicitly. This is caused by dual encoding, or providing two memory sources in different channels.
-    - Cites Clark and Lyons 2004; Mayer, Sims, & Tajika, 1995; Woodward, 1993; Paivio 1986; Butcher 2006
-- SB 219-220: Use graphics to promote building mental models.
-    - Cites Natter and Berry 2005; Stern, Aprea, and Ebner 2003; Cosmides and Tooby 1996; Stull and Mayer 2007
-
-
-
-
-#### Information: Neutral point of view
-
-
-
-
-#### Practice
-
-- SE 99: Keep the directions and the exercise together. Do not separate them into two different screens.
-- SB 89-90: Aids, or small notes or reference cards, can help to manage cognitive load.
-- SB 90-91: When a reference is necessary to complete a task, train using the reference to help reduce cognitive load.
-- SB 92: Embed instructional aids and reference into the user interface early on.
-- SB 93: The best way to build automaticity is by drill and practice.
-- SB 94: To manage cognitive load, minimize the content. Write concisely. Omit details.
-    - Cites Mayer, Bove, Bryman, Mars, and Tapangco (1996); Clark and Mayer, 2008; Mayer and Jackson (2005)
-- SB 100-101: To reduce cognitive load, start the lesson by teaching concepts first,  then start doing practice exercises.
-    - Cites Mayer, Mathias, and Wetzell (2002)
-- SB 117: To support learner attention, find the right balance of demands. Too much can be paralyzing, too little and there's no effort.
-- SB 118: Asking frequent questions can sustain learner attention and focus.
-- SB 121-124: Cueing, or signaling, can help to focus learner attention on critical aspects. Examples are arrows, bolding text, emphasizing spoken words...
-    - Cites de Koning et al 2007, Mautone and Mayer 2001, Brophy and Good 1986; Rickards, Fajen, Sullivan, & Gillespie, 1997
-- SB 128-129: Include the learning objectives to help learners focus their attention. Reiterate the learning objectives in information, practice, and assignments.
-    - Cites Rothkopf & Billington, 1979; Cavalier & Klein, 1998
-- SE 184-188: A formal tone does not indicate the seriousness of the subject. Learners are more effective when they feel they are in a conversation with a partner. Social presence engages deeper cognitive processes.
-    - Cites Beck, McKeown, Sandora, Kucan, & Worthy, 1996; Mayer, 2005d; Moreno and Mayer 2000b, Moreno and Mayer 2004; Mayer, Fennell, Farmer, & Campbell 2004; Kartel 2010
-- SE 256: There are five major elements to deliberate practice:
-    - a) Effort
-    - b) Intrinsic motivation
-    - c) Focus on areas of weakness
-    - d) Explanatory feedback
-    - e) Repetition
-    - Cites Kellogg & Whiteford, 2009
-- SH 111: Focusing learner attention during study and application questions and projects can also help promote far-transfer.
-    - Cites Gick & Holyoak, 1980; Perfetto et al., 1983; Klahr & Carver, 1988; Bassok, 1990
-- SB 218: Wait at least three seconds after asking a question before going for the answer to promote building mental models.
-    - Cites Tobin 1987.
-- SB 199-198: Activity isn't necessarily always more effective than didactic learning.
-    - Cites Haidet, Morgan, O’Malley, Moran, and Richards, 2004
-- SB 209-211: While performance increases with practice, the returns of practice diminish over time. Deliberate practice helps to overcome the diminishing return.
-    - Cites Crossman, 1959; Keehner, Lippa, Montello, Tendick, & Hegary, 2006; Rosenbaum, Carlson, & Gilmore, 2001; Ericsson, 1990; Schnackenberg, Sullivan, Leader, and Jones, 1998
-- SB 222: Ask learners about specific steps of a process, and which concepts apply to that step.
-    - Cites Atkinson, Renkl, and Merrill, 2003
-- SE 151-154: Keep to the learning objectives; do not add material that does not support learning objectives.
-    - Cites Mayer and Moreno 2003; Garner, Gillingham, & White, 1989; Bishop, Amankwaita, and Cates (2008); Mayer & Johnson, 2010; Svetcov, 2000; Dewey 1913; Moreno and Mayer 2000a; Knez and Hygge 2002; Ransdell and Gilroy 2001; Mayer, 1993; Mayer, Sims, & Tajika, 1995; Dewey, 1913; Harp and Mayer 1998; Harp and Mayer 1998; Mayer, Heiser, and Lonn 2001; Sanchez and Wiley 2006; Butcher 2006; Scheiter, Gerjets, Huk, Imhof, and Kammerer 2009; Mayer, Hegarty, Mayer, and Campbell 2005
-- SE 269-271: Mix up practice questions, do not block practice. It will lead to lower immediate performance, but higher long term performance.
-- SE 272: Keep practice questions in text for reference. Do not narrate practice questions, answers, responses, or feedback.
-- SE 173: "Signaling includes using headings, bold, italics, underlining, capital letters, larger font, color, white space, arrows, and related techniques to draw the learner’s attention to specific parts of the display or page."
-    - Cites de Koning, Tabbers, Rikers, & Paas, 2010; Harp & Mayer, 1997; Mautone & Mayer, 2001; Mautone & Mayer, 2001; Mayer, 2005b; Mayer & Moreno, 2003
-- SE 166-172: Do not add words to the lesson, either visually or graphically, that do not support learning objectives. An example is motivational stories.
-    - Cites Mayer, Heiser, and Lonn 2001; Lehman, Schraw, McCrudden, and Hartley 2007; Mayer, Griffith, Jurkowitz, and Rothman, 2008; Mayer, Bove, Bryman, Mars, & Tapangco, 1996; Mayer, 2001a; Mayer, Deleeuw, and Ayres 2007; Mayer and Jackson 2005
-- SB 326: Include how to study the content in the learning object; and include forced monitoring of progress in the course.
-- SB 364: To support mastery-based goals, measure learners against the learning objectives rather than each other.
-- SE 159-164: Do not add graphics that do not support the learning objectives. They can distract, disrupt, and seduce the learner and add cognitive load.
-    - Cites Mayer, 1993; Mayer, Sims, & Tajika, 1995; Dewey, 1913; Harp and Mayer 1998; Harp and Mayer 1998; Mayer, Heiser, and Lonn 2001; Sanchez and Wiley 2006
-- SE 257-262: Ensure there is enough practice with the learning object to acheive the objective.
-    - Cites Moreno and Mayer 2005, 2007
-- SE 254-256: Avoid regurgitative practice questions. The amount of practice has a strong correspondence with performance; deliberate practice has an even more profound impact.
-    - Cites Sloboda, Davidson, Howe, and Moore 1996; Tuffiash, Roring, & Ericsson, 2007; Ericsson 2006
-- SB 332-333: To support metacognitive developer, teach learners deliberate practice.
-    - Cites Ericsson, 2006; Zimmerman (2006)
-- SB 202-203: Deliberate practice, focusing on areas of weakness strategically, is much more effective than route practice.
-    - Cites Ericsson 2006; Simon & Gilmartin, 1973
-- SB 205-209: Maintence rehearsal simply maintains the current memory; elaborate rehearsal practices integrating new information with prior knowledge. Assign elaborate rehearsal to support longer term retention.
-    - Cites Taylor & Chi, 2006
-- SH 206: Give learners early assessments so they are more effectively able to evaluate their own strengths and weaknesses.
-- SE 317: Adding questions can help learners to better self-assess their own knowledge.
-    - Cites Walczyk and Hall (1989)
-- SE 341, 343: Trying to teach general thinking skills only has a mild effect.
-    - Cites Scott, Leritz, & Mumford, 2004; Mayer (2008), Ritchhart and Perkins (2005), and Scott, Leritz, and Mumford (2004)
-- SE 329: Use on screen navigational elements such as headers. Use links sparingly.
-    - Cites Lorch, Lorch, Ritchey, McGovern, and Coleman (2001); Mayer (2005b); Neiderhauser, Reynolds, Salmen, and Skolmoski (2000); Shapiro (2008)
-- SE 262-263: Practice should mirror the context to which it is applied.
-- SE 272-273: Keep practice question content grouped logically and conveniently on the page.
-    - Cites Rey (2011)
-- SH 105: Scaffolding, or letting learners focus on one task at a time before integrating skills, is highly effective. Worked examples are an example of scaffolding.
-    - Cites Clarke, Ayres, and Sweller 2005, Sweller & Cooper, 1985; Cooper & Sweller, 1987; Paas & van Merrienboer, 1994
-- SH 115-116: Scaffolding, or isolated practice, can help learners be more ready to transfer knowledge to other contexts.
-- SH 132: Instructional scaffolding helps learners to target skills at the right challenge level. Scaffolding adds structure and support to the challenge, and slowly removes the support over time.
-    - Cites Palincsar and Brown 1984
-- SH 132-133: Scaffolds can be simple textual or diagram prompts; they do not necessarily need to be from a person directly.
-    - Cites Bereiter & Scardamalia, 1987
-- SH 133: Scaffolding supports learner motiviation.
-    - Cites Csikszentmihalyi, 1991
-- SH 146-147: Add scaffolding to practice and application to support the appropriate level of challenge.
-- SB 257-258: Use learning aids, such as scaffolding or training wheels, to promote transfer without causing cognitive overload. Also try drilling on specific parts of the procedure before integrating them together.
-    - Cites Carroll 1992
-- SH 215: Scaffold learners in their metacognitive processes by starting with a ton of aids, and gradually weaning them off.
-
-
-
-
-#### Practice Formats
-
-- SB 35-40: Graphics can greatly improve learning, 1) especially for novice learners, and 2) when the graphic directly supports the learning objective.
-    - Cites Clark and Mayer, 2008; Mayer and Gallini, 1990
-- SE 67: Include both words and graphics.
-    - Cites Halpern, Graesser, & Hackel, 2007; Pashler, Bain, Bottage, Graesser, Koedinger, McDaniel, & Metcalfe, 2007
-- SE 71-74: Use graphics that support learning. Clark describes six types of graphics in learning environments: 1) decorative, 2) representational, 3) relational, 4) organizational, 5) transformational, and 6) interpretive. She recommends limiting decorative and representational graphics, and instead using relational, organizational, transformational, and interpretive graphics.
-- SE 74-77: There are five types of graphics contents: a) fact, b) concept, c) process, d) procedure, and e) principle.
-- SE 78: Graphics can serve as lesson interfaces, such as in simulation environments. (Think Myst)
-- SE 81: Simple, line-based drawings tend to produce better learning outcomes than complex or details graphics. The details can increase cognitive load.
-- SE 83: Graphics with narration words better for novices, more familiar learners don't need graphics quite as much.
-    - Cites Mayer and Gallini (1990); Ollerenshaw, Aidman, and Kidd (1997); Kalyuga, Chandler, & Sweller, 1998, 2000; Mayer & Gallini, 1990; Ollerenshaw, Aidman, & Kidd, 1997; Kalyuga, 2005; Kalyuga, Ayres, Chandler, & Sweller 2003
-- SE 84-85: A series of static frames is more effective in most cases than true animations. Animations require more cognitive load to process, and take away learner control. Static frames provide learner control of pacing, and have lower cognitive load. There are exceptions.
-    - Cites Betrancourt, 2005; Hegarty, Kriz, & Cate, 2003; Mayer, Hegarty, Mayer, & Campbell, 2005; Tversky, Morrison, & Betrancourt, 2002
-- SE 86: While most content is better presented as a series of static frames, motor skills (hands-on) are often better trained by animations.
-    - Cites ChanLin, 1998; Wong, Marcus, Ayres, Smith, Cooper, Paas, & Sweller, 2009; Ayres, Marcus, Chan, & Qian, 2009
-- SE 93-95: Embed words next to relevant parts of the graphics. Avoid separating text and graphics both between screens and within screens. When necessary, tooltips and hovers are preferable to separated graphics. Do not use legends.
-    - Cites (on 106) Mayer, 1989b; Mayer, Steinhoff, Bower, & Mars, 1995; Moreno & Mayer, 1999a; (on 107) Chandler & Sweller, 1991; Paas & Van Merrienboer, 1994; Sweller & Chandler, 1994; Sweller, Chandler, Tierney, & Cooper, 1990; Pociask & Morrison, 2008; Florax & Ploetzner, 2010; Erhel and Jamet (2006); Ginns (2006); (on 108) Hegarty, Carpenter, & Just, 1996; Schmidt-Weigand, Kohnert, & Glowalla, 2010
-- SE 96: Avoid separating text and graphics on screens with scrollbars. Try to let the user see both at the same time by embedding text, or use side-by-side text and images. This applies more to novices.
-    - Cites (on 108) Holsanova, Holmberg, & Holmqvist, 2009; Mayer, Steinhoff, Bower, & Mars, 1995
-- SE 99: Avoid using external links, prefer embedding external content or having external content come up in a small window that can be moved around.
-- SE 99-100: Don't put caption text below images. Embed text or put it to the side.
-- SE 101: Avoid animations while the learner is reading. Allow the learner to play the animation on command.
-- SE 102: Keep the narration and graphics that correspond with the narration in sync and on screen/in audio at the same time.
-    - Cites (on 109) Mayer & Anderson, 1991, 1992; Mayer, Moreno, Boire, & Vagge, 1999; Mayer & Sims, 1994; Baggett 1984; Baggett and Ehrenfeucht 1983; Ginns 2006
-- SE 109: Keeping the audio and images in sync is broken when the presentation is long and students can't control the pacing.
-    - Cites Mayer, Moreno, Boire, & Vagge, 1999; Micas & Berry, 2000
-- SE 120-121: Do not narrate exercise instructions. Present them as text so the learner can reference them.
-- SB 97: To reduce cognitive load, remove seductive details and tangential stories.
-    - Cites Mayer (2005)
-- SB 97-98: To reduce cognitive load, do not duplicate content between modes (audio and visual). Either have text or narration, not both.
-    - Cites Clark & Mayer, 2008
-- SB 104-105: To reduce cognitive load, represent spatial content with graphics rather than text.
-    - Cites Marcus, Cooper, and Sweller (1996)
-- SB 105-106: To improve cognitive performance, describe visuals with audio narration.
-    - Cites Mayer (2005), Ginns (2005), Harskamp, Mayer, & Suhre, 2007
-- SB 131-134: Integrating text and graphics can help reduce distractions.
-    - Cites Mayer 2005, Tindall-Ford, Chandler, and Sweller 1997; Clark and Mayer 2008
-- SE 273: Remove content from practice questions that does not directly support the learning objective; such as complex grpahics, background music, sound effects, and detailed descriptions.
-    - Cites Knez & Hugge, 2002; Plant, Ericsson, Hill, & Asberg, 2005
-- SH 127-128: Deliberate practice is far more effective than general practice. Deliberate practice focuses on area of weakness while receiving observation and feedback. Deliberate practice is the defining difference between experts.
-    - Cites Ericsson, Krampe, & Tescher-Romer, 2003; Ericsson & Lehmann, 1996; Ericsson & Charness, 1994
-
-
-
-
-#### Practice Feedback
-
-- SE 97-98: Keep feedback together with both the question and the responses. Explain the correct answer rather than simply stating which answer is correct.
-- SH 128: Targeted feedback helps learners to focus and greatly improves learning outcomes.
-    - Cites Rothkopf and Billington 1979
-- SH 128-129: Experts often do not make their feedback clear enough to learners, which interferes with deliberate practice. Tying the feedback to the learning objective can clarify the goal.
-- SE 263-265: Provide explanatory feedback during practice.
-    - Cites Hattie (2009); Kluger & DeNisi, 1996; Shute, 2008; Moreno (2004); Moreno and Mayer (2005)
-- SE 267: Do not provide feedback that compares learners with other learners.
-- SE 267: Add feedback that demonstrates progress over time.
-- SE 267: The feedback should be on the same view as the question, the answers, and the response.
-- SE 267: Include an explanation of the correct answer in feedback.
-- SB 361-362: To support self-confidence, build guidance and feedback into practice
-    - Cites Moreno 2004
-- SH 126-127: Practice and feedback are an endless loop towards a goal, and both are equally critical to developing skills.
-- SH 130: Target feedback only works when the level of challenge is in the right balance for the learner.
-    - Cites Ericsson, Krampe, & Tesch-Romer, 2003
-- SH 137-138: Targeted and goal-directed feedback provides learners with a map.
-- SH 139-140: Feedback is more effective when it is specific rather than general.
-    - Cites Black & William, 1998; Cardelle & Corno, 1981; Balzer et al., 1989; McKendree, 1990
-- SH 140-141: Too much feedback can impose cognitive overload and hinder learning.
-    - Cites Lamburg, 1980; Shuman, 1979
-- SH 142 The most effective feedback tends to happen immediately; frequency is not as important as timeliness.
-    - Cites Hattie & Timperley, 2007; Traxler & Gernsbacher, 1992; Mathan & Koedinger, 2005
-- SH 145: Making goals explicit can help support deliberate practice via targeted feedback.
-- SH 149: Prioritize feedback to not overwhelm learners.
-- SH 150: Design for frequent feedback opportunities.
-- SH 151: Use peer feedback with very explicit guidelines and criteria.
-- SH 151: Require learners to use their prior feedback and explain how they used it in future work.
-- SB 214-215: Use explanatory feedback to help support building correct mental models.
-    - Cites Moreno 2004
-- SB 215-217: Support intrinsic (question specific) feedback with instructional feedback (why the outcome occurred).
-
-
-
-
-
-#### Practice Sets
-
-- SB 101-102: To reduce cognitive load, segment lessons into short chunks; and let learners be in control of the pace of the segments.
-    - Cites Mayer and Chandler (2001)
-- SE 266: Provide step by step feedback for processes.
-    - Cites Corbalan, Paas, and Cuypers (2010); Shute, 2008
-- SB 222: Ask learners about specific steps of a process, and which concepts apply to that step.
-    - Cites Atkinson, Renkl, and Merrill, 2003
-- SB 221: Ask learners to explain the correct answer to questions.
-    - Cites Moreno and Mayer 2005
-- SB 273-275: Guided discovery is more effective than open discovery, which cause too much cognitive overload. Start with a simple simulation, give explanatory feedback, optimize the pacing, and keep the interface simple.
-    - Cites Mayer, 2004; Clark & Mayer, 2008; Lee, Plass, and Homer, 2006; Moreno (2004); Moreno and Mayer (2005); Van Merrienboer and Kester (2005)
-- SH 151: Require learners to use their prior feedback and explain how they used it in future work.
-- SB 365: To support mastery-based goals, assess both process and outcomes.
-- SE 345-355: A strategy to develop metacognitive skills is whole-task design, where a problem is given, and then broken into tasks to be reintegrated.
-    - Cites Schmidt and Moust, 2000; Lajoie, 2009; Schmidt, Van der Molen, te Winkel, and Wijnen (2009); Albanese (2010); Lim, Reiser, and Olina (2009)
-
-
-
-
-#### Practice Review and Spaced Learning
-
-- SB 101-102: To reduce cognitive load, segment lessons into short chunks; and let learners be in control of the pace of the segments.
-    - Cites Mayer and Chandler (2001)
-- SB 116: To sustain learner attention, manage their fatigue. Alter between types of activities and build in regular breaks.
-- See Taylor and Rohrer (2010)
-- SE 267-269: Distribute practice across the learning object to improve long-term retention.
-    - Cites Ebbinghaus in 1913; Druckman and Bjork (1991); Bahrick, 1987; Seabrook, Brown, and Solity (2005); Rawson and Kintsch (2005); Rohrer and Taylor (2006)
-- SB 213: Spaced practice takes less time and helps promote long term retention, up to years at a time. Spread out practice over time rather than keeping it all together.
-    - Cites National Research Council, 1991; Rohrer and Taylor 2006; Bahrick, 1987
-- SB 142-144: Presenting a relevant problem, and discussing it as a group, effectively activates prior knowledge.
-    - Cites Schmidy and Moust 2000
-- SE 261-262: Overlearning has little performance benefit and little impact on retention.
-    - Cites Rohrer and Taylor 2006
-
-
-
-
-
-#### Application
-
-- SB 89-90: Aids, or small notes or reference cards, can help to manage cognitive load.
-- SB 90-91: When a reference is necessary to complete a task, train using the reference to help reduce cognitive load.
-- SB 92: Embed instructional aids and reference into the user interface early on.
-- SB 94: To manage cognitive load, minimize the content. Write concisely. Omit details.
-    - Cites Mayer, Bove, Bryman, Mars, and Tapangco (1996); Clark and Mayer, 2008; Mayer and Jackson (2005)
-- SB 97: To reduce cognitive load, remove seductive details and tangential stories.
-    - Cites Mayer (2005)
-- SB 97-98: To reduce cognitive load, do not duplicate content between modes (audio and visual). Either have text or narration, not both.
-    - Cites Clark & Mayer, 2008
-- SB 104-105: To reduce cognitive load, represent spatial content with graphics rather than text.
-    - Cites Marcus, Cooper, and Sweller (1996)
-- SB 121-124: Cueing, or signaling, can help to focus learner attention on critical aspects. Examples are arrows, bolding text, emphasizing spoken words...
-    - Cites de Koning et al 2007, Mautone and Mayer 2001, Brophy and Good 1986; Rickards, Fajen, Sullivan, & Gillespie, 1997
-- SB 128-129: Include the learning objectives to help learners focus their attention. Reiterate the learning objectives in information, practice, and assignments.
-    - Cites Rothkopf & Billington, 1979; Cavalier & Klein, 1998
-- SB 131-134: Integrating text and graphics can help reduce distractions.
-    - Cites Mayer 2005, Tindall-Ford, Chandler, and Sweller 1997; Clark and Mayer 2008
-- SH 178-180: Course content can impact the learning environment. If only the majority view is shown, or the majority view dominates, this can adversely impact outcomes.
-    - Cites Marchesani and Adams (1992); Seymour and Hewitt (1997); Astin 1993
-- SE 184-188: A formal tone does not indicate the seriousness of the subject. Learners are more effective when they feel they are in a conversation with a partner. Social presence engages deeper cognitive processes.
-    - Cites Beck, McKeown, Sandora, Kucan, & Worthy, 1996; Mayer, 2005d; Moreno and Mayer 2000b, Moreno and Mayer 2004; Mayer, Fennell, Farmer, & Campbell 2004; Kartel 2010
-- SH 111: Focusing learner attention during study and application questions and projects can also help promote far-transfer.
-    - Cites Gick & Holyoak, 1980; Perfetto et al., 1983; Klahr & Carver, 1988; Bassok, 1990
-- SB 366: Avoid creating emotional interest; instead focus on building situational interest. Use simple, minimal content; use vivid language and examples; and make things human and personal.
-    - Cites Sadoski, Goetz, & Fritz, 1993; Strun and White 2000; Moreno and Mayer (2000b); Clark and Mayer (2008)
-- SB 218: Wait at least three seconds after asking a question before going for the answer to promote building mental models.
-    - Cites Tobin 1987.
-- SB 209: Ask learners to take a position on a topic or controversy to promote building mental models.
-    - Cites Wiley and Voss 1999
-- SE 173: "Signaling includes using headings, bold, italics, underlining, capital letters, larger font, color, white space, arrows, and related techniques to draw the learner’s attention to specific parts of the display or page."
-    - Cites de Koning, Tabbers, Rikers, & Paas, 2010; Harp & Mayer, 1997; Mautone & Mayer, 2001; Mautone & Mayer, 2001; Mayer, 2005b; Mayer & Moreno, 2003
-- SB 364: To support mastery-based goals, measure learners against the learning objectives rather than each other.
-- SE 159-164: Do not add graphics that do not support the learning objectives. They can distract, disrupt, and seduce the learner and add cognitive load.
-    - Cites Mayer, 1993; Mayer, Sims, & Tajika, 1995; Dewey, 1913; Harp and Mayer 1998; Harp and Mayer 1998; Mayer, Heiser, and Lonn 2001; Sanchez and Wiley 2006
-- SH 128-129: Experts often do not make their feedback clear enough to learners, which interferes with deliberate practice. Tying the feedback to the learning objective can clarify the goal.
-- SB 371: Add situational interest to support motivation.
-    - Cites Means, Jonassen, and Dwyer (1997); Hidi and Renninger (2006); Means, Jonassen, and Dwyer,1997
-
-
-
-
-#### Application Individual v group work
-
-- SE 293: Group learning is more suitable when there is no single correct answer.
-    - Cites Jonassen, Lee, Yang, and Laffey (2005); Uribe, Klein, and Sullivan (2003)
-- SB 223-224: In some conditions, learners can learn more effectively in small groups.
-    - Cites Cohen, 1994; Johnson, Johnson, & Smith, 2007; Lou, Abrami, & d’Apollonia, 2001; Qin, Johnson, & Johnson, 1995; Springer, Stanne, & Donovan, 1999
-    - The following requirements apply to effective group learning:
-        - a) Structured task
-        - b) Small groups less than 5
-        - c) Heterogenous groups
-        - d) Require input from each member
-        - e) Outcome is based on the group as well as individual contribution
-- SB 142-144: Presenting a relevant problem, and discussing it as a group, effectively activates prior knowledge.
-    - Cites Schmidy and Moust 2000
-- SE 293-295: The difference between in-person group learning and online group learning is a draw. Virtual produces better projects, face-to-face test scores.
-    - Cites Tutty and Klein (2008)
-- SE 295: Online teams produce better decisions
-    - Cites Campbell and Stasser (2006)
-- SE 296-298: The difference between social tools for group learning makes little difference.
-    - Cites Suthers, Vatrapu, Medina, Joseph, and Dwyer (2008)
-- SE 298-300: Online discussion are more effective with student moderates rather than instructor moderators.
-    - Cites De Wever, Van Winckel, and Valcke (2006)
-- SE 300: Online group learning needs structure. One such structure is structured controversy; where a pro team and con team are formed, and then a synthesis happens at the end.
-    - Cites Johnson and Johnson (1992)
-- SE 281: Cooperative learning under very specific circumstances can improve learning outcomes.
-    - Cites Slavin 2011, Johnson Johnson and Smith 2007, Hattie 2009
-- SE 281: Individual learning more often trumps cooperative learning.
-    - Cites Kirschner, Paas, and Kirschner (2009)
-- SE 281-283: There are three criteria to effective cooperative learning:
-    - a) Every member depends on every other member
-        - Cites Slavin 2011
-    - b) The goals are designed well and suit team learning
-        - Cites Lou, Abrami, and d’Apollonia (2001); Tutty and Klein (2008) and by Krause, Stark, and Mandl (2009)
-    - c) All members forced to make contributions and dialog
-        - Cites Fonseca and Chi (2011)
-- SE 284-287: Computer-supported collaborative learning supports learner collaboration via: blogs, social media, breakout rooms, chats, email, message board, conferencing, and wikis.
-    - Cites Clark and Kwinn, 2007
-- SE 288-289: Computer-supported collaborative learning is difficult to research. There are a few suggestions:
-    - Have an incentive for mutual support
-        - Cites Resta and Laferriere (2007)
-    - Structure the assignment for dialog and deeper processing
-    - Team _creative_ output is substantially better than individual
-        - Lou, Abrami, and D’Apollonia (2001)
-    - Virtual collaboration can result in better outcomes
-    - Make heterogeneous teams
-    - Pairs make sense for most activities, three to five for creative activities
-    - Increase social presence to increase satisfaction
-        - Sitzmann, Brown, Casper, Ely, & Zimmerman, 2008
-- SE 290-291: There are nine factors impacting computer-supported collaborative learning:
-    - Outcome of collaboration (individual v group requirements)
-        - Cites Lou, Abrami, & d’Apollonia (2001); meta-analysis; Jonassen, Lee, Yang, & Laffey (2005)
-    - Group composition (size, prior knowledge)
-        - Cites Lou, Abrami, & d’Apollonia (2001); meta-analysis
-    - Technology
-        - Cites Kirschner, Strijbos, Kreijns, & Beers (2004); Suthers, Vatrapu, Medina, Joseph, & Dwyer (2008); McGill, Nicol, Littlejohn, Gierson, Juster, & Ion (2005); Jonassen, Lee, Yang, & Laffey (2005)
-    - Task assignment based on transfer level
-        - Cites Jonassen, Lee, Yang, & Laffey (2005); Kirschner, Strijbos, Kreijns, & Beers (2004); Uribe, Klein, & Sullivan (2003); Yetter, Gutkin, Saunders, Galloway, Sobansky, & Song (2006)
-    - Group roles, processes and instructions
-        - Cites Campbell & Stasser (2006); De Wever, Van Winckel, & Valche (2006); Nussbaum (2005); Nussbaum & Kardash (2005)
-    - Time
-        - Cites Campbell & Stasser (2006)
-    - Team skills training
-        - Cites Prichard, Bizo, & Stratford (2006)
-    - Prior knowledge
-        - Cites Uribe, Klein, & Sullivan (2003)
-    - Incentives
-        - Cites Mayer (2007); Slavin, Hurley, & Chamberlain (2003)
-- SE 303: There is still a huge need for research in online group learning.
-    - Cites 2005 Jonassen, Lee, Yang, and Laffey
-- SH 250: Discussion ground rules > Read Brookfield & Preskill (2005)
-
-
-
-
-
-#### Application Process
-
-- SB 118: Asking frequent questions can sustain learner attention and focus.
-- SE 99: Keep the directions and the exercise together. Do not separate them into two different screens.
-- SE 266: Provide step by step feedback for processes.
-    - Cites Corbalan, Paas, and Cuypers (2010); Shute, 2008
-- SB 222: Ask learners about specific steps of a process, and which concepts apply to that step.
-    - Cites Atkinson, Renkl, and Merrill, 2003
-- SH 194: Learners often fail to assess the task at hand, instead relying own their previous experiences. Learners often need assistance knowing how to assess tasks, and need feedback on task assessment.
-    - Cites Carey, Flower, Hayes, and others (1989)
-- SH 191: "To become self-directed learners, students must learn to assess the demands of the task, evaluate their own knowledge and skills, plan their approach, monitor their progress, and adjust their strategies as needed."
-- SH 192-193: There are essentially five cyclical steps to metacognition:
-    - a) Assess the task
-    - b) Evaluate the self
-    - c) Plan
-    - d) Apply and monitor
-    - e) Reflect
-- SH 205: Assess the learner's understand of the task first.
-- SB 318: Most of us are very poor at self-assessment, which hurts developing metacognitive skills.
-    - Cites Stone, 2000; Glenberg, Sanocki, Epstein, and Morris (1987); Eva, Cunnington, Reiter, Keane, and Norman (2004); Glenberg (1992); Violato and Luckyer (2006)
-- SB 321: Provide learners with explicit opportunities to practice their metacognitive skills.
-    - a) Ask learners to assess themselves
-    - b) Provide support during training
-    - c) Design training to support metacognitive skills
-- SB 365: To support mastery-based goals, assess both process and outcomes.
-- SE 361: When asking learners to assess a task, try one of the following techniques:
-    - Concurrent reporting (verbalize thoughts during)
-    - Retrospective reporting (verbalize thoughts after)
-    - Cued retrospective reporting (verbalize thoughts after, while recording)
-    - Critical decision method (learner interviews expert)
-    - Structured expert interview
-- SE 360: To help learners develop metacognitive skills, ask them to reflect on their experiences.
-- SH 209: Require learners to reflect on their experiences and keep a log of their work to help support development of strategies. Such questions as
-    - What did you learn?
-    - What do you need to wkro on?
-    - What would you do differently?
-    - How have you progressed?
-- SH 215: Scaffold learners in their metacognitive processes by starting with a ton of aids, and gradually weaning them off.
-
-
-
-
-#### Application Peer review, Rubrics
-
-- SE 97-98: Keep feedback together with both the question and the responses. Explain the correct answer rather than simply stating which answer is correct.
-- SH 128: Targeted feedback helps learners to focus and greatly improves learning outcomes.
-    - Cites Rothkopf and Billington 1979
-- SH 129-130: Teachers can help target feedback more clearly by using a rubric, which supports deliberate practice.
-    - Cites Goodrich Andrade 2001; Nelson 1990
-- SH 137-138: Targeted and goal-directed feedback provides learners with a map.
-- SH 139-140: Feedback is more effective when it is specific rather than general.
-    - Cites Black & William, 1998; Cardelle & Corno, 1981; Balzer et al., 1989; McKendree, 1990
-- SH 140-141: Too much feedback can impose cognitive overload and hinder learning.
-    - Cites Lamburg, 1980; Shuman, 1979
-- SH 142 The most effective feedback tends to happen immediately; frequency is not as important as timeliness.
-    - Cites Hattie & Timperley, 2007; Traxler & Gernsbacher, 1992; Mathan & Koedinger, 2005
-- SH 145: Making goals explicit can help support deliberate practice via targeted feedback.
-- SH 149: Prioritize feedback to not overwhelm learners.
-- SH 150: Design for frequent feedback opportunities.
-- SH 151: Use peer feedback with very explicit guidelines and criteria.
-- SH 151: Require learners to use their prior feedback and explain how they used it in future work.
-- SB 214-215: Use explanatory feedback to help support building correct mental models.
-    - Cites Moreno 2004
-- SB 215-217: Support intrinsic (question specific) feedback with instructional feedback (why the outcome occurred).
-- SH 146: Rubrics can help support deliberate practice by showing learners where to focus.
-- SH 232: Rubrics > Read Stevens and Levi (2005)
-- SB 365: To support mastery-based goals, assess both process and outcomes.
-- SH 205: Include performance criteria with assignments to support metacognitive development.
-
-
-
-
-
-#### Application Learning by teaching
-
-
-
-
-
-#### Modules, Organization, and Integration
-
-- SB 116: To sustain learner attention, manage their fatigue. Alter between types of activities and build in regular breaks.
-- SB 119-120: Material pacing is critical to sustaining learner attention. A "relatively rapid pace" sustains attention.
-    - Cites Anderson & Torrey, 1995 and Brophy and Good, 1986
-- SH 213: Help learners to set realistic expectations of themselves to support motivation and metacognition.
-- SB 283: A problem-centered design meets the following criteria:
-    - A problem is presented in the intro
-    - Authentic tasks specific to the domain
-    - Problem is the "focal point" of teaching
-- SE 316, 318: Our low ability to self-assessment impacts our ability to make effective learning decisions
-    - Cites Stone, 2000; Glenberg, Sanocki, Epstein, and Morris (1987); Eva, Cunnington, Reiter, Keane, and Norman (2004); Violato and Lockyer (2006); Moos and Azevedo (2008)
-- SE 322-323: Make defaults available to learners when they are presented with choices.
-    - Cites Schnackenberg and Sullivan (2000)
-- SE 317: Learner satistifaction has a low correlation with learning outcomes.
-    - Cites Sitzmann, Brown, Casper, Ely, and Zimmerman (2008); Schnackenberg, Sullivan, Leader, and Jones (1998)
-- SE 311-313: In elearning, learners can be completely in control of their learning. There are three basic types:
-    - Content sequencing
-    - Pacing
-    - Learning support
-- SE 313: A few common learner controls:
-    - Menus
-    - Links
-    - Popups
-    - Linear navigation (back, next, pause, play, quit)
-    - Guided tours
-    - Linked objects
-- SE 319-322: Learners with experience should be given more control over their learning. Novices should be more directed.
-    - Cites Steinberg, 1989; Gay (1986); Young (1996); Lee and Lee (1991)
-- SE 323-327: Make learning control adaptive to the skill level of the learner.
-    - Cites (Kalyuga, 2005); Salden, Paas, Broers, and Van Merrienboer (2004); Corbalan, Kester, and van Merrienboer (2008); Kalyuga (2008); Salden, Aleven, Schwonke, and Renkl (2010)
-- SE 327-328: All learners should be given control over the pacing of the course.
-    - Cites Mayer and Chandler (2001), Mayer, Dow, and Mayer (2003), and Mayer and Jackson (2005); Tabbers and de Koeijer (2010)
-- SB 324: Learner control depends on their metacognitive skills. Novices should be provided with a recommended path and provide a default path early on.
-    - Cites Clark & Mayer, 2008; Schnackenberg and Sullivan (2000)
-
-
-
-
-#### Diagnostic assessment and knowledge spaces
-
-- SB 364: To support mastery-based goals, measure learners against the learning objectives rather than each other.
-- SH 145: A diagnostic assessment helps to support deliberate practice by providing the right level of challenge.
-- SH 114: Diagnosing and correctly weak component skills will help learners to develop mastery.
-- SB 318: Most of us are very poor at self-assessment, which hurts developing metacognitive skills.
-    - Cites Stone, 2000; Glenberg, Sanocki, Epstein, and Morris (1987); Eva, Cunnington, Reiter, Keane, and Norman (2004); Glenberg (1992); Violato and Luckyer (2006)
-- SB 319: Learners are poor at assessing the style that best suits them.
-    - Cites Schnackenberg, Sullivan, Leader, and Jones (1998)
-
-
-
-
-#### Terminal assessment
-
-- SB 364: To support mastery-based goals, measure learners against the learning objectives rather than each other.
-- SH 139: There are two major types of feedback: formative and summative. Formative feedback tries to support the learner in future practiec, summative is the final assessment given.
-
-
-
-#### Discussion
-
-- SH 178-180: Course content can impact the learning environment. If only the majority view is shown, or the majority view dominates, this can adversely impact outcomes.
-    - Cites Marchesani and Adams (1992); Seymour and Hewitt (1997); Astin 1993
-- SE 184-188: A formal tone does not indicate the seriousness of the subject. Learners are more effective when they feel they are in a conversation with a partner. Social presence engages deeper cognitive processes.
-    - Cites Beck, McKeown, Sandora, Kucan, & Worthy, 1996; Mayer, 2005d; Moreno and Mayer 2000b, Moreno and Mayer 2004; Mayer, Fennell, Farmer, & Campbell 2004; Kartel 2010
-- SH 174-176: Stereotypes can be very damaging to the learning environment.
-    - Cites Steele & Aronson, 1995; Gonzales, Blanton, & Williams, 2002; Shih et al., 1999; Inzlicht & Ben-Zeev, 2000; Levy, 1996; Croizet & Claire, 1998; Major et al., 1998
-- SE 293: Group learning is more suitable when there is no single correct answer.
-    - Cites Jonassen, Lee, Yang, and Laffey (2005); Uribe, Klein, and Sullivan (2003)
-- SH 184: Establish feedback channels on the social learning environment.
-- SH 250: Discussion ground rules > Read Brookfield & Preskill (2005)
-- SH 171-174: There is a continuum between supportive and marginalizing learning environments.
-    - Cites DeSurra and Church (1994), focused on LGBT learners
-    - a) Explicitly marginalizing > hostile and unwelcoming
-    - b) Implicitly marginalizing > sending a message that minority-based discussions not welcome
-    - c) Implicitly centralizing > unplanned messages that validate minority-based perspectives
-    - d) Explicitly centralizing > minority-based perspectives are integrated
-    - Also cites (other groups) Hall, 1982; Hall & Sandler, 1984; and Sandler & Hall, 1986; Hall, 1982; Watson et al., 2002, and Hurtado et al., 1999); Pascarella and others (1997); Whitt and others (1999)
-- SH 166+: Social development is part of intellectual development. A positive self-identity is the goal of social development.
-    -  Cites Erikson, 1950; Marcia, 1966; (Cross, 1995), Kim, 1981; Hayes-Bautista, 1974; Kandel, 1986; Adams et al., 1997; Cass, 1979; Onken & Slaten, 2000
-- SH 167-170: The Hardiman and Jackson model of social development breaks up people into two groups; dominant and minority learners. Their development mirrors
-    - Cites Hardiman and Jackson 1992
-    - a) Early childhood: Naive, unconcerned with social groupings
-    - b) Messages are accepted about certain groups; minorities may adapt negative messages of their own group
-    - c) Messages are challenged, resisted. Dominant groups feel guilt, minority pride and zealousness
-    - d) Immersion, withdrawing to ones own grouping
-        - Cites Fries-Britt (2000); Beverly Daniel Tatum (1997); Helms (1993); D’Augelli (1994); Rankin (2003)
-    - e) Redefinition and Internalization, moving beyond majority/minority categories
-- SH 176-177: Tone can also impact the learning environment, even as early as the syllabus. Punitive, scolding, sarcasm, denigration, and ridicule will damage learning outcomes.
-    - Cites Ishiyama and Hartlaub (2002); Rubin (1985); Seymour and Hewitt (1997); Boice (1998)
-
-
-
-#### Mentoring
-
-- SB 118-119: Instructor contact with the learner can increase engagement by about 10%.
-    - Cites Rosenshine and Stevens (1986)
-- SE 184-188: A formal tone does not indicate the seriousness of the subject. Learners are more effective when they feel they are in a conversation with a partner. Social presence engages deeper cognitive processes.
-    - Cites Beck, McKeown, Sandora, Kucan, & Worthy, 1996; Mayer, 2005d; Moreno and Mayer 2000b, Moreno and Mayer 2004; Mayer, Fennell, Farmer, & Campbell 2004; Kartel 2010
-- SH 177-178: Faculty-student interactions can help greatly to support learner motivation.
-    - Cites Astin (1993); Seymour and Hewitt (1997); Pascarella and Terenzini (1977)
-
-
-
-#### Consensus and validity
-
-
-
-
-#### Analytics
-
-
-
-
-
-#### Games
-
-- SE 373: Games are very popular in online learning.
-    - Cites Issenberg, McGaghie, Petrusa, Gordon, & Scalese, 2005; Anderson and Lawton (2009); Carson (2009)
-- SE 379: Games and simulations in online learning often do not support learning objectives.
-    - Cites Rieber (2005)
-- SE 381: The type of game (shooter, adventure, racing etc) should match the learning objective.
-    - Cites Van Eck (2007)
-- SE 382: When gaming to learn, make learning required to play the game.
-    - Cites Belanich, Sibley, and Orvis (2004)
-- SE 383: When using game for online learning, use the same principles to other forms of online learning; such as explanatory feedback and ask learners to explain results.
-    - Cites Belanich, Sibley, and Orvis, 2004; Issenberg, McGaghie, Petrusa, Gordon, & Scalese, 2005; Moreno (2004); Moreno and Mayer (2005); Mayer and Johnson (2010)
-- SE 386: When using games for online learning, avoid open architectures, and instead direct the learner.
-    - Cites (Mayer, 2004); De Jong (2011); Mayer, Mautone, and Prothero (2002); Rieber, Tzeng, and Tribble (2004)
-- SE 390-393: When using games for online learning, prefer simple games to manage cognitive load. Slowly add new features, adapt to prior knowledge, keep a good pacing, and conduct usability testing.
-    - Cites Carson (2009); Carroll (2000); Ju & Wagner, 1997; Mayer and Jackson (2005; Mayer and Johnson (2010; Holzinger, Kickmeier-Rust, Wassentheurer, and Hessinger (2009); Lazonder, Hagemans, and De Jong (2010); Lee, Plass, and Homer (2006)
-- SE 394: When using games for online learning, keep the game relevant to the objective.
-    - Cites Malone & Lepper, 1987
-
-
-
-
-
-
-* * *
-
-**Question**: _What is learning?_
-
-- SE 32: Defines learning as "a change in the learner's knowledge due to experience", defines instruction as  "manipulation of the learner's experiences to foster learning".
-- SH 3: Learning is a process that leads to change, a result of experience. Learning is not done to students, but something students to do themselves.
-    - Cites Mayer 2002
-
-**Question**: _Is learning in person or online more effective?_
-
-- SE 12-15: Despite decades promises of improvements over classroom teaching, and decades of resistance to new media, learning outcomes are roughly the same regardless of the medium. Instructional strategies are far greater predictors of learning outcomes.
-    - Cites Hall and Cushing 1947, Clark 1994, Dillon & Gabbard 1998, Bernard et al. 2004, Tallent-Runnels, Thomas, Lan, Cooper, Ahern, Shaw and Liu 2006.
-- SB 18: There  are no significant differences between learning based on format.
-    - Cites Hall & Cushing, 1947, Bernard, Abrami, Lou, Borokhovski, Wade, Wozney, Wallet, Fishet, & Huang 2004, Tallent-Runnels, Thomas, Lan, Cooper, Ahren, Shaw, and Liu 2006.
-
-**Question**: _What teaching strategies exist? What are the advantages and disadvantages?_
-
-- SB 21-23: Describes three views of learning: 1) absorptive, 2) behavioral, and 3) constructive. Most courses orient towards the absorptive view due to constraints and ease of development. Constructive-based courses are the least common. The three views support four "architectures": receptive, directive, guided discovery, and exploratory.
-    - Cites Mayer 2001
-
-
-
-
 ## Learning Objectives
 
 **Question**: _What types of learning objectives are effective?_
@@ -1168,6 +554,20 @@ Key to source legend:
 
 **Question**: _How many learning objectives should a component contain?_
 
+
+_File_
+
+- SB 128-129: Include the learning objectives to help learners focus their attention. Reiterate the learning objectives in information, practice, and assignments.
+    - Cites Rothkopf & Billington, 1979; Cavalier & Klein, 1998
+- SE 151-154: Keep to the learning objectives; do not add material that does not support learning objectives.
+    - Cites Mayer and Moreno 2003; Garner, Gillingham, & White, 1989; Bishop, Amankwaita, and Cates (2008); Mayer & Johnson, 2010; Svetcov, 2000; Dewey 1913; Moreno and Mayer 2000a; Knez and Hygge 2002; Ransdell and Gilroy 2001; Mayer, 1993; Mayer, Sims, & Tajika, 1995; Dewey, 1913; Harp and Mayer 1998; Harp and Mayer 1998; Mayer, Heiser, and Lonn 2001; Sanchez and Wiley 2006; Butcher 2006; Scheiter, Gerjets, Huk, Imhof, and Kammerer 2009; Mayer, Hegarty, Mayer, and Campbell 2005
+- SE 166-172: Do not add words to the lesson, either visually or graphically, that do not support learning objectives. An example is motivational stories.
+    - Cites Mayer, Heiser, and Lonn 2001; Lehman, Schraw, McCrudden, and Hartley 2007; Mayer, Griffith, Jurkowitz, and Rothman, 2008; Mayer, Bove, Bryman, Mars, & Tapangco, 1996; Mayer, 2001a; Mayer, Deleeuw, and Ayres 2007; Mayer and Jackson 2005
+- SH 244: Learning objectives > Read Miller, 1987 and Anderson & Krathwohl, 2001
+- SB 326: Include how to study the content in the learning object; and include forced monitoring of progress in the course.
+- SH 145: Making goals explicit can help support deliberate practice via targeted feedback.
+- SB 351: Very specific goals are more likely to be met.
+    - Cites Zimmerman, 2006; Grudowski, p. 73
 
 
 
@@ -1264,7 +664,6 @@ Key to source legend:
 - SH 35: When there is a pattern of misapplication of prior knowledge, start by showing where and where not the prior knowledge applies. Heuristics are an excellent tool for this problem.
 - SH 37: Asking students to predict based on their inaccurate prior knowledge and then testing the results can help to more quickly overcome the inaccurate prior knowledge. Ask learners to justify the reasoning.
 
-
 **Question**: _Are people more likely to remember facts or stories?_
 
 **Question**: _What are the limitations of working memory?_
@@ -1283,6 +682,91 @@ Key to source legend:
 - SH 59: Before creating your course or lecture, develop a concept map of your own knowledge on the subject. This will force you to overcome your bias towards deeper organization and teach your own organization with the factual knowledge.
 
 
+_File_
+
+
+- SE 77: Graphics can serve as "topic organizers", essentially acting as a way of showing the relationship between learning objectives.
+- SB 75: Experts often overload learners who do not have developed schemas, and therefore the difference in working memory capacity is greater.
+- SB 75-77: When working memory is overloaded, the rate of processing new information declines dramatically.
+    - Cites Hamilton and others 1977
+- SB 77: Automaticity, or automated response, occurs when schemas are highly developed; this bypasses working memory. The price is that experts are no longer able to explain these processes because they are not in working memory.
+    - Cites Chao & Salvendy, 1994; Feldon 2007
+- SB 79-80 : Working memory has both visual and auditory components as well as an executive component. Elderly and disabled people are less able to use both at the same time.
+    - Cites Baddeley & Logie, 1999
+- SB 89-90: Aids, or small notes or reference cards, can help to manage cognitive load.
+- SB 92: Embed instructional aids and reference into the user interface early on.
+- SB 94: To manage cognitive load, minimize the content. Write concisely. Omit details.
+    - Cites Mayer, Bove, Bryman, Mars, and Tapangco (1996); Clark and Mayer, 2008; Mayer and Jackson (2005)
+- SB 95-96: To reduce cognitive load, remove sound effects and all background music.
+    - Cites Moreno & Mayer, 2000; Gibbons, 2007; Kenz and Hugge (2002); Gilroy (2001)
+- SB 97: To reduce cognitive load, remove seductive details and tangential stories.
+    - Cites Mayer (2005)
+- SB 97-98: To reduce cognitive load, do not duplicate content between modes (audio and visual). Either have text or narration, not both.
+    - Cites Clark & Mayer, 2008
+- SB 100-101: To reduce cognitive load, start the lesson by teaching concepts first,  then start doing practice exercises.
+    - Cites Mayer, Mathias, and Wetzell (2002)
+- SB 101-102: To reduce cognitive load, segment lessons into short chunks; and let learners be in control of the pace of the segments.
+    - Cites Mayer and Chandler (2001)
+- SB 117: To support learner attention, find the right balance of demands. Too much can be paralyzing, too little and there's no effort.
+- SB 118: Asking frequent questions can sustain learner attention and focus.
+- SB 121-124: Cueing, or signaling, can help to focus learner attention on critical aspects. Examples are arrows, bolding text, emphasizing spoken words...
+    - Cites de Koning et al 2007, Mautone and Mayer 2001, Brophy and Good 1986; Rickards, Fajen, Sullivan, & Gillespie, 1997
+- SB 128-129: Include the learning objectives to help learners focus their attention. Reiterate the learning objectives in information, practice, and assignments.
+    - Cites Rothkopf & Billington, 1979; Cavalier & Klein, 1998
+- SB 124-128: Insert questions into information, presentation, or instruction. This helps to focus learner attention.
+    - Cites Van den Broek, Risden, Tzeng, Trabasso, and Brasche 2001; McCrudden and colleagues 2005
+- SB 141: "Be sure there is a knowledge base in working memory for integrating new content by: (1) activating appropriate prior knowledge, (2) compensating for missing prior knowledge, and (3) mini- mizing the activation of irrelevant prior knowledge."
+- SB 153-155: An "expository advance organize" outlines relevant prior knowledge at the beginning of a lesson.
+    - Cites Mayer, Mathias, and Wetzell 2002; Clark and Mayer 2007; Shapiro 2005
+- SH 178-180: Course content can impact the learning environment. If only the majority view is shown, or the majority view dominates, this can adversely impact outcomes.
+    - Cites Marchesani and Adams (1992); Seymour and Hewitt (1997); Astin 1993
+- SE 184-188: A formal tone does not indicate the seriousness of the subject. Learners are more effective when they feel they are in a conversation with a partner. Social presence engages deeper cognitive processes.
+    - Cites Beck, McKeown, Sandora, Kucan, & Worthy, 1996; Mayer, 2005d; Moreno and Mayer 2000b, Moreno and Mayer 2004; Mayer, Fennell, Farmer, & Campbell 2004; Kartel 2010
+- SB 366: Avoid creating emotional interest; instead focus on building situational interest. Use simple, minimal content; use vivid language and examples; and make things human and personal.
+    - Cites Sadoski, Goetz, & Fritz, 1993; Strun and White 2000; Moreno and Mayer (2000b); Clark and Mayer (2008)
+- SB 218: Wait at least three seconds after asking a question before going for the answer to promote building mental models.
+    - Cites Tobin 1987.
+- SB 150-153: A pre-lesson case analysis ask learners to read about a cases before presenting new information. This can help to activate prior knowledge. Using multiple cases can show different perspectives.
+    - Cites Bransford, Barron, Pea, Meltzoff, Kuhl, Bell, Stevens, Schwartz, Vye, Reeves, Roschelle, & Sabelli, 2006; Schwartz & Bransford, 1998
+- SH 174-176: Stereotypes can be very damaging to the learning environment.
+    - Cites Steele & Aronson, 1995; Gonzales, Blanton, & Williams, 2002; Shih et al., 1999; Inzlicht & Ben-Zeev, 2000; Levy, 1996; Croizet & Claire, 1998; Major et al., 1998
+- SB 183-184: Learning agents should engage the learner in "deep-level questions and answers". In fact, emulating a dialog can be as effective, if not more so, than actual interaction.
+    - Cites Gholson and Craig 2006; Craig, Sullings, Witherspoon, and Gholson 2006
+- SE 188-189: People learner better from speakers without accents.
+    - Cites Mayer, Sobko, & Mautone, 2003
+- SE 151-154: Keep to the learning objectives; do not add material that does not support learning objectives.
+    - Cites Mayer and Moreno 2003; Garner, Gillingham, & White, 1989; Bishop, Amankwaita, and Cates (2008); Mayer & Johnson, 2010; Svetcov, 2000; Dewey 1913; Moreno and Mayer 2000a; Knez and Hygge 2002; Ransdell and Gilroy 2001; Mayer, 1993; Mayer, Sims, & Tajika, 1995; Dewey, 1913; Harp and Mayer 1998; Harp and Mayer 1998; Mayer, Heiser, and Lonn 2001; Sanchez and Wiley 2006; Butcher 2006; Scheiter, Gerjets, Huk, Imhof, and Kammerer 2009; Mayer, Hegarty, Mayer, and Campbell 2005
+- SE 166-172: Do not add words to the lesson, either visually or graphically, that do not support learning objectives. An example is motivational stories.
+    - Cites Mayer, Heiser, and Lonn 2001; Lehman, Schraw, McCrudden, and Hartley 2007; Mayer, Griffith, Jurkowitz, and Rothman, 2008; Mayer, Bove, Bryman, Mars, & Tapangco, 1996; Mayer, 2001a; Mayer, Deleeuw, and Ayres 2007; Mayer and Jackson 2005
+- SB 326: Include how to study the content in the learning object; and include forced monitoring of progress in the course.
+- SE 159-164: Do not add graphics that do not support the learning objectives. They can distract, disrupt, and seduce the learner and add cognitive load.
+    - Cites Mayer, 1993; Mayer, Sims, & Tajika, 1995; Dewey, 1913; Harp and Mayer 1998; Harp and Mayer 1998; Mayer, Heiser, and Lonn 2001; Sanchez and Wiley 2006
+- SE 141-144: Some situations call for on screen text even when there is audio.
+    - a) If there is nothing visual to display.
+    - b) If the pacing is very slow
+    - c) Non-native speakers
+    - d) Learning disabilities
+    - e) New keywords
+    - f) Signaling the learner's attention
+    - Cites Mayer, 2005b, 2009
+- SH 99: The "expert blind spot" is when experts are "blind" to what learners fully need to know. Often seemingly simple skills are the combination of other skills.
+    - Cites Nickerson, 1999; Hinds, 1999; Nathan & Koedinger, 2000; Nathan & Petrosino, 2003
+- SE 196: Learners do not need a choice of learning agents.
+    - Cites Moreno and Flowerday 2006
+- SH 98: Experts organize information "into large, conceptual chucks" with aids with applying the knowledge flexibly; experts more quickly recognize patterns; experts are more likely to be able to traverse contexts
+    - Cites Chase & Simon, 1973b; Chase & Ericsson, 1982; Koedinger & Anderson, 1990; DeGroot, 1965; Anderson, 1992; Chase & Simon, 1973a; Koedinger & Anderson, 1990; Blessing & Anderson, 1996; Smith & Chamberlin, 1992; Lansdown, 2002; Beilock, Wierenga, & Carr, 2002; Chi, Feltovich, & Glaser, 1981; Larkin et al., 1980; Boster & Johnson, 1989
+- SH 100: Experts must be able to decompose their knowledge and complex tasks so learners can practice the individual component skills. Computer-based programs that strengthen weak component skills have been shown to greatly improve their performance.
+    - Cites Koedinger and Anderson 1990; Koedinger & Anderson, 1993; Lovett 2001; Anderson et al., 1995; Singley, 1995; Ritter et al., 2007; Anderson, Conrad, & Corbett, 1989
+- SH 113: Get help from an intermediate level learner, or someone outside your own discipline, to help decompose your expert knowledge.
+- SB 371: Add situational interest to support motivation.
+    - Cites Means, Jonassen, and Dwyer (1997); Hidi and Renninger (2006); Means, Jonassen, and Dwyer,1997
+- SB 370: To support motivation, present new ideas in familiar terms.
+    - Cites Stepich & Newby, 1988
+- SE 329: Use on screen navigational elements such as headers. Use links sparingly.
+    - Cites Lorch, Lorch, Ritchey, McGovern, and Coleman (2001); Mayer (2005b); Neiderhauser, Reynolds, Salmen, and Skolmoski (2000); Shapiro (2008)
+
+
+
 
 
 ### Information: Analogies and Examples
@@ -1297,6 +781,56 @@ Key to source legend:
 
 - SH 58: Walking learners through the expert analytical reasoning of a problem can help them see stronger relationships and connections.
     - Cites Gentner, Loewenstein, & Thompson, 2003; McDaniel & Donnelly, 1996
+
+_File_
+
+
+- SB 102-104: To reduce cognitive load, replace some practice exercises early on with worked examples.
+    - Cites Sweller and Cooper (1985)
+- SB 117: Use competency demonstrations to keep learners focused and staying attention.
+- SB 329-330: Include worked examples of metacognitive practice. Talk your thought process aloud as you work through a problem.
+    - Cites Schoenfeld (1987); Lin, Hmelo, Kinzer, & Secules, 1999; Bielaczyc, Pirolli, and Brown (1995)
+- SE 238-239: Teach major concepts before going through a worked example.
+    - Cites Hilbert, Renkl, Kessler, and Reiss 2008; Renkl, Hilbert, and Schworm 2009
+- SE 173: "Signaling includes using headings, bold, italics, underlining, capital letters, larger font, color, white space, arrows, and related techniques to draw the learner’s attention to specific parts of the display or page."
+    - Cites de Koning, Tabbers, Rikers, & Paas, 2010; Harp & Mayer, 1997; Mautone & Mayer, 2001; Mautone & Mayer, 2001; Mayer, 2005b; Mayer & Moreno, 2003
+- SE 235-238: Present worked examples as simple graphics, integrated text, and with audio narration.
+    - Cites Moreno and Valdez 2007; Moreno and Ortegano-Layne 2008; Leahy, Chandler, and Sweller 2003
+- SB 269-273: To promote far transfer, show examples first, then ask the learner to derive the content, rather than presenting information
+    - Cites Clark and Kwinn, 2007; Mayer 2002
+- SE 223-229: Worked examples are preferred by learners, and can reduce the time it takes to understand a concept. Worked examples are useful both for procedural and strategic tasks.
+    - Cites  LeFevre and Dixon 1986; Atkinson, Renkl, and Merrill, 2003; Sweller & Cooper, 1985; Rourke & Sweller, 2009; Schworm & Renkl, 2007; van Gog, Paas, & van Merrienboer, 2008; Hilbert, Renkl, Kessler, & Reiss, 2008; Moreno & Ortegano-Layne, 2008; Moreno & Valdez, 2007
+- SE 227: An entire psychological model of learning is based on imitating others. Worked examples draw on this model.
+    - Cites Sweller 2004
+- SE 229-231: Smoothly transition from worked examples to problems. Ask learner more questions during the examples as time goes on. This is more applicable to novice learners
+    - Cites Clark, Nguyen, and Sweller, 2006; Atkinson, Renkl, and Merrill, 2003; Kalyuga, 2007
+- SE 231-234, 242-243: Ask learners to explain the steps during worked examples, and ensure learners know they will be asked to replicate.
+    - Cites Chi and others 1989; Atkinson, Renkl, and Merrill, 2003; Chi, Roy, and Hausmann 2008; Craig, Chi, & VanLehn, 2009; Schworm and Renkl 2007; Quilici and Mayer, 1996
+- SE 234-235: Explain the steps of the worked example, including why and how, when:
+    - a) Conceptual understanding is the goal
+    - b) There are no self-explanation questions
+    - c) Math
+    - Cites Renkl, Hilbert, & Schworm, 2009; Renkl 2011
+- SE 238: Break the worked example into small segments with learner control.
+    - Cites Atkinson and Derry 2000
+- SE 240-242; 243-245: Show worked examples in a variety of contexts to support far transfer. Ask learners to compare varied contexts.
+    - Cites Duncker, 1945; Gick & Holyoak, 1980; Quilici and Mayer 1996; Gentner, Loewenstein, and Thompson 2003
+- SE 355-360: To help learners develop metacognitive skills, explicitly present thinking. Focus learners on expert thinking models.
+    - Cites Schoenfeld, 1987; Moreno (2009); Van Gog, Sluijsmans, Joosten-ten Brinke, and Prins (2010)
+- SB 187-189: Use analogies to promote building mental models. Analogies must draw on existing prior knowledge and draw from unrelated domains.
+    - Cites Stepich & Newby, 1988; Newby, Ertmer, & Stepich, 1995
+- SB 297-298: Sequencing tasks from simple to complex; provide process worksheets and steps; use worked examples; use small group learning
+    - Cites Hummel, Paas, and Koper (2006)
+- SE 302: Worked examples of argument discussion improve performance learning outcomes.
+    - Cites Schworm and Renkl (2007); Yeh and She (2010)
+- SH 147: Show examples of how much practice is required and what that practice looks like.
+- SB 185-187: Present examples to help build mental models.
+    - Cites Anderson, Farrell, & Sauers, 1984; Lefevre & Dixon, 1986; Chi, 2000; Chi, DeLeeuw, Chiu, & LaVancher, 1994; Renkl, Stark, Gruber, & Mandl, 1998; Stark, Mandl, Gruber, & Renkl, 2002
+- SB 265-268: To promote far transfer, use compare and contrast of examples.
+    - Cites Gentner, Loewenstein, and Thompson 2003
+- SH 183: Demonstrate inclusive "language, behavior, and attitudes." Use diverse examples.
+
+
 
 
 
@@ -1329,6 +863,59 @@ Key to source legend:
 - According to [The Myth of Learning Styles](http://elearningindustry.com/the-myth-of-learning-styles), learning styles are not a strong predictor of learning outcomes.
 - SE 15-16: Learning styles do not significantly impact learning outcomes.
     - Clark 2012, Pashler, Bain, Bottage, Graesser, Koedinger, McDaniel and Metclafe 2007.
+
+_File_
+
+
+- SB 35-40: Graphics can greatly improve learning, 1) especially for novice learners, and 2) when the graphic directly supports the learning objective.
+    - Cites Clark and Mayer, 2008; Mayer and Gallini, 1990
+- SE 67: Include both words and graphics.
+    - Cites Halpern, Graesser, & Hackel, 2007; Pashler, Bain, Bottage, Graesser, Koedinger, McDaniel, & Metcalfe, 2007
+- SE 71-74: Use graphics that support learning. Clark describes six types of graphics in learning environments: 1) decorative, 2) representational, 3) relational, 4) organizational, 5) transformational, and 6) interpretive. She recommends limiting decorative and representational graphics, and instead using relational, organizational, transformational, and interpretive graphics.
+- SE 74-77: There are five types of graphics contents: a) fact, b) concept, c) process, d) procedure, and e) principle.
+- SE 79-82: Graphics with narration usually outperforms narration alone. States this is perhaps the most significant principle of e-learning.
+    - Cites Mayer, 1989b; Mayer & Anderson, 1991, 1992; Mayer, Bove, Bryman, Mars, & Tapangco, 1996; Mayer & Gallini, 1990; Moreno & Mayer, 1999b, 2002b; Halpern, Graesser, and Hakel 2007; Institute of Education Sciences 2007; McCrudden, Schraw, & Lehman, 2009; McCrudden, Schraw, Lehman, & Poliquin, 2007; Moreno & Ortegano-Layne, 2008
+- SE 81: Simple, line-based drawings tend to produce better learning outcomes than complex or details graphics. The details can increase cognitive load.
+- SE 83: Graphics with narration words better for novices, more familiar learners don't need graphics quite as much.
+    - Cites Mayer and Gallini (1990); Ollerenshaw, Aidman, and Kidd (1997); Kalyuga, Chandler, & Sweller, 1998, 2000; Mayer & Gallini, 1990; Ollerenshaw, Aidman, & Kidd, 1997; Kalyuga, 2005; Kalyuga, Ayres, Chandler, & Sweller 2003
+- SE 84-85: A series of static frames is more effective in most cases than true animations. Animations require more cognitive load to process, and take away learner control. Static frames provide learner control of pacing, and have lower cognitive load. There are exceptions.
+    - Cites Betrancourt, 2005; Hegarty, Kriz, & Cate, 2003; Mayer, Hegarty, Mayer, & Campbell, 2005; Tversky, Morrison, & Betrancourt, 2002
+- SE 86: While most content is better presented as a series of static frames, motor skills (hands-on) are often better trained by animations.
+    - Cites ChanLin, 1998; Wong, Marcus, Ayres, Smith, Cooper, Paas, & Sweller, 2009; Ayres, Marcus, Chan, & Qian, 2009
+- SE 93-95: Embed words next to relevant parts of the graphics. Avoid separating text and graphics both between screens and within screens. When necessary, tooltips and hovers are preferable to separated graphics. Do not use legends.
+    - Cites (on 106) Mayer, 1989b; Mayer, Steinhoff, Bower, & Mars, 1995; Moreno & Mayer, 1999a; (on 107) Chandler & Sweller, 1991; Paas & Van Merrienboer, 1994; Sweller & Chandler, 1994; Sweller, Chandler, Tierney, & Cooper, 1990; Pociask & Morrison, 2008; Florax & Ploetzner, 2010; Erhel and Jamet (2006); Ginns (2006); (on 108) Hegarty, Carpenter, & Just, 1996; Schmidt-Weigand, Kohnert, & Glowalla, 2010
+- SE 96: Avoid separating text and graphics on screens with scrollbars. Try to let the user see both at the same time by embedding text, or use side-by-side text and images. This applies more to novices.
+    - Cites (on 108) Holsanova, Holmberg, & Holmqvist, 2009; Mayer, Steinhoff, Bower, & Mars, 1995
+- SE 99: Avoid using external links, prefer embedding external content or having external content come up in a small window that can be moved around.
+- SE 99-100: Don't put caption text below images. Embed text or put it to the side.
+- SE 101: Avoid animations while the learner is reading. Allow the learner to play the animation on command.
+- SE 102: Keep the narration and graphics that correspond with the narration in sync and on screen/in audio at the same time.
+    - Cites (on 109) Mayer & Anderson, 1991, 1992; Mayer, Moreno, Boire, & Vagge, 1999; Mayer & Sims, 1994; Baggett 1984; Baggett and Ehrenfeucht 1983; Ginns 2006
+- SE 109: Keeping the audio and images in sync is broken when the presentation is long and students can't control the pacing.
+    - Cites Mayer, Moreno, Boire, & Vagge, 1999; Micas & Berry, 2000
+- SE Ch6 : Narrate text (audio only) rather than presenting text on screen whenever possible. Learners have two channels, auditory and visual, to receive information, and two methods of processing, verbal and spatial. Narration with simple graphics and symbols utilizes both channels and methods efficiently. This applies more to novice learners.
+    - Cites Craig, Gholson, & Driscoll, 2002; Mayer, Dow, & Mayer, 2003; Mayer & Moreno, 1998; Moreno & Mayer, 1999a; Moreno, Mayer, Spires, & Lester, 2001; Moreno & Mayer 2002b; O’Neil, Mayer, Herl, Niemi, Olin, & Thurman, 2000; Harskamp, Mayer, & Suhre, 2007; Schmidt-Weigand, Kohnert, & Glowalla, 2010a, 2010b; Seufert, Schutze, & Brunken, 2009; Ginns 2005
+- SB 98-99: To reduce cognitive load, minimize the use of animations. A series of static frames where the user has control of pacing is often produces better outcomes.
+    - Cites Mayer, Hegarty, Mayer, and Campbell (2005); Schar & Zimmermann, 2007
+- SB 104-105: To reduce cognitive load, represent spatial content with graphics rather than text.
+    - Cites Marcus, Cooper, and Sweller (1996)
+- SB 105-106: To improve cognitive performance, describe visuals with audio narration.
+    - Cites Mayer (2005), Ginns (2005), Harskamp, Mayer, & Suhre, 2007
+- SB 131-134: Integrating text and graphics can help reduce distractions.
+    - Cites Mayer 2005, Tindall-Ford, Chandler, and Sweller 1997; Clark and Mayer 2008
+- SE 137: Learning styles have no evidence to support altering instructional formats despite their popularity.
+    - Cites Pashler, McDaniel, Rohrer, and Bjork (2008)
+- SE 133-141, 144-146: Either have text on screen, or narrate the graphics on screen. "Do not add on-screen text to narrated graphics." Learners will use their visual processing when it isn't needed and it will increase cognitive load.
+    - Cites Mayer 2001a, Mayer 2005b; Craig, Gholson, & Driscoll, 2002; Mayer, Heiser, & Lonn, 2001; Moreno & Mayer, 2002a; Kalyuga, Chandler, and Sweller 1999, 2000; Kalyuga, Chandler, and Sweller 2004; Jamet and Le Bohec 2007; Moreno and Mayer 2002b; Mayer and Johnson 2008
+- SE 164-166: Prefer simple graphics, such as basic line drawings, to detailed or complex graphics.
+    - Cites Butcher 2006; Scheiter, Gerjets, Huk, Imhof, and Kammerer 2009;  Mayer, Hegarty, Mayer, and Campbell 2005
+- SB 168-173: Using simple, relevant, annotated graphics can help to support the building of mental models (schemas).
+    - Cites Clark and Mayer 2008; Mayer 2001; Butcher 2006; Brunye et al 2006; Brewer, Harvey, and Semmler 2004
+- SB 173-177: There are several types of graphics: a) decorative, b) representative, c) organizational, d) transformational, and e) interpretive. Visuals that explain relationships, organizationals, changes, and interpretation help build mental models implicitly. This is caused by dual encoding, or providing two memory sources in different channels.
+    - Cites Clark and Lyons 2004; Mayer, Sims, & Tajika, 1995; Woodward, 1993; Paivio 1986; Butcher 2006
+- SB 219-220: Use graphics to promote building mental models.
+    - Cites Natter and Berry 2005; Stern, Aprea, and Ebner 2003; Cosmides and Tooby 1996; Stull and Mayer 2007
+
 
 
 
@@ -1406,6 +993,95 @@ Key to source legend:
 
 
 
+_File_
+
+
+
+- SE 99: Keep the directions and the exercise together. Do not separate them into two different screens.
+- SB 89-90: Aids, or small notes or reference cards, can help to manage cognitive load.
+- SB 90-91: When a reference is necessary to complete a task, train using the reference to help reduce cognitive load.
+- SB 92: Embed instructional aids and reference into the user interface early on.
+- SB 93: The best way to build automaticity is by drill and practice.
+- SB 94: To manage cognitive load, minimize the content. Write concisely. Omit details.
+    - Cites Mayer, Bove, Bryman, Mars, and Tapangco (1996); Clark and Mayer, 2008; Mayer and Jackson (2005)
+- SB 100-101: To reduce cognitive load, start the lesson by teaching concepts first,  then start doing practice exercises.
+    - Cites Mayer, Mathias, and Wetzell (2002)
+- SB 117: To support learner attention, find the right balance of demands. Too much can be paralyzing, too little and there's no effort.
+- SB 118: Asking frequent questions can sustain learner attention and focus.
+- SB 121-124: Cueing, or signaling, can help to focus learner attention on critical aspects. Examples are arrows, bolding text, emphasizing spoken words...
+    - Cites de Koning et al 2007, Mautone and Mayer 2001, Brophy and Good 1986; Rickards, Fajen, Sullivan, & Gillespie, 1997
+- SB 128-129: Include the learning objectives to help learners focus their attention. Reiterate the learning objectives in information, practice, and assignments.
+    - Cites Rothkopf & Billington, 1979; Cavalier & Klein, 1998
+- SE 184-188: A formal tone does not indicate the seriousness of the subject. Learners are more effective when they feel they are in a conversation with a partner. Social presence engages deeper cognitive processes.
+    - Cites Beck, McKeown, Sandora, Kucan, & Worthy, 1996; Mayer, 2005d; Moreno and Mayer 2000b, Moreno and Mayer 2004; Mayer, Fennell, Farmer, & Campbell 2004; Kartel 2010
+- SE 256: There are five major elements to deliberate practice:
+    - a) Effort
+    - b) Intrinsic motivation
+    - c) Focus on areas of weakness
+    - d) Explanatory feedback
+    - e) Repetition
+    - Cites Kellogg & Whiteford, 2009
+- SH 111: Focusing learner attention during study and application questions and projects can also help promote far-transfer.
+    - Cites Gick & Holyoak, 1980; Perfetto et al., 1983; Klahr & Carver, 1988; Bassok, 1990
+- SB 218: Wait at least three seconds after asking a question before going for the answer to promote building mental models.
+    - Cites Tobin 1987.
+- SB 199-198: Activity isn't necessarily always more effective than didactic learning.
+    - Cites Haidet, Morgan, O’Malley, Moran, and Richards, 2004
+- SB 209-211: While performance increases with practice, the returns of practice diminish over time. Deliberate practice helps to overcome the diminishing return.
+    - Cites Crossman, 1959; Keehner, Lippa, Montello, Tendick, & Hegary, 2006; Rosenbaum, Carlson, & Gilmore, 2001; Ericsson, 1990; Schnackenberg, Sullivan, Leader, and Jones, 1998
+- SB 222: Ask learners about specific steps of a process, and which concepts apply to that step.
+    - Cites Atkinson, Renkl, and Merrill, 2003
+- SE 151-154: Keep to the learning objectives; do not add material that does not support learning objectives.
+    - Cites Mayer and Moreno 2003; Garner, Gillingham, & White, 1989; Bishop, Amankwaita, and Cates (2008); Mayer & Johnson, 2010; Svetcov, 2000; Dewey 1913; Moreno and Mayer 2000a; Knez and Hygge 2002; Ransdell and Gilroy 2001; Mayer, 1993; Mayer, Sims, & Tajika, 1995; Dewey, 1913; Harp and Mayer 1998; Harp and Mayer 1998; Mayer, Heiser, and Lonn 2001; Sanchez and Wiley 2006; Butcher 2006; Scheiter, Gerjets, Huk, Imhof, and Kammerer 2009; Mayer, Hegarty, Mayer, and Campbell 2005
+- SE 269-271: Mix up practice questions, do not block practice. It will lead to lower immediate performance, but higher long term performance.
+- SE 272: Keep practice questions in text for reference. Do not narrate practice questions, answers, responses, or feedback.
+- SE 173: "Signaling includes using headings, bold, italics, underlining, capital letters, larger font, color, white space, arrows, and related techniques to draw the learner’s attention to specific parts of the display or page."
+    - Cites de Koning, Tabbers, Rikers, & Paas, 2010; Harp & Mayer, 1997; Mautone & Mayer, 2001; Mautone & Mayer, 2001; Mayer, 2005b; Mayer & Moreno, 2003
+- SE 166-172: Do not add words to the lesson, either visually or graphically, that do not support learning objectives. An example is motivational stories.
+    - Cites Mayer, Heiser, and Lonn 2001; Lehman, Schraw, McCrudden, and Hartley 2007; Mayer, Griffith, Jurkowitz, and Rothman, 2008; Mayer, Bove, Bryman, Mars, & Tapangco, 1996; Mayer, 2001a; Mayer, Deleeuw, and Ayres 2007; Mayer and Jackson 2005
+- SB 326: Include how to study the content in the learning object; and include forced monitoring of progress in the course.
+- SB 364: To support mastery-based goals, measure learners against the learning objectives rather than each other.
+- SE 159-164: Do not add graphics that do not support the learning objectives. They can distract, disrupt, and seduce the learner and add cognitive load.
+    - Cites Mayer, 1993; Mayer, Sims, & Tajika, 1995; Dewey, 1913; Harp and Mayer 1998; Harp and Mayer 1998; Mayer, Heiser, and Lonn 2001; Sanchez and Wiley 2006
+- SE 257-262: Ensure there is enough practice with the learning object to acheive the objective.
+    - Cites Moreno and Mayer 2005, 2007
+- SE 254-256: Avoid regurgitative practice questions. The amount of practice has a strong correspondence with performance; deliberate practice has an even more profound impact.
+    - Cites Sloboda, Davidson, Howe, and Moore 1996; Tuffiash, Roring, & Ericsson, 2007; Ericsson 2006
+- SB 332-333: To support metacognitive developer, teach learners deliberate practice.
+    - Cites Ericsson, 2006; Zimmerman (2006)
+- SB 202-203: Deliberate practice, focusing on areas of weakness strategically, is much more effective than route practice.
+    - Cites Ericsson 2006; Simon & Gilmartin, 1973
+- SB 205-209: Maintence rehearsal simply maintains the current memory; elaborate rehearsal practices integrating new information with prior knowledge. Assign elaborate rehearsal to support longer term retention.
+    - Cites Taylor & Chi, 2006
+- SH 206: Give learners early assessments so they are more effectively able to evaluate their own strengths and weaknesses.
+- SE 317: Adding questions can help learners to better self-assess their own knowledge.
+    - Cites Walczyk and Hall (1989)
+- SE 341, 343: Trying to teach general thinking skills only has a mild effect.
+    - Cites Scott, Leritz, & Mumford, 2004; Mayer (2008), Ritchhart and Perkins (2005), and Scott, Leritz, and Mumford (2004)
+- SE 329: Use on screen navigational elements such as headers. Use links sparingly.
+    - Cites Lorch, Lorch, Ritchey, McGovern, and Coleman (2001); Mayer (2005b); Neiderhauser, Reynolds, Salmen, and Skolmoski (2000); Shapiro (2008)
+- SE 262-263: Practice should mirror the context to which it is applied.
+- SE 272-273: Keep practice question content grouped logically and conveniently on the page.
+    - Cites Rey (2011)
+- SH 105: Scaffolding, or letting learners focus on one task at a time before integrating skills, is highly effective. Worked examples are an example of scaffolding.
+    - Cites Clarke, Ayres, and Sweller 2005, Sweller & Cooper, 1985; Cooper & Sweller, 1987; Paas & van Merrienboer, 1994
+- SH 115-116: Scaffolding, or isolated practice, can help learners be more ready to transfer knowledge to other contexts.
+- SH 132: Instructional scaffolding helps learners to target skills at the right challenge level. Scaffolding adds structure and support to the challenge, and slowly removes the support over time.
+    - Cites Palincsar and Brown 1984
+- SH 132-133: Scaffolds can be simple textual or diagram prompts; they do not necessarily need to be from a person directly.
+    - Cites Bereiter & Scardamalia, 1987
+- SH 133: Scaffolding supports learner motiviation.
+    - Cites Csikszentmihalyi, 1991
+- SH 146-147: Add scaffolding to practice and application to support the appropriate level of challenge.
+- SB 257-258: Use learning aids, such as scaffolding or training wheels, to promote transfer without causing cognitive overload. Also try drilling on specific parts of the procedure before integrating them together.
+    - Cites Carroll 1992
+- SH 215: Scaffold learners in their metacognitive processes by starting with a ton of aids, and gradually weaning them off.
+
+
+
+
+
+
 
 ### Practice: Formats
 
@@ -1428,6 +1104,53 @@ Key to source legend:
 **Question**: _Are simulations and games effective for practice? Are they worth the development expense?_
 
 **Question**: _When should we assess using interactive games and simulations?_
+
+
+
+_File_
+
+
+- SB 35-40: Graphics can greatly improve learning, 1) especially for novice learners, and 2) when the graphic directly supports the learning objective.
+    - Cites Clark and Mayer, 2008; Mayer and Gallini, 1990
+- SE 67: Include both words and graphics.
+    - Cites Halpern, Graesser, & Hackel, 2007; Pashler, Bain, Bottage, Graesser, Koedinger, McDaniel, & Metcalfe, 2007
+- SE 71-74: Use graphics that support learning. Clark describes six types of graphics in learning environments: 1) decorative, 2) representational, 3) relational, 4) organizational, 5) transformational, and 6) interpretive. She recommends limiting decorative and representational graphics, and instead using relational, organizational, transformational, and interpretive graphics.
+- SE 74-77: There are five types of graphics contents: a) fact, b) concept, c) process, d) procedure, and e) principle.
+- SE 78: Graphics can serve as lesson interfaces, such as in simulation environments. (Think Myst)
+- SE 81: Simple, line-based drawings tend to produce better learning outcomes than complex or details graphics. The details can increase cognitive load.
+- SE 83: Graphics with narration words better for novices, more familiar learners don't need graphics quite as much.
+    - Cites Mayer and Gallini (1990); Ollerenshaw, Aidman, and Kidd (1997); Kalyuga, Chandler, & Sweller, 1998, 2000; Mayer & Gallini, 1990; Ollerenshaw, Aidman, & Kidd, 1997; Kalyuga, 2005; Kalyuga, Ayres, Chandler, & Sweller 2003
+- SE 84-85: A series of static frames is more effective in most cases than true animations. Animations require more cognitive load to process, and take away learner control. Static frames provide learner control of pacing, and have lower cognitive load. There are exceptions.
+    - Cites Betrancourt, 2005; Hegarty, Kriz, & Cate, 2003; Mayer, Hegarty, Mayer, & Campbell, 2005; Tversky, Morrison, & Betrancourt, 2002
+- SE 86: While most content is better presented as a series of static frames, motor skills (hands-on) are often better trained by animations.
+    - Cites ChanLin, 1998; Wong, Marcus, Ayres, Smith, Cooper, Paas, & Sweller, 2009; Ayres, Marcus, Chan, & Qian, 2009
+- SE 93-95: Embed words next to relevant parts of the graphics. Avoid separating text and graphics both between screens and within screens. When necessary, tooltips and hovers are preferable to separated graphics. Do not use legends.
+    - Cites (on 106) Mayer, 1989b; Mayer, Steinhoff, Bower, & Mars, 1995; Moreno & Mayer, 1999a; (on 107) Chandler & Sweller, 1991; Paas & Van Merrienboer, 1994; Sweller & Chandler, 1994; Sweller, Chandler, Tierney, & Cooper, 1990; Pociask & Morrison, 2008; Florax & Ploetzner, 2010; Erhel and Jamet (2006); Ginns (2006); (on 108) Hegarty, Carpenter, & Just, 1996; Schmidt-Weigand, Kohnert, & Glowalla, 2010
+- SE 96: Avoid separating text and graphics on screens with scrollbars. Try to let the user see both at the same time by embedding text, or use side-by-side text and images. This applies more to novices.
+    - Cites (on 108) Holsanova, Holmberg, & Holmqvist, 2009; Mayer, Steinhoff, Bower, & Mars, 1995
+- SE 99: Avoid using external links, prefer embedding external content or having external content come up in a small window that can be moved around.
+- SE 99-100: Don't put caption text below images. Embed text or put it to the side.
+- SE 101: Avoid animations while the learner is reading. Allow the learner to play the animation on command.
+- SE 102: Keep the narration and graphics that correspond with the narration in sync and on screen/in audio at the same time.
+    - Cites (on 109) Mayer & Anderson, 1991, 1992; Mayer, Moreno, Boire, & Vagge, 1999; Mayer & Sims, 1994; Baggett 1984; Baggett and Ehrenfeucht 1983; Ginns 2006
+- SE 109: Keeping the audio and images in sync is broken when the presentation is long and students can't control the pacing.
+    - Cites Mayer, Moreno, Boire, & Vagge, 1999; Micas & Berry, 2000
+- SE 120-121: Do not narrate exercise instructions. Present them as text so the learner can reference them.
+- SB 97: To reduce cognitive load, remove seductive details and tangential stories.
+    - Cites Mayer (2005)
+- SB 97-98: To reduce cognitive load, do not duplicate content between modes (audio and visual). Either have text or narration, not both.
+    - Cites Clark & Mayer, 2008
+- SB 104-105: To reduce cognitive load, represent spatial content with graphics rather than text.
+    - Cites Marcus, Cooper, and Sweller (1996)
+- SB 105-106: To improve cognitive performance, describe visuals with audio narration.
+    - Cites Mayer (2005), Ginns (2005), Harskamp, Mayer, & Suhre, 2007
+- SB 131-134: Integrating text and graphics can help reduce distractions.
+    - Cites Mayer 2005, Tindall-Ford, Chandler, and Sweller 1997; Clark and Mayer 2008
+- SE 273: Remove content from practice questions that does not directly support the learning objective; such as complex grpahics, background music, sound effects, and detailed descriptions.
+    - Cites Knez & Hugge, 2002; Plant, Ericsson, Hill, & Asberg, 2005
+- SH 127-128: Deliberate practice is far more effective than general practice. Deliberate practice focuses on area of weakness while receiving observation and feedback. Deliberate practice is the defining difference between experts.
+    - Cites Ericsson, Krampe, & Tescher-Romer, 2003; Ericsson & Lehmann, 1996; Ericsson & Charness, 1994
+
 
 
 
@@ -1463,6 +1186,40 @@ Key to source legend:
 **Question**: _How many attempts should learners be given?_
 
 
+_File_
+
+
+- SE 97-98: Keep feedback together with both the question and the responses. Explain the correct answer rather than simply stating which answer is correct.
+- SH 128: Targeted feedback helps learners to focus and greatly improves learning outcomes.
+    - Cites Rothkopf and Billington 1979
+- SH 128-129: Experts often do not make their feedback clear enough to learners, which interferes with deliberate practice. Tying the feedback to the learning objective can clarify the goal.
+- SE 263-265: Provide explanatory feedback during practice.
+    - Cites Hattie (2009); Kluger & DeNisi, 1996; Shute, 2008; Moreno (2004); Moreno and Mayer (2005)
+- SE 267: Do not provide feedback that compares learners with other learners.
+- SE 267: Add feedback that demonstrates progress over time.
+- SE 267: The feedback should be on the same view as the question, the answers, and the response.
+- SE 267: Include an explanation of the correct answer in feedback.
+- SB 361-362: To support self-confidence, build guidance and feedback into practice
+    - Cites Moreno 2004
+- SH 126-127: Practice and feedback are an endless loop towards a goal, and both are equally critical to developing skills.
+- SH 130: Target feedback only works when the level of challenge is in the right balance for the learner.
+    - Cites Ericsson, Krampe, & Tesch-Romer, 2003
+- SH 137-138: Targeted and goal-directed feedback provides learners with a map.
+- SH 139-140: Feedback is more effective when it is specific rather than general.
+    - Cites Black & William, 1998; Cardelle & Corno, 1981; Balzer et al., 1989; McKendree, 1990
+- SH 140-141: Too much feedback can impose cognitive overload and hinder learning.
+    - Cites Lamburg, 1980; Shuman, 1979
+- SH 142 The most effective feedback tends to happen immediately; frequency is not as important as timeliness.
+    - Cites Hattie & Timperley, 2007; Traxler & Gernsbacher, 1992; Mathan & Koedinger, 2005
+- SH 145: Making goals explicit can help support deliberate practice via targeted feedback.
+- SH 149: Prioritize feedback to not overwhelm learners.
+- SH 150: Design for frequent feedback opportunities.
+- SH 151: Use peer feedback with very explicit guidelines and criteria.
+- SH 151: Require learners to use their prior feedback and explain how they used it in future work.
+- SB 214-215: Use explanatory feedback to help support building correct mental models.
+    - Cites Moreno 2004
+- SB 215-217: Support intrinsic (question specific) feedback with instructional feedback (why the outcome occurred).
+
 
 
 ### Practice: Sets
@@ -1480,6 +1237,25 @@ Key to source legend:
 
 - SH 33: Asking a learner to predict the outcome of a new context based on their existing prior knowledge can improve recall of the new information.
 - SH 44: Getting the right answer is often not as critical as using existing knowledge to organize and predict answers. Beginners often focus on the right answer over the reasoned answer; experts are the opposite.
+
+
+_File_
+
+- SB 101-102: To reduce cognitive load, segment lessons into short chunks; and let learners be in control of the pace of the segments.
+    - Cites Mayer and Chandler (2001)
+- SE 266: Provide step by step feedback for processes.
+    - Cites Corbalan, Paas, and Cuypers (2010); Shute, 2008
+- SB 222: Ask learners about specific steps of a process, and which concepts apply to that step.
+    - Cites Atkinson, Renkl, and Merrill, 2003
+- SB 221: Ask learners to explain the correct answer to questions.
+    - Cites Moreno and Mayer 2005
+- SB 273-275: Guided discovery is more effective than open discovery, which cause too much cognitive overload. Start with a simple simulation, give explanatory feedback, optimize the pacing, and keep the interface simple.
+    - Cites Mayer, 2004; Clark & Mayer, 2008; Lee, Plass, and Homer, 2006; Moreno (2004); Moreno and Mayer (2005); Van Merrienboer and Kester (2005)
+- SH 151: Require learners to use their prior feedback and explain how they used it in future work.
+- SB 365: To support mastery-based goals, assess both process and outcomes.
+- SE 345-355: A strategy to develop metacognitive skills is whole-task design, where a problem is given, and then broken into tasks to be reintegrated.
+    - Cites Schmidt and Moust, 2000; Lajoie, 2009; Schmidt, Van der Molen, te Winkel, and Wijnen (2009); Albanese (2010); Lim, Reiser, and Olina (2009)
+
 
 
 
@@ -1516,6 +1292,24 @@ Key to source legend:
 **Question**: _How and when is spaced learning effective?_
 
 
+_File_
+
+
+- SB 101-102: To reduce cognitive load, segment lessons into short chunks; and let learners be in control of the pace of the segments.
+    - Cites Mayer and Chandler (2001)
+- SB 116: To sustain learner attention, manage their fatigue. Alter between types of activities and build in regular breaks.
+- See Taylor and Rohrer (2010)
+- SE 267-269: Distribute practice across the learning object to improve long-term retention.
+    - Cites Ebbinghaus in 1913; Druckman and Bjork (1991); Bahrick, 1987; Seabrook, Brown, and Solity (2005); Rawson and Kintsch (2005); Rohrer and Taylor (2006)
+- SB 213: Spaced practice takes less time and helps promote long term retention, up to years at a time. Spread out practice over time rather than keeping it all together.
+    - Cites National Research Council, 1991; Rohrer and Taylor 2006; Bahrick, 1987
+- SB 142-144: Presenting a relevant problem, and discussing it as a group, effectively activates prior knowledge.
+    - Cites Schmidy and Moust 2000
+- SE 261-262: Overlearning has little performance benefit and little impact on retention.
+    - Cites Rohrer and Taylor 2006
+
+
+
 
 
 
@@ -1543,6 +1337,48 @@ Key to source legend:
 **Question**: _Is self assessment effective in project work? What strategies can be used?_
 
 
+_File_
+
+
+- SB 89-90: Aids, or small notes or reference cards, can help to manage cognitive load.
+- SB 90-91: When a reference is necessary to complete a task, train using the reference to help reduce cognitive load.
+- SB 92: Embed instructional aids and reference into the user interface early on.
+- SB 94: To manage cognitive load, minimize the content. Write concisely. Omit details.
+    - Cites Mayer, Bove, Bryman, Mars, and Tapangco (1996); Clark and Mayer, 2008; Mayer and Jackson (2005)
+- SB 97: To reduce cognitive load, remove seductive details and tangential stories.
+    - Cites Mayer (2005)
+- SB 97-98: To reduce cognitive load, do not duplicate content between modes (audio and visual). Either have text or narration, not both.
+    - Cites Clark & Mayer, 2008
+- SB 104-105: To reduce cognitive load, represent spatial content with graphics rather than text.
+    - Cites Marcus, Cooper, and Sweller (1996)
+- SB 121-124: Cueing, or signaling, can help to focus learner attention on critical aspects. Examples are arrows, bolding text, emphasizing spoken words...
+    - Cites de Koning et al 2007, Mautone and Mayer 2001, Brophy and Good 1986; Rickards, Fajen, Sullivan, & Gillespie, 1997
+- SB 128-129: Include the learning objectives to help learners focus their attention. Reiterate the learning objectives in information, practice, and assignments.
+    - Cites Rothkopf & Billington, 1979; Cavalier & Klein, 1998
+- SB 131-134: Integrating text and graphics can help reduce distractions.
+    - Cites Mayer 2005, Tindall-Ford, Chandler, and Sweller 1997; Clark and Mayer 2008
+- SH 178-180: Course content can impact the learning environment. If only the majority view is shown, or the majority view dominates, this can adversely impact outcomes.
+    - Cites Marchesani and Adams (1992); Seymour and Hewitt (1997); Astin 1993
+- SE 184-188: A formal tone does not indicate the seriousness of the subject. Learners are more effective when they feel they are in a conversation with a partner. Social presence engages deeper cognitive processes.
+    - Cites Beck, McKeown, Sandora, Kucan, & Worthy, 1996; Mayer, 2005d; Moreno and Mayer 2000b, Moreno and Mayer 2004; Mayer, Fennell, Farmer, & Campbell 2004; Kartel 2010
+- SH 111: Focusing learner attention during study and application questions and projects can also help promote far-transfer.
+    - Cites Gick & Holyoak, 1980; Perfetto et al., 1983; Klahr & Carver, 1988; Bassok, 1990
+- SB 366: Avoid creating emotional interest; instead focus on building situational interest. Use simple, minimal content; use vivid language and examples; and make things human and personal.
+    - Cites Sadoski, Goetz, & Fritz, 1993; Strun and White 2000; Moreno and Mayer (2000b); Clark and Mayer (2008)
+- SB 218: Wait at least three seconds after asking a question before going for the answer to promote building mental models.
+    - Cites Tobin 1987.
+- SB 209: Ask learners to take a position on a topic or controversy to promote building mental models.
+    - Cites Wiley and Voss 1999
+- SE 173: "Signaling includes using headings, bold, italics, underlining, capital letters, larger font, color, white space, arrows, and related techniques to draw the learner’s attention to specific parts of the display or page."
+    - Cites de Koning, Tabbers, Rikers, & Paas, 2010; Harp & Mayer, 1997; Mautone & Mayer, 2001; Mautone & Mayer, 2001; Mayer, 2005b; Mayer & Moreno, 2003
+- SB 364: To support mastery-based goals, measure learners against the learning objectives rather than each other.
+- SE 159-164: Do not add graphics that do not support the learning objectives. They can distract, disrupt, and seduce the learner and add cognitive load.
+    - Cites Mayer, 1993; Mayer, Sims, & Tajika, 1995; Dewey, 1913; Harp and Mayer 1998; Harp and Mayer 1998; Mayer, Heiser, and Lonn 2001; Sanchez and Wiley 2006
+- SH 128-129: Experts often do not make their feedback clear enough to learners, which interferes with deliberate practice. Tying the feedback to the learning objective can clarify the goal.
+- SB 371: Add situational interest to support motivation.
+    - Cites Means, Jonassen, and Dwyer (1997); Hidi and Renninger (2006); Means, Jonassen, and Dwyer,1997
+
+
 
 
 
@@ -1553,6 +1389,78 @@ Key to source legend:
 **Question**: _When is group work more effective than individual work? Vice versa?_
 
 **Question**: _How do you ensure all members of a group participate?_
+
+_File_
+
+
+- SE 293: Group learning is more suitable when there is no single correct answer.
+    - Cites Jonassen, Lee, Yang, and Laffey (2005); Uribe, Klein, and Sullivan (2003)
+- SB 223-224: In some conditions, learners can learn more effectively in small groups.
+    - Cites Cohen, 1994; Johnson, Johnson, & Smith, 2007; Lou, Abrami, & d’Apollonia, 2001; Qin, Johnson, & Johnson, 1995; Springer, Stanne, & Donovan, 1999
+    - The following requirements apply to effective group learning:
+        - a) Structured task
+        - b) Small groups less than 5
+        - c) Heterogenous groups
+        - d) Require input from each member
+        - e) Outcome is based on the group as well as individual contribution
+- SB 142-144: Presenting a relevant problem, and discussing it as a group, effectively activates prior knowledge.
+    - Cites Schmidy and Moust 2000
+- SE 293-295: The difference between in-person group learning and online group learning is a draw. Virtual produces better projects, face-to-face test scores.
+    - Cites Tutty and Klein (2008)
+- SE 295: Online teams produce better decisions
+    - Cites Campbell and Stasser (2006)
+- SE 296-298: The difference between social tools for group learning makes little difference.
+    - Cites Suthers, Vatrapu, Medina, Joseph, and Dwyer (2008)
+- SE 298-300: Online discussion are more effective with student moderates rather than instructor moderators.
+    - Cites De Wever, Van Winckel, and Valcke (2006)
+- SE 300: Online group learning needs structure. One such structure is structured controversy; where a pro team and con team are formed, and then a synthesis happens at the end.
+    - Cites Johnson and Johnson (1992)
+- SE 281: Cooperative learning under very specific circumstances can improve learning outcomes.
+    - Cites Slavin 2011, Johnson Johnson and Smith 2007, Hattie 2009
+- SE 281: Individual learning more often trumps cooperative learning.
+    - Cites Kirschner, Paas, and Kirschner (2009)
+- SE 281-283: There are three criteria to effective cooperative learning:
+    - a) Every member depends on every other member
+        - Cites Slavin 2011
+    - b) The goals are designed well and suit team learning
+        - Cites Lou, Abrami, and d’Apollonia (2001); Tutty and Klein (2008) and by Krause, Stark, and Mandl (2009)
+    - c) All members forced to make contributions and dialog
+        - Cites Fonseca and Chi (2011)
+- SE 284-287: Computer-supported collaborative learning supports learner collaboration via: blogs, social media, breakout rooms, chats, email, message board, conferencing, and wikis.
+    - Cites Clark and Kwinn, 2007
+- SE 288-289: Computer-supported collaborative learning is difficult to research. There are a few suggestions:
+    - Have an incentive for mutual support
+        - Cites Resta and Laferriere (2007)
+    - Structure the assignment for dialog and deeper processing
+    - Team _creative_ output is substantially better than individual
+        - Lou, Abrami, and D’Apollonia (2001)
+    - Virtual collaboration can result in better outcomes
+    - Make heterogeneous teams
+    - Pairs make sense for most activities, three to five for creative activities
+    - Increase social presence to increase satisfaction
+        - Sitzmann, Brown, Casper, Ely, & Zimmerman, 2008
+- SE 290-291: There are nine factors impacting computer-supported collaborative learning:
+    - Outcome of collaboration (individual v group requirements)
+        - Cites Lou, Abrami, & d’Apollonia (2001); meta-analysis; Jonassen, Lee, Yang, & Laffey (2005)
+    - Group composition (size, prior knowledge)
+        - Cites Lou, Abrami, & d’Apollonia (2001); meta-analysis
+    - Technology
+        - Cites Kirschner, Strijbos, Kreijns, & Beers (2004); Suthers, Vatrapu, Medina, Joseph, & Dwyer (2008); McGill, Nicol, Littlejohn, Gierson, Juster, & Ion (2005); Jonassen, Lee, Yang, & Laffey (2005)
+    - Task assignment based on transfer level
+        - Cites Jonassen, Lee, Yang, & Laffey (2005); Kirschner, Strijbos, Kreijns, & Beers (2004); Uribe, Klein, & Sullivan (2003); Yetter, Gutkin, Saunders, Galloway, Sobansky, & Song (2006)
+    - Group roles, processes and instructions
+        - Cites Campbell & Stasser (2006); De Wever, Van Winckel, & Valche (2006); Nussbaum (2005); Nussbaum & Kardash (2005)
+    - Time
+        - Cites Campbell & Stasser (2006)
+    - Team skills training
+        - Cites Prichard, Bizo, & Stratford (2006)
+    - Prior knowledge
+        - Cites Uribe, Klein, & Sullivan (2003)
+    - Incentives
+        - Cites Mayer (2007); Slavin, Hurley, & Chamberlain (2003)
+- SE 303: There is still a huge need for research in online group learning.
+    - Cites 2005 Jonassen, Lee, Yang, and Laffey
+- SH 250: Discussion ground rules > Read Brookfield & Preskill (2005)
 
 
 
@@ -1574,6 +1482,47 @@ Key to source legend:
 - SH 89: Provide moments for learners to reflect on their experiences to keep them motivated. Ask questions such as "What did you learn from this project?" and "What was the most valuable part of this assignment?" "How would you approach this differently in the future?"
 
 
+_File_
+
+
+- SB 118: Asking frequent questions can sustain learner attention and focus.
+- SE 99: Keep the directions and the exercise together. Do not separate them into two different screens.
+- SE 266: Provide step by step feedback for processes.
+    - Cites Corbalan, Paas, and Cuypers (2010); Shute, 2008
+- SB 222: Ask learners about specific steps of a process, and which concepts apply to that step.
+    - Cites Atkinson, Renkl, and Merrill, 2003
+- SH 194: Learners often fail to assess the task at hand, instead relying own their previous experiences. Learners often need assistance knowing how to assess tasks, and need feedback on task assessment.
+    - Cites Carey, Flower, Hayes, and others (1989)
+- SH 191: "To become self-directed learners, students must learn to assess the demands of the task, evaluate their own knowledge and skills, plan their approach, monitor their progress, and adjust their strategies as needed."
+- SH 192-193: There are essentially five cyclical steps to metacognition:
+    - a) Assess the task
+    - b) Evaluate the self
+    - c) Plan
+    - d) Apply and monitor
+    - e) Reflect
+- SH 205: Assess the learner's understand of the task first.
+- SB 318: Most of us are very poor at self-assessment, which hurts developing metacognitive skills.
+    - Cites Stone, 2000; Glenberg, Sanocki, Epstein, and Morris (1987); Eva, Cunnington, Reiter, Keane, and Norman (2004); Glenberg (1992); Violato and Luckyer (2006)
+- SB 321: Provide learners with explicit opportunities to practice their metacognitive skills.
+    - a) Ask learners to assess themselves
+    - b) Provide support during training
+    - c) Design training to support metacognitive skills
+- SB 365: To support mastery-based goals, assess both process and outcomes.
+- SE 361: When asking learners to assess a task, try one of the following techniques:
+    - Concurrent reporting (verbalize thoughts during)
+    - Retrospective reporting (verbalize thoughts after)
+    - Cued retrospective reporting (verbalize thoughts after, while recording)
+    - Critical decision method (learner interviews expert)
+    - Structured expert interview
+- SE 360: To help learners develop metacognitive skills, ask them to reflect on their experiences.
+- SH 209: Require learners to reflect on their experiences and keep a log of their work to help support development of strategies. Such questions as
+    - What did you learn?
+    - What do you need to wkro on?
+    - What would you do differently?
+    - How have you progressed?
+- SH 215: Scaffold learners in their metacognitive processes by starting with a ton of aids, and gradually weaning them off.
+
+
 
 
 ### Application: Peer review, rubrics, and scoring
@@ -1591,6 +1540,36 @@ Key to source legend:
 - SH 87: Providing rubrics can help learners plan the task and set positive expectations of their own performance, motivating them to complete the task.
 
 **Question**: _Can heuristics be effective? Can self-assessment with heuristics be effective?_
+
+
+_File_
+
+
+- SE 97-98: Keep feedback together with both the question and the responses. Explain the correct answer rather than simply stating which answer is correct.
+- SH 128: Targeted feedback helps learners to focus and greatly improves learning outcomes.
+    - Cites Rothkopf and Billington 1979
+- SH 129-130: Teachers can help target feedback more clearly by using a rubric, which supports deliberate practice.
+    - Cites Goodrich Andrade 2001; Nelson 1990
+- SH 137-138: Targeted and goal-directed feedback provides learners with a map.
+- SH 139-140: Feedback is more effective when it is specific rather than general.
+    - Cites Black & William, 1998; Cardelle & Corno, 1981; Balzer et al., 1989; McKendree, 1990
+- SH 140-141: Too much feedback can impose cognitive overload and hinder learning.
+    - Cites Lamburg, 1980; Shuman, 1979
+- SH 142 The most effective feedback tends to happen immediately; frequency is not as important as timeliness.
+    - Cites Hattie & Timperley, 2007; Traxler & Gernsbacher, 1992; Mathan & Koedinger, 2005
+- SH 145: Making goals explicit can help support deliberate practice via targeted feedback.
+- SH 149: Prioritize feedback to not overwhelm learners.
+- SH 150: Design for frequent feedback opportunities.
+- SH 151: Use peer feedback with very explicit guidelines and criteria.
+- SH 151: Require learners to use their prior feedback and explain how they used it in future work.
+- SB 214-215: Use explanatory feedback to help support building correct mental models.
+    - Cites Moreno 2004
+- SB 215-217: Support intrinsic (question specific) feedback with instructional feedback (why the outcome occurred).
+- SH 146: Rubrics can help support deliberate practice by showing learners where to focus.
+- SH 232: Rubrics > Read Stevens and Levi (2005)
+- SB 365: To support mastery-based goals, assess both process and outcomes.
+- SH 205: Include performance criteria with assignments to support metacognitive development.
+
 
 
 
@@ -1658,6 +1637,48 @@ Key to source legend:
 
 
 
+_File_
+
+
+- SB 116: To sustain learner attention, manage their fatigue. Alter between types of activities and build in regular breaks.
+- SB 119-120: Material pacing is critical to sustaining learner attention. A "relatively rapid pace" sustains attention.
+    - Cites Anderson & Torrey, 1995 and Brophy and Good, 1986
+- SH 213: Help learners to set realistic expectations of themselves to support motivation and metacognition.
+- SB 283: A problem-centered design meets the following criteria:
+    - A problem is presented in the intro
+    - Authentic tasks specific to the domain
+    - Problem is the "focal point" of teaching
+- SE 316, 318: Our low ability to self-assessment impacts our ability to make effective learning decisions
+    - Cites Stone, 2000; Glenberg, Sanocki, Epstein, and Morris (1987); Eva, Cunnington, Reiter, Keane, and Norman (2004); Violato and Lockyer (2006); Moos and Azevedo (2008)
+- SE 322-323: Make defaults available to learners when they are presented with choices.
+    - Cites Schnackenberg and Sullivan (2000)
+- SE 317: Learner satistifaction has a low correlation with learning outcomes.
+    - Cites Sitzmann, Brown, Casper, Ely, and Zimmerman (2008); Schnackenberg, Sullivan, Leader, and Jones (1998)
+- SE 311-313: In elearning, learners can be completely in control of their learning. There are three basic types:
+    - Content sequencing
+    - Pacing
+    - Learning support
+- SE 313: A few common learner controls:
+    - Menus
+    - Links
+    - Popups
+    - Linear navigation (back, next, pause, play, quit)
+    - Guided tours
+    - Linked objects
+- SE 319-322: Learners with experience should be given more control over their learning. Novices should be more directed.
+    - Cites Steinberg, 1989; Gay (1986); Young (1996); Lee and Lee (1991)
+- SE 323-327: Make learning control adaptive to the skill level of the learner.
+    - Cites (Kalyuga, 2005); Salden, Paas, Broers, and Van Merrienboer (2004); Corbalan, Kester, and van Merrienboer (2008); Kalyuga (2008); Salden, Aleven, Schwonke, and Renkl (2010)
+- SE 327-328: All learners should be given control over the pacing of the course.
+    - Cites Mayer and Chandler (2001), Mayer, Dow, and Mayer (2003), and Mayer and Jackson (2005); Tabbers and de Koeijer (2010)
+- SB 324: Learner control depends on their metacognitive skills. Novices should be provided with a recommended path and provide a default path early on.
+    - Cites Clark & Mayer, 2008; Schnackenberg and Sullivan (2000)
+
+
+
+
+
+
 ### Modules: Diagnostic assessment and knowledge spaces
 
 
@@ -1715,6 +1736,18 @@ Key to source legend:
 
 
 
+_File_
+
+- SB 364: To support mastery-based goals, measure learners against the learning objectives rather than each other.
+- SH 145: A diagnostic assessment helps to support deliberate practice by providing the right level of challenge.
+- SH 114: Diagnosing and correctly weak component skills will help learners to develop mastery.
+- SB 318: Most of us are very poor at self-assessment, which hurts developing metacognitive skills.
+    - Cites Stone, 2000; Glenberg, Sanocki, Epstein, and Morris (1987); Eva, Cunnington, Reiter, Keane, and Norman (2004); Glenberg (1992); Violato and Luckyer (2006)
+- SB 319: Learners are poor at assessing the style that best suits them.
+    - Cites Schnackenberg, Sullivan, Leader, and Jones (1998)
+
+
+
 
 ### Modules: Terminal assessment
 
@@ -1724,6 +1757,11 @@ Key to source legend:
 
 **Question**: _How does terminal assessment impact a student's long-term maintenance of memory?_
 
+
+_File_
+
+- SB 364: To support mastery-based goals, measure learners against the learning objectives rather than each other.
+- SH 139: There are two major types of feedback: formative and summative. Formative feedback tries to support the learner in future practiec, summative is the final assessment given.
 
 
 
@@ -1742,6 +1780,43 @@ Key to source legend:
 **Question**: _Is synchronous or asynchronous communication more effective?_
 
 
+_File_
+
+
+- SH 178-180: Course content can impact the learning environment. If only the majority view is shown, or the majority view dominates, this can adversely impact outcomes.
+    - Cites Marchesani and Adams (1992); Seymour and Hewitt (1997); Astin 1993
+- SE 184-188: A formal tone does not indicate the seriousness of the subject. Learners are more effective when they feel they are in a conversation with a partner. Social presence engages deeper cognitive processes.
+    - Cites Beck, McKeown, Sandora, Kucan, & Worthy, 1996; Mayer, 2005d; Moreno and Mayer 2000b, Moreno and Mayer 2004; Mayer, Fennell, Farmer, & Campbell 2004; Kartel 2010
+- SH 174-176: Stereotypes can be very damaging to the learning environment.
+    - Cites Steele & Aronson, 1995; Gonzales, Blanton, & Williams, 2002; Shih et al., 1999; Inzlicht & Ben-Zeev, 2000; Levy, 1996; Croizet & Claire, 1998; Major et al., 1998
+- SE 293: Group learning is more suitable when there is no single correct answer.
+    - Cites Jonassen, Lee, Yang, and Laffey (2005); Uribe, Klein, and Sullivan (2003)
+- SH 184: Establish feedback channels on the social learning environment.
+- SH 250: Discussion ground rules > Read Brookfield & Preskill (2005)
+- SH 171-174: There is a continuum between supportive and marginalizing learning environments.
+    - Cites DeSurra and Church (1994), focused on LGBT learners
+    - a) Explicitly marginalizing > hostile and unwelcoming
+    - b) Implicitly marginalizing > sending a message that minority-based discussions not welcome
+    - c) Implicitly centralizing > unplanned messages that validate minority-based perspectives
+    - d) Explicitly centralizing > minority-based perspectives are integrated
+    - Also cites (other groups) Hall, 1982; Hall & Sandler, 1984; and Sandler & Hall, 1986; Hall, 1982; Watson et al., 2002, and Hurtado et al., 1999); Pascarella and others (1997); Whitt and others (1999)
+- SH 166+: Social development is part of intellectual development. A positive self-identity is the goal of social development.
+    -  Cites Erikson, 1950; Marcia, 1966; (Cross, 1995), Kim, 1981; Hayes-Bautista, 1974; Kandel, 1986; Adams et al., 1997; Cass, 1979; Onken & Slaten, 2000
+- SH 167-170: The Hardiman and Jackson model of social development breaks up people into two groups; dominant and minority learners. Their development mirrors
+    - Cites Hardiman and Jackson 1992
+    - a) Early childhood: Naive, unconcerned with social groupings
+    - b) Messages are accepted about certain groups; minorities may adapt negative messages of their own group
+    - c) Messages are challenged, resisted. Dominant groups feel guilt, minority pride and zealousness
+    - d) Immersion, withdrawing to ones own grouping
+        - Cites Fries-Britt (2000); Beverly Daniel Tatum (1997); Helms (1993); D’Augelli (1994); Rankin (2003)
+    - e) Redefinition and Internalization, moving beyond majority/minority categories
+- SH 176-177: Tone can also impact the learning environment, even as early as the syllabus. Punitive, scolding, sarcasm, denigration, and ridicule will damage learning outcomes.
+    - Cites Ishiyama and Hartlaub (2002); Rubin (1985); Seymour and Hewitt (1997); Boice (1998)
+
+
+
+
+
 
 
 ### Community and Discussion: Mentoring
@@ -1756,6 +1831,19 @@ Key to source legend:
 **Question**: _What types of mentoring are most effective?_
 
 **Question**: _When is mentoring not effective?_
+
+
+_File_
+
+- SB 118-119: Instructor contact with the learner can increase engagement by about 10%.
+    - Cites Rosenshine and Stevens (1986)
+- SE 184-188: A formal tone does not indicate the seriousness of the subject. Learners are more effective when they feel they are in a conversation with a partner. Social presence engages deeper cognitive processes.
+    - Cites Beck, McKeown, Sandora, Kucan, & Worthy, 1996; Mayer, 2005d; Moreno and Mayer 2000b, Moreno and Mayer 2004; Mayer, Fennell, Farmer, & Campbell 2004; Kartel 2010
+- SH 177-178: Faculty-student interactions can help greatly to support learner motivation.
+    - Cites Astin (1993); Seymour and Hewitt (1997); Pascarella and Terenzini (1977)
+
+
+
 
 
 
@@ -1782,3 +1870,26 @@ Key to source legend:
 **Question**: _What methods can be used to determine learning outcomes of projects?_
 
 **Question**: _How do we know when a unit is effective or needs work?_
+
+
+## Games
+
+_File_
+
+
+- SE 373: Games are very popular in online learning.
+    - Cites Issenberg, McGaghie, Petrusa, Gordon, & Scalese, 2005; Anderson and Lawton (2009); Carson (2009)
+- SE 379: Games and simulations in online learning often do not support learning objectives.
+    - Cites Rieber (2005)
+- SE 381: The type of game (shooter, adventure, racing etc) should match the learning objective.
+    - Cites Van Eck (2007)
+- SE 382: When gaming to learn, make learning required to play the game.
+    - Cites Belanich, Sibley, and Orvis (2004)
+- SE 383: When using game for online learning, use the same principles to other forms of online learning; such as explanatory feedback and ask learners to explain results.
+    - Cites Belanich, Sibley, and Orvis, 2004; Issenberg, McGaghie, Petrusa, Gordon, & Scalese, 2005; Moreno (2004); Moreno and Mayer (2005); Mayer and Johnson (2010)
+- SE 386: When using games for online learning, avoid open architectures, and instead direct the learner.
+    - Cites (Mayer, 2004); De Jong (2011); Mayer, Mautone, and Prothero (2002); Rieber, Tzeng, and Tribble (2004)
+- SE 390-393: When using games for online learning, prefer simple games to manage cognitive load. Slowly add new features, adapt to prior knowledge, keep a good pacing, and conduct usability testing.
+    - Cites Carson (2009); Carroll (2000); Ju & Wagner, 1997; Mayer and Jackson (2005; Mayer and Johnson (2010; Holzinger, Kickmeier-Rust, Wassentheurer, and Hessinger (2009); Lazonder, Hagemans, and De Jong (2010); Lee, Plass, and Homer (2006)
+- SE 394: When using games for online learning, keep the game relevant to the objective.
+    - Cites Malone & Lepper, 1987
