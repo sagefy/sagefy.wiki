@@ -21,7 +21,7 @@
 - password
 - ip
 - notification settings
-- role
+- roles (array)
 - status
 - avatar
 
