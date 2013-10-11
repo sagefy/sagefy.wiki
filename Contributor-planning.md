@@ -18,6 +18,7 @@ At first, there will only be video information with multiple choice questions wi
 
 _Versioning_
 _Internationalization and Translation_
+_Notifications_
 
 ### Proposal
 - id
