@@ -26,6 +26,8 @@ _Versioning_
 - object_type
 - subject (title, name)
 - body (description)
+- type (create, update, delete)
+- fields (changes, updates)
 
 ### Component
 - id
