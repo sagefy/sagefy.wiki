@@ -16,9 +16,11 @@ At first, there will only be video information with multiple choice questions wi
 
 ## Contributor Models
 
-_Versioning_
-_Internationalization and Translation_
-_Notifications_
+- _Versioning_
+- _Internationalization and Translation_
+- _Notifications_
+- _Flagging_
+- _Discussion_
 
 ### Proposal
 - id
@@ -60,6 +62,8 @@ _Notifications_
 - submodule_ids (array)
 - -
 - and/or logic?
+- learner reviews
+- duration est
 
 ### Learning Objective
 - id
@@ -149,6 +153,7 @@ _Notifications_
 - proposal (information formats), assess (practice formats), evaluate (practice formats), plan (practice formats), act (practice formats), evaluate (practice formats), review (practice formats), reflect (practice formats)
 - rubrics
 - est duration
+- learner reviews
 
 ### Discussion
 - id
