@@ -1,5 +1,7 @@
 ## Ordering
 
+- √ Initial educational research
+    - [ ] Finish first draft of [[Survey of learning science research]]
 - √ Determine technological stacks
     - See [[Technology]]
 - √ Create a style guide for all UIs
