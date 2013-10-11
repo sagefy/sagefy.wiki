@@ -67,6 +67,9 @@ _Versioning_
 - modified
 - format
 - learning_objective_id
+- categories (worked example, application, motivational, compare and contrast...)
+- Internationalization?
+
 
 #### Information: Video Format
 - id
@@ -74,6 +77,9 @@ _Versioning_
 - modified
 - duration
 - url
+- - 
+- Question interjection?
+
 
 ### Practice
 - id
@@ -110,5 +116,13 @@ _Versioning_
 - Related Object?
 
 ## Contributor Screen Requirements
+
+Create Component
+- Five to eight minutes of information, 30-60 minutes of practice to bronze
+
+Create Edit Learning Objectives 
+- Three to five learning objectives
+- Allow subjectives
+- Reordering
 
 ## Contributor Wireframes
