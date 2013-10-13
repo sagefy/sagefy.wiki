@@ -2,10 +2,10 @@
 - _100 Things Every Designer Needs to Know About People_ by Weinschenk
 
 ## Learning Science
-- _Learning and Memory: From Brain to Behavior_ by Gluck, Mercado, Myers
-- _How Learning Works: Seven Research-Based Principles for Smart Teaching_ by Ambrose, Bridges, DiPietro, Lovett, Norman, Mayer
-- _Building Expertise: Cognitive Methods for Training and Performance Improvement_ by Ruth Clark
-- _e-Learning and the Science of Instruction_ by Clark, Mayer
+- [Learning and Memory: From Brain to Behavior](http://www.amazon.com/Learning-Memory-From-Brain-Behavior/dp/0716786540) by Gluck, Mercado, Myers
+- [How Learning Works: Seven Research-Based Principles for Smart Teaching](http://www.amazon.com/How-Learning-Works-Research-Based-Principles/dp/0470484101) by Ambrose, Bridges, DiPietro, Lovett, Norman, Mayer
+- [Building Expertise: Cognitive Methods for Training and Performance Improvement](http://www.amazon.com/Building-Expertise-Cognitive-Performance-Improvement/dp/0787988448) by Ruth Clark
+- [e-Learning and the Science of Instruction](http://www.amazon.com/Learning-Science-Instruction-Guidelines-Multimedia/dp/0470874309/ref=dp_ob_title_bk) by Clark, Mayer
 - [Educause](http://www.educause.edu/)
 
 ## Gamification
