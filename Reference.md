@@ -8,31 +8,19 @@
 - _e-Learning and the Science of Instruction_ by Clark, Mayer
 - [Educause](http://www.educause.edu/)
 
-### Item response theory, spaced learning
-
-### Knowledge spaces
-
 ## Gamification
 - [The Gamification of Education - Knewton](http://www.knewton.com/gamification-education/)
 - [Gamification 101 - Bunchball](http://www.bunchball.com/sites/default/files/downloads/gamification101.pdf)
 - [Gamification in Enterprise Technology](http://www.slideshare.net/Rypple/work-better-play-together-on-enterprise-gamification)
 - [Mozilla Open Badges](http://openbadges.org/)
 
-
-## Statistics
-
-## Data science and machine learning
+## Statistics, Data science and Machine learning
 
 - [Concurrent Editing Without Locking](http://jim-mcbeath.blogspot.com/2009/02/concurrent-editing-without-locking.html)
 
-## Natural language processing
-
-## APIs
-
-## Networks
-
 ## API Development
 - [Hypertext Application Language](http://stateless.co/hal_specification.html)
+- [RAML](http://raml.org/index.html)
 
 ## Web UI development
 - [W3C CSS2 documentation](http://www.w3.org/TR/CSS2/cover.html#minitoc)
