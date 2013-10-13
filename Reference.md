@@ -17,10 +17,13 @@
 ## Statistics, Data science and Machine learning
 
 - [Concurrent Editing Without Locking](http://jim-mcbeath.blogspot.com/2009/02/concurrent-editing-without-locking.html)
+- [Knewton Blog: 5 type of data in education](http://www.knewton.com/blog/knewton/from-jose/2013/07/18/big-data-in-education/)
+- [WikipediaProblems: How Do You Classify Everything?](http://www.theatlantic.com/technology/archive/2013/10/-wikipediaproblems-how-do-you-classify-everything/280178/)
 
 ## API Development
 - [Hypertext Application Language](http://stateless.co/hal_specification.html)
 - [RAML](http://raml.org/index.html)
+- [Knewton Tech Blog](http://www.knewton.com/tech/blog/)
 
 ## Web UI development
 - [W3C CSS2 documentation](http://www.w3.org/TR/CSS2/cover.html#minitoc)
