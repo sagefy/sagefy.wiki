@@ -15,6 +15,7 @@
 - [The Gamification of Education - Knewton](http://www.knewton.com/gamification-education/)
 - [Gamification 101 - Bunchball](http://www.bunchball.com/sites/default/files/downloads/gamification101.pdf)
 - [Gamification in Enterprise Technology](http://www.slideshare.net/Rypple/work-better-play-together-on-enterprise-gamification)
+- [Mozilla Open Badges](http://openbadges.org/)
 
 
 ## Statistics
@@ -29,8 +30,12 @@
 
 ## Networks
 
-## Web development
+## API Development
+- [Hypertext Application Language](http://stateless.co/hal_specification.html)
+
+## Web UI development
 - [W3C CSS2 documentation](http://www.w3.org/TR/CSS2/cover.html#minitoc)
+- [Responsive Elements](http://kumailht.com/responsive-elements/)
 
 ## Marketing
 - [Online Marketing Tips for Nonprofits - Moz](http://moz.com/blog/online-marketing-tips-for-nonprofits)
