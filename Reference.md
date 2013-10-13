@@ -6,6 +6,7 @@
 - _How Learning Works: Seven Research-Based Principles for Smart Teaching_ by Ambrose, Bridges, DiPietro, Lovett, Norman, Mayer
 - _Building Expertise: Cognitive Methods for Training and Performance Improvement_ by Ruth Clark
 - _e-Learning and the Science of Instruction_ by Clark, Mayer
+- [Educause](http://www.educause.edu/)
 
 ### Item response theory, spaced learning
 
