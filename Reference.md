@@ -20,6 +20,9 @@
 - [Knewton Blog: 5 type of data in education](http://www.knewton.com/blog/knewton/from-jose/2013/07/18/big-data-in-education/)
 - [WikipediaProblems: How Do You Classify Everything?](http://www.theatlantic.com/technology/archive/2013/10/-wikipediaproblems-how-do-you-classify-everything/280178/)
 
+## Data Visualization
+- [Interactive Data Visualization for the Web](http://chimera.labs.oreilly.com/books/1230000000345/index.html) by Scott Murray
+
 ## API Development
 - [Hypertext Application Language](http://stateless.co/hal_specification.html)
 - [RAML](http://raml.org/index.html)
