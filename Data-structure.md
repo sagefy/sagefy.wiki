@@ -94,12 +94,13 @@
 - **Application** (Projects)
     - Individual, collaborative, or team.
     - Basic layout:
-        - **Proposal**: Provide the learner with a description of the task.
-        - **Comprehension**: Assess the learner's understanding of the task.
+        - **Propose**: Provide the learner with a description of the task.
+        - **Assess**: Assess the learner's understanding of the task.
         - **Plan**: Ask the learner to evaluate the task, break it into parts, and form a plan.
         - **Action**: Have learner implement their plan.
         - **Review**: Have the learner evaluate other's work on the same task.
-        - **Reflection**: Invite learner to review own work against peer reviews. Invite learner to reflection on project experience and discuss and rate application project quality.
+        - **Result**: Invite learner to review own work against peer reviews.
+        - **Reflect**: Invite learner to reflection on project experience and discuss and rate application project quality.
     - Not all steps are required.
     - Proposal, analysis, evaluation, review, and reflection can all use practice question formats.
     - Action can also use practice question formats.
