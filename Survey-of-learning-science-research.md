@@ -39,7 +39,6 @@ Key to source legend:
 * * *
 
 
-### To put into questions:
 
 
 
@@ -49,7 +48,46 @@ Key to source legend:
 
 
 
-
+- SH 160+: The chickering model of student development accounts for factors beyond content.
+    - a) Competence
+    - b) Emotions
+    - c) Autonomy
+    - d) Self-identity
+    - e) Relationships
+    - f) Purpose
+    - g) Integrity
+    - Cites Chickering (1969); Howe & Strauss, 2000; Chickering & Reisser, 1993; Ambrose et al., 1997; Hall, 1982
+- SH 163+: The Perry model of intellectual development demonstrates the process often learners go through to attain expertise.
+    - a) Stage one: Everything is right or wrong, black or white, true or untrue
+    - b) Stage two: Everything is an opinion, subjective, everything is equal
+    - c) Stage three: Not all opinions are equal, some are more developed than others
+    - d) Stage four: Commitment to a foundation, informed and nuanced
+    - Cites Perry (1968); Belenky et al., 1986; Baxter-Magolda, 1992; Kohlberg (1976) and Gilligan (1977
+- SB 233-234: Transfer of learning is rare.
+    - Cites Haskell 2001
+- SB 238-239: The environment of the expected performance must support transfer of learning.
+    - Cites Haskell 2001; Independent Commission Report, 1991
+- SB 239-240, 242: General problem solving activities do not improve problem solving in other contexts.
+    - Cites Mayer, 1999, 2004; Mayer and Wittrock 1996
+- SB 243-247: Transfer exists at a variety of levels. There can be no transfer, near transfer (near-identical), moderate transfer (routine), and far transfer (adaptive).
+    - Cites Bransford et al 2006, Weisberg 2006
+- SB 248-249: Transfer is highly dependent on expertise; intelligence and talent are not significant factors.
+    - Cites Schraw, 2006; Cattell 1943; Neitfeld, Finney, Schraw, & McCrudden, 2007
+- SH 181-182: Examine your own assumptions about learners.
+- SH 191: One of the greatest challenges of learning is managing one's own learning.
+    - Cites Pascarella & Terenzini, 2005
+- SH 192: Many models exist to describe metacognitive learning. All of which describe processes to monitor and control learning.
+    - Cites Brown et al., 1983; Butler, 1997; Pintrich, 2000; Winne & Hadwin, 1998; Zimmerman, 2001
+- SB 338: Motivation is very important to learning outcomes.
+    - Cites Means, Jonassen, & Dwyer, 1997
+- SB 342: Learner place value into their goals, and can be grouped as attainment, intrinsic, or utility.
+- SB 342-343: The belief that you can accomplish your goal and are in control of it will greatly improve learning outcomes.
+    - Cites Robbins, Lauver, Le, Davis, Langley, & Carlstrom, 2004
+- SB 343-344: The type of learner interest in the goal will impact how the learner approaches their goal.
+    - Cites Eccles and Wigfield (2002); Hidi and Renninger (2006); Dickey (2005); Thiagarajan, 2006; Wacker & Silverman, 2003
+- SB 348: Learner goals have a few dimensions: Challenge, Focus, Target, Achievement Orientation, & Drivers.
+- SB 352-353: Intrinsic goals lead to better commitment to the goal.
+    - Cites Greene & Azevedo, 2007; Vansteenkiste, Simons, Lens, Soenens, Matos, and Lacante (2004)
 
 
 #### Learning Objectives
@@ -59,18 +97,76 @@ Key to source legend:
 
 #### Information
 
+- SB 144-145: Asking and answering questions about relevant prior knowledge will activate it. You can also ask learners to form their own questions. Particularly, rendering the relationships between prior knowledge is effective (concept maps).
+    - Cites Pressley, Wood, Woloshyn, Martin, King, & Menke, 1992; Gurlitt, Renkl, Motes, and Hauser 2006
+- SB 145-148: Use "comparative advance organizers" to activate prior knowledge. This is a presentation that relates new information to existing information. An effective organizer explicitly links concepts.
+    - Cites Ausubel & Youssef, 1963; Mayer and Wittrock 2006; Mayer, 1983; Kloster and Winne 1989
+- SB 155-158: Avoid activating inappropropriate prior knowledge, such as seductive details. They can severely hinder learning.
+    - Cites Garner, Gillingham, & White, 1989; Mayer 2005; Clark & Mayer, 2008; Harp and Mayer 1998
+- SB 158: If the learners already have the prior knowledge, activating it might not be necessary.
+    - Clark, Nguyen, & Sweller, 2006
+- SH 106: Not all reductions to cognitive load promote learning; learners need to fully use their cognitive capacity on the task at hand rather than being distracted.
+    - Cites Paas, Renkl, & Sweller, 2003, 2004
+- SE 191-194: Teaching agents improve learning outcomes.
+    - Cites Cassell, Sullivan, Prevost, & Churchill, 2000; Graesser, Jeon, & Duffy, 2008; Moreno, 2005; Moreno, Mayer, Spires, & Lester, 2001; Atkinson, 2002; Atkinson, Mayer, & Merrill, 2005; Rickel & Johnson, 2000; Lester, Towns, Callaway, Voerman, & Fitzgerald, 2000; Atkinson, 2002; Graesser, Jeon, & Duffy, 2008; Moreno, 2005; Moreno & Mayer, 2000b; Moreno, Mayer, Spires, & Lester, 2001; Wouters, Paas, & van Merrienboer, 2008
+- SE 189: Learners tend to learn better from male or female voices based on the stereotype of the subject (tech, relationships...); some contradictory evidence exists.
+    - Cites Nass & Brave, 2005;  Linek, Gerjets, and Scheiter 2010
+- SE 188: People interact with computers as if they are human. Human voices do better than machine voices.
+    - Cites Reeves and Nass 1996; Mayer, Sobko, and Mautone 2003; Atkinson, Mayer, and Merrill 2005; Nass and Brave 2005
+- SE 212-218: Before presenting processes, present the key concepts of the lesson first.
+    - Cites Clark and Kwinn, 2007; Mayer, Mathias, and Wetzell, 2002; Kester, Kirshner, & van Merrienboer, 2006; Pollock, Chandler, & Sweller, 2002
+- SE 188: A casual tone does not have to be overly personal, it only has to be conversational.
+- SE 195: Learning agents do not need to be realistic; their behaviors are important however.
+    - Cites Moreno, Mayer, Spires, & Lester, 2001; Craig, Gholson, & Driscoll, 2002; Lusk and Atkinson 2007; Louwerse, Graesser, McNamara, and Lu 2009
+- SE 195-196: Learning agents need a realistic voice.
+    - Cites Moreno, Mayer, Spires, & Lester, 2001; Moreno & Mayer, 2004; Moreno and Mayer, 2000b; Atkinson, 2002; Atkinson, Mayer, and Merrill, 2005
+- SE 197-201: Make the author of the content visible to the learner. This aids learner motivation.
+    - Cites Nolen, 1995; Paxton, 2002; Beck, McKeown, Sandora, Kucan, and Worthy, 1996; Inglese, Mayer, & Rigotti, 2007
+- SE 207-212: Break up large blocks of content into small, learner-controlled segments. Continuous presentation leads to cognitive overload.
+    - Cites Moreno and Mayer, 1999a; Mayer and Chandler 2001; Moreno, 2007; Mayer, Dow, & Mayer, 2003; Schar and Zimmermann 2007
+- SB 178-181: Use a conversational language and learning agent to support building mental models.
+    - Cites Clark and Mayer 2008; Moreno and Mayer 2000b, 2004
+- SB 181-182: Learning agents do not have to be realistic to be effective.
+    - Cites Moreno, Mayer, Spires, & Lester, 2001
+- SB 189-191: Show how processes work to help build mental models.
+    - Cites Kieras and Bovair, 1984
+- SB 191-192: Experts often do not need the cognitive support to build mental models that novices require.
+    - Cites Mayer and Gallini 1990; Kalyuga, Ayers, Chandler, and Sweller 2003
+- SB 226-227: Note taking, and other purely behavioral activities, often removes focus from the learning event, and should be minimized. Instead, offer notes at the end of the lecture. Encourage elaborate rehearsal after lecture instead of route memorization.
+    - Cites Kiewra, 1989; Kobayashi, 2005; Benton, Kiewra, Whitefill, and Dennison 1993
+- SB 255: When teaching procedures, mimic the context of application.
+- SB 260: To promote moderate transfer, show how the specifics of the procedure can be generalized.
+    - Cites Mayer 2002
+- SB 260-262: To promote moderate transfer, teach how it works at the steps of the procedure.
+    - Cites Kieras and Bovair 1984
+- SB 268-269: To promote far transfer, integrate why's and how's into the training.
+    - Cites Van Gog, Paas, and van Merrienboer 2004
+- SH 182: Avoid messages that suggest low-ability of the learner.
+- SH 211: Show learners multiple strategies to the same issue to support metacogntive development.
+- SH 214: Show learners your own metacognitive processes.
+- SH 230: Concept Maps > Read Novak (1998)
+- SB 345: Highly emotional appeals tend to not motivate learners, or can distract them.
+    - Cites Clark & Mayer, 2008; Sadoski, Goetz, & Rodriguez, 2000; Schraw & Lehman, 2001
+- SB 362: To support self-confidence, include learning agents that describe their strategies.
+
+
 
 
 #### Information: Analogies and examples
 
-
+- SH 110: Structured comparisions promote transfer of knowledge to various contexts.
+    - Cites Loewenstein, Thompson, and Gentner 2003; Gentner, Holyoak, & Kokinov, 2001; Catrambone & Holyoak, 1989; Holyoak & Koh, 1987; Klahr & Carver, 1988; Biederman & Shiffrar, 1987; Brown & Kane, 1988
+- SH 118: Use compare and contrast to help learners transfer knowledge to appriopriate contexts.
 
 
 
 
 #### Information: Formats
 
-
+- SE 153-159: Do not add extra audio, such as background music or sound effects. It will not improve engagement and it will increase cognitive load.
+    - Cites Bishop, Amankwaita, and Cates (2008); Mayer & Johnson, 2010; Svetcov, 2000; Dewey 1913; Moreno and Mayer 2000a; Knez and Hygge 2002; Ransdell and Gilroy 2001
+- SB 255-257: To promote transfer to specific context, use simulations of that context.
+    - Cites Issenberg 2005
 
 
 
@@ -81,6 +177,40 @@ Key to source legend:
 
 #### Practice
 
+- SH 106: Not all reductions to cognitive load promote learning; learners need to fully use their cognitive capacity on the task at hand rather than being distracted.
+    - Cites Paas, Renkl, & Sweller, 2003, 2004
+- SH 107: Asking learners to apply their knowledge promotes near- and far-transfer. Transfer, by human nature, is not automatic and less likely to work when the contexts vary more.
+    - Cites Singley & Anderson, 1989; McKeough, Lupart, & Marini, 1995; Thorndike & Woodworth, 1901; Reed, Ernst, & Banerji, 1974; Singley, 1995; Cognition and Technology Group at Vanderbilt, 1994; Singley & Anderson, 1989; Holyoak & Koh, 1987
+- SH 107: Learners often fail to apply knowledge to contexts due to context dependence of their knowledge.
+    - Cites Mason Spencer & Weisberg, 1986; Perfetto, Bransford, & Franks, 1983
+- SH 109: Learners are more capable of applying knowledge when they can "combine concrete experience within particular contexts and abstract knowledge that crosscuts contexts". Practicing knowledge in multiple contexts promotes application and far-transfer.
+    - Cites Schwartz et al., 1999; Judd, 1908; Gick & Holyoak, 1983
+- SH 147: Set expectations for how much practice is necessary to achieve the goal.
+- SH 115: Practice to the point of fluency is required before attempting application of knowledge.
+- SH 119: "Specify Context and Ask Students to Identify Relevant Skills or Knowledge" and "Specify Skills or Knowledge and Ask Students to Identify Contexts in Which They Apply"
+- SH 133-136: Effective practice requires both quality and quantity. Often, beginning students are given too great a challenge, while advanced learners are given too little challenge.
+    - Cites Healy, Clawson, & McNamara, 1993; Martin, Klein, & Sullivan, 2007
+- SB 168-169: Activities that focus on behavior do not produce as quality of results as a focus on cognitive processes.
+    - Cites Craig et al 2006
+- SB 199-200: Simluations can greatly improve longer term learning outcomes.
+    - Cites Taylor and Chi, 2006
+- SB 212: Behavioral activity can actually interfere with learning, such as asking learning to generate their own organizers.
+    - Cites Stull and Mayer 2007
+- SB 217-219: Instead of focusing on fact-based questions, ask questions that connect information to help build mental models.
+    - Cites Gall & Artero-Bonare, 1995
+- SB 220-221: Ask learners to explicitly explain the concepts in their own words.
+    - Cites De Bruin, Rikers, and Schmidt 2007
+- SB 263-265: To promote far transfer, practice in a variety of contexts.
+    - Cites Paas and van Merrienboer 1996; Quilici and Mayer 1996
+- SE 259: There is a power law to practice, the benefits diminish with more practice.
+    - Cites Crossman, 1959; Rosenbaum, Carlson, & Gilmore, 2001
+- SE 260-261: The amount of practice needs to reflect how critical the task is.
+    - Cites Schnackenberg, Sullivan, Leader, & Jones, 1998; Schnackenberg & Sullivan, 2000
+- SB 350: Finding the right level of challenge for the learner's goal is critical to motivation.
+    - Cites Locke and Latham’s (2002); (Malone & Lepper, 1987)
+- SB 351-352: Focusing on mastery rather than performance leads to better learning strategies.
+    - Cites Schunk and Zimmerman (2006)
+- SB 360: To support self-confidence, provide tasks at the right challenge.
 
 
 
@@ -93,7 +223,13 @@ Key to source legend:
 
 #### Practice Feedback
 
-
+- SE 188: People interact with computers as if they are human. Human voices do better than machine voices.
+    - Cites Reeves and Nass 1996; Mayer, Sobko, and Mautone 2003; Atkinson, Mayer, and Merrill 2005; Nass and Brave 2005
+- SB 364-365: To support mastery-based goals, encourage learners to attribute success and failure to things within their control.
+- SE 266: Focus learner attention to the task rather than themselves. “Praise usually contains little task-related information and is rarely converted into more engagement, commitment to the learning goals, enhanced self-efficacy, or understanding about the task”
+    - Cites Hattie and Gan (2011), Shute (1998), and Kluger and DeNisi (1996); Hattie and Gan (2011)
+- SH 180: Support uncertainy and ambiguity. Resist a single fact or correct answer.
+- SH 212: Directly intervene on student's beliefs about their own learning to support the idea that they are in control of their learning.
 
 
 
@@ -101,11 +237,36 @@ Key to source legend:
 #### Practice Sets
 
 
+- SH 102: Whole-task practice is preferable to componetization if the task is either simple or if the task can't be broken down.
+    - Cites Wightman & Lintern, 1985; Naylor & Briggs, 1963; Teague, Gittelman, & Park, 1994
+- SH 102: Usually, building component skills and then combining them is more effective that whole-task practice. The skill level of the learner will greatly impact how much break-down is needed.
+    - Cites White & Frederickson, 1990; Wightman & Lintern, 1985; Salden, Paas, & van Merrienboer, 2006; Clarke, Ayres, & Sweller, 2005; Kalyuga, Ayres, Chandler, & Sweller, 2003
+- SB 287-289: Problem-based learning: focused around investigation of a case. There are four criteria:
+    - Student-centered
+    - Problem presented first, before anything else
+    - Small group work to investigate
+    - Problem used to identify knowledge needed
+    - Cites Hmelo-Silver 2004, Norman 2004; Schmidt & Moust, 2000; Dochy, Segers, Van den Bossche, & Gijbels, 2003; Mamede, Schmidt, and Norman (2006)
+- SB 304: Some of the issues with problem-centered instruction include problem quality (cites Schmidy and Moust 2000), not enough supports, and no opportunites for reflection or collaboration.
+- SB 294: Four Component Instructional Design:
+    - a) Far-transfer tasks
+    - b) Supportive information
+    - c) Near-transfer tasks
+    - d) Drill and practice
+    - Cites Van Merrienboer (1997) and van Merrienboer and Kester (2005); van Merrienboer, Kester, & Paas, 2006; van Merrienboer & Sweller, 2005, Nadolski and others (2001)
+- SH 212: Teach learners there is more to learning than memorizing facts, that there is declarative knowledge, procedural knowledge, and contextual knowledge.
+- SH 118: Ask learners to take an idea and generalize it over various contexts.
+- SH 118: Use compare and contrast to help learners transfer knowledge to appriopriate contexts.
+- SB 243: Transfer is not hopeless. If learning are asked to explain reasoning, given good organizational knowledge, and shown multiple contexts, transfer is much more likely to happen.
+    - Cites Mayer & Wittrock, 2006
+- SB 260-262: To promote moderate transfer, teach how it works at the steps of the procedure.
+    - Cites Kieras and Bovair 1984
 
 
 
 #### Practice Review and Spaced Learning
 
+- SH 146: Find opportunities to build more, and smaller scale, practice into the course.
 
 
 
@@ -113,24 +274,128 @@ Key to source legend:
 
 #### Application
 
+- SH 95: "To develop mastery, students must acquire component skills, practice integrating them, and know when to apply what they have learned."
+- SH 106: Not all reductions to cognitive load promote learning; learners need to fully use their cognitive capacity on the task at hand rather than being distracted.
+    - Cites Paas, Renkl, & Sweller, 2003, 2004
+- SH 107: Asking learners to apply their knowledge promotes near- and far-transfer. Transfer, by human nature, is not automatic and less likely to work when the contexts vary more.
+    - Cites Singley & Anderson, 1989; McKeough, Lupart, & Marini, 1995; Thorndike & Woodworth, 1901; Reed, Ernst, & Banerji, 1974; Singley, 1995; Cognition and Technology Group at Vanderbilt, 1994; Singley & Anderson, 1989; Holyoak & Koh, 1987
+- SH 107: Learners often fail to apply knowledge to contexts due to context dependence of their knowledge.
+    - Cites Mason Spencer & Weisberg, 1986; Perfetto, Bransford, & Franks, 1983
+- SH 109: Learners are more capable of applying knowledge when they can "combine concrete experience within particular contexts and abstract knowledge that crosscuts contexts". Practicing knowledge in multiple contexts promotes application and far-transfer.
+    - Cites Schwartz et al., 1999; Judd, 1908; Gick & Holyoak, 1983
+- SB 315: Routine expertise focuses on solving problems based on existing schemas. Adaptive expertise can reform schemas to problems.
+- SB 287-289: Problem-based learning: focused around investigation of a case. There are four criteria:
+    - Student-centered
+    - Problem presented first, before anything else
+    - Small group work to investigate
+    - Problem used to identify knowledge needed
+    - Cites Hmelo-Silver 2004, Norman 2004; Schmidt & Moust, 2000; Dochy, Segers, Van den Bossche, & Gijbels, 2003; Mamede, Schmidt, and Norman (2006)
+- SB 304: Some of the issues with problem-centered instruction include problem quality (cites Schmidy and Moust 2000), not enough supports, and no opportunites for reflection or collaboration.
+- SB 294: Four Component Instructional Design:
+    - a) Far-transfer tasks
+    - b) Supportive information
+    - c) Near-transfer tasks
+    - d) Drill and practice
+    - Cites Van Merrienboer (1997) and van Merrienboer and Kester (2005); van Merrienboer, Kester, & Paas, 2006; van Merrienboer & Sweller, 2005, Nadolski and others (2001)
+- SH 212: Teach learners there is more to learning than memorizing facts, that there is declarative knowledge, procedural knowledge, and contextual knowledge.
+- SB 235-237: There are four major reasons why transfer of learning fails:
+    - 1) Poor organizational knowledge
+    - 2) Lack of specific creativity training
+    - 3) Not training why things are, just how
+    - 4) Not trained in context
+    - Cites Gick & Holyoak, 1980, 1983
+- SH 115: Practice to the point of fluency is required before attempting application of knowledge.
+- SB 199-200: Simluations can greatly improve longer term learning outcomes.
+    - Cites Taylor and Chi, 2006
+- SB 212: Behavioral activity can actually interfere with learning, such as asking learning to generate their own organizers.
+    - Cites Stull and Mayer 2007
+- SB 220-221: Ask learners to explicitly explain the concepts in their own words.
+    - Cites De Bruin, Rikers, and Schmidt 2007
+- SB 240-241, 242: Knowledge and skills tend to be context-specific.
+    - Cites Haskell 2001, Thorndike and Woodworth 1901
+- SB 243: Transfer is not hopeless. If learning are asked to explain reasoning, given good organizational knowledge, and shown multiple contexts, transfer is much more likely to happen.
+    - Cites Mayer & Wittrock, 2006
+- SB 263-265: To promote far transfer, practice in a variety of contexts.
+    - Cites Paas and van Merrienboer 1996; Quilici and Mayer 1996
+- SH 180: Support uncertainy and ambiguity. Resist a single fact or correct answer.
+- SH 181: Ask learners to give evidence of their opinions to foster a more supportive learning environment.
+- SH 207: Try assignments where either learners are asked to a) only form a plan or b) implement a plan already provided.
+- SH 207: Make planning an explicit part of the assignment.
+- SH 208: Give learners a self-correction heuristic before submission to help support their metacognitive development.
+- SB 282: Problem-based learning is actually quite old.
+    - Cites Dewey (1916)
+- SB 283: Problem-centered design promotes transfer
+- SB 284: Learners rate problem-centered design more highly
+    - Cites Vernon and Blake (1993)
+- SB 284: Problems prompt learners to engage
+- SB 285: Problem-centered design can cause cognitive overload to novices
+    - Cites Kirschner, Sweller, & Clark. 2006
+- SB 285: Problem-centered design helps to integrate knowledge
+- SB 290: Problem-based learning doesn't yield better factual knowledge, but learners like it better and learn better problem sovling skills.
+    - Cites Dochy, Segers, Van den Bossche, & Gijbels, 2003; Hmelo-Silver 2004; Dolmans and Schmidt (2006)
+- SB 291-294: For problem-based learning, the problem should be open-ended, expert-guided, specified group tasks, available resources
+    - Cites Hmelo-Silver (2004); Dolmans and Schmidt (2006); Mamede, Schmidt, and Norman (2006); Kumta, Psang, Hung, and Chenge (2003)
+- SB 296: Four Component Instructional Design can impose cognitive overload.
+    - Cites van Merrienboer, Kester, and Paas (2006)
+- Case based learning
+    - Cites Srinivasan, Wilkes, Stevenson, Nguyen, & Slavin, 2007
+- SB 299: Sherlock > Read Gott & Lesgold, 2000
+- SB 300: Low complexity problem-based learning can be more practical and still effective.
+- SB 301: Other examples of problem based learning: cognitive task analysis (Cites Feldon 2007), simulation (cites Ericsson 2006), focusing on problem-solving processes.
+
 
 
 
 #### Application Individual v group work
 
-
+- SH 131: Teachers who regularly adjust the challenge level at the group level improve learning outcomes.
+    - Cites Clarke, Ayres, and Sweller 2005
 
 
 
 
 #### Application Process
 
+- SH 210-211: Ask learners to complete a "exam wrapper" to evaluate their own study skills. Ask learners:
+    - What type of errors do you make?
+    - How did you study?
+    - What would you do differently?
+- SB 364-365: To support mastery-based goals, encourage learners to attribute success and failure to things within their control.
+- SB 320: Metacognitive skills are not hopeless.
+    - Cites Hacker, Bol, Horgan, and Rakow (2000)
+- SB 324: Supporting metacognitive skills improves transfer.
+    - Cites Azevedo and Cromley, 2004
+- SB 327-328: Metacognitive skills are highly domain-specific.
+    - Cites Perkins & Saloman, 1989; Gott & Lesgold, 2000
+- SB 328: Experts vary greatly in their metacogntive processes; experts spend more time on analysis, planning, and verification whereas novices focus on exploring.
+    - Cites Schoenfeld, 1987
+- SB 330-331: Ask learners questions as they practice to develop their self-monitoring skills.
+- SB 331-332: To support metacognitive development, create an environment where mistakes are okay.
+    - Cites Gott & Lesgold, 2000
+- SB 316: Defines four components of metacognitive skills: a) setting goals, b) planning, 3) monitoring, and 4) making adjustments.
+    - Cites Greene and Azevedo (2007)
+- SH 195: People are generally weak at evaluating their own strengths and weaknesses. Novice learners are more likely to evaluate themselves poorly than experts. This interferes with metacognitive processes.
+    - Cites Dunning, 2007; Hacker et al., 2000
+- SH 196: Learners are just as likely to plan incorrectly as we are to underplan.
+    - Cites Chi et al., 1989; Hayes & Flower, 1986; Schoenfeld, 1987; Carey et al., 1989
+- SH 197-198: Learners should be prompted regularly, either by themselves or externally, "Is this plan working, or would something else work better?" This greatly supports metacognitive processes.
+    - Cites Chi et al., 1989; Bielaczyc, Pirolli, & Brown, 1995; Chi et al., 1994; Palinscar & Brown, 1984
+- SH 199: Good problems solvers change strategies more frequently.
+    - Cites National Research Council, 2001, p. 78; Hayes & Flower, 1986
+- SH 199: Many learners will stick to a moderately successful strategy rather than using a new strategy.
+    - Cites Fu & Gray, 2004
+- SH 206: Give learners opportunities in the course to evaluate themselves.
+- SH 212: Directly intervene on student's beliefs about their own learning to support the idea that they are in control of their learning.
 
 
 
 
 #### Application Peer review, Rubrics
 
+
+- SH 147: When there is a pattern of misinterpretation of the goals, explicitly show what you do not want.
+- SH 204: Be very explicit with assignments including the goals of the assignment.
+- SH 209-210: Have learners evaluate peer work to support their own metacognitive development. Ensure there is specific criteria for evaluation.
 
 
 
@@ -143,13 +408,30 @@ Key to source legend:
 
 #### Modules, Organization, and Integration
 
-
-
+- SH 95: "To develop mastery, students must acquire component skills, practice integrating them, and know when to apply what they have learned."
+- SH 100: Novices tend to have lower performance in part of lacking all the component skills.
+    - Cites Resnick, 1976; Lovett 2001
+- SH 108: Learner can fail to apply knowledge when their do not have a sufficient knowledge of the component skills.
+- SE 190: Polite wording improves learning, such as asking to continue instead of demanding it.
+    - Cites Brown and Levinson 1987; Mayer, Johnson, Shaw, and Sandhu 2006;  Wang, Johnson, Mayer, Rizzo, Shaw, and Collins 2008; McLaren, DeLeeuw, and Mayer 2011
+- SE 330: Provide maps of the site and course. Use a simple hierarchical structure.
+    - Cites Nilsson and Mayer (2002); Potelle and Rouet, 2003; Neiderhauser, Reynolds, Salmen, and Skolmoski (2000); Shapiro (2005, 2008)
+- SB 360-361: To support self-confidence, match the learning architecture (e.g. directed, guided discovery) to the learner's background.
+    - Cites Kalyuga 2007
+- SH 114: Review existing educational materials to discover ways to decompose tasks.
+- SH 117: Performance criteria should explicitly require component integration to promote transfer.
+- SH 147: Adjust the goals and criteria over the period of the course to the learners.
+- SH 149: Let learners also see their areas of strength and improvement to support motivation; learners are often unaware of their own progress.
+- SB 243: Transfer is not hopeless. If learning are asked to explain reasoning, given good organizational knowledge, and shown multiple contexts, transfer is much more likely to happen.
+    - Cites Mayer & Wittrock, 2006
+- SB 362: To support self-confidence, provide specific prerequisites.
 
 
 #### Diagnostic assessment and knowledge spaces
 
-
+- SH 108: Learner can fail to apply knowledge when their do not have a sufficient knowledge of the component skills.
+- SH 195: People are generally weak at evaluating their own strengths and weaknesses. Novice learners are more likely to evaluate themselves poorly than experts. This interferes with metacognitive processes.
+    - Cites Dunning, 2007; Hacker et al., 2000
 
 
 
@@ -161,12 +443,22 @@ Key to source legend:
 
 #### Discussion
 
+- SE 190: Polite wording improves learning, such as asking to continue instead of demanding it.
+    - Cites Brown and Levinson 1987; Mayer, Johnson, Shaw, and Sandhu 2006;  Wang, Johnson, Mayer, Rizzo, Shaw, and Collins 2008; McLaren, DeLeeuw, and Mayer 2011
+- SH 156: "As educators we are primarily concerned with fostering intellectual and creative skills in our students, but we must recognize that students are not only intellectual but also social and emotional beings, and that these dimensions interact within the classroom climate to influence learning and performance."
+- SH 157: "A negative climate may impede learning and performance, but a positive climate can energize students’ learning"
+    - Cites Pascarella & Terenzini, 1991
+- SH 182: Don't ask minorities to be spokespeople of their group. Focus on the individual
+- SH 182-183: Don't make learners feel anonymous; support the learning environment with involvement.
+- SH 183-184: To create a supportive social learning environment, establish ground rules for discussion.
+- SH 185-186: Address tensions early by turning discord into a learning opportunity. Encourage active listening.
 
 
 
 #### Mentoring
 
-
+- SH 131: One-on-one tutoring can greatly help teachers to identify a correct level of challenge for the learner.
+    - Cites Anderson, Corbett, Koedinger, & Pelletier, 1995; Bloom, 1984; Merrill, Reiser, Ranney, & Trafton, 1992
 
 
 
@@ -186,256 +478,6 @@ Key to source legend:
 
 
 ### To put into sections:
-
-- SB 144-145: Asking and answering questions about relevant prior knowledge will activate it. You can also ask learners to form their own questions. Particularly, rendering the relationships between prior knowledge is effective (concept maps).
-    - Cites Pressley, Wood, Woloshyn, Martin, King, & Menke, 1992; Gurlitt, Renkl, Motes, and Hauser 2006
-- SB 145-148: Use "comparative advance organizers" to activate prior knowledge. This is a presentation that relates new information to existing information. An effective organizer explicitly links concepts.
-    - Cites Ausubel & Youssef, 1963; Mayer and Wittrock 2006; Mayer, 1983; Kloster and Winne 1989
-- SB 155-158: Avoid activating inappropropriate prior knowledge, such as seductive details. They can severely hinder learning.
-    - Cites Garner, Gillingham, & White, 1989; Mayer 2005; Clark & Mayer, 2008; Harp and Mayer 1998
-- SB 158: If the learners already have the prior knowledge, activating it might not be necessary.
-    - Clark, Nguyen, & Sweller, 2006
-- SE 153-159: Do not add extra audio, such as background music or sound effects. It will not improve engagement and it will increase cognitive load.
-    - Cites Bishop, Amankwaita, and Cates (2008); Mayer & Johnson, 2010; Svetcov, 2000; Dewey 1913; Moreno and Mayer 2000a; Knez and Hygge 2002; Ransdell and Gilroy 2001
-- SH 95: "To develop mastery, students must acquire component skills, practice integrating them, and know when to apply what they have learned."
-- SH 100: Novices tend to have lower performance in part of lacking all the component skills.
-    - Cites Resnick, 1976; Lovett 2001
-- SH 102: Whole-task practice is preferable to componetization if the task is either simple or if the task can't be broken down.
-    - Cites Wightman & Lintern, 1985; Naylor & Briggs, 1963; Teague, Gittelman, & Park, 1994
-- SH 102: Usually, building component skills and then combining them is more effective that whole-task practice. The skill level of the learner will greatly impact how much break-down is needed.
-    - Cites White & Frederickson, 1990; Wightman & Lintern, 1985; Salden, Paas, & van Merrienboer, 2006; Clarke, Ayres, & Sweller, 2005; Kalyuga, Ayres, Chandler, & Sweller, 2003
-- SH 106: Not all reductions to cognitive load promote learning; learners need to fully use their cognitive capacity on the task at hand rather than being distracted.
-    - Cites Paas, Renkl, & Sweller, 2003, 2004
-- SH 107: Asking learners to apply their knowledge promotes near- and far-transfer. Transfer, by human nature, is not automatic and less likely to work when the contexts vary more.
-    - Cites Singley & Anderson, 1989; McKeough, Lupart, & Marini, 1995; Thorndike & Woodworth, 1901; Reed, Ernst, & Banerji, 1974; Singley, 1995; Cognition and Technology Group at Vanderbilt, 1994; Singley & Anderson, 1989; Holyoak & Koh, 1987
-- SH 107: Learners often fail to apply knowledge to contexts due to context dependence of their knowledge.
-    - Cites Mason Spencer & Weisberg, 1986; Perfetto, Bransford, & Franks, 1983
-- SH 108: Learner can fail to apply knowledge when their do not have a sufficient knowledge of the component skills.
-- SH 109: Learners are more capable of applying knowledge when they can "combine concrete experience within particular contexts and abstract knowledge that crosscuts contexts". Practicing knowledge in multiple contexts promotes application and far-transfer.
-    - Cites Schwartz et al., 1999; Judd, 1908; Gick & Holyoak, 1983
-- SH 110: Structured comparisions promote transfer of knowledge to various contexts.
-    - Cites Loewenstein, Thompson, and Gentner 2003; Gentner, Holyoak, & Kokinov, 2001; Catrambone & Holyoak, 1989; Holyoak & Koh, 1987; Klahr & Carver, 1988; Biederman & Shiffrar, 1987; Brown & Kane, 1988
-- SH 114: Review existing educational materials to discover ways to decompose tasks.
-- SH 115: Practice to the point of fluency is required before attempting application of knowledge.
-- SH 117: Performance criteria should explicitly require component integration to promote transfer.
-- SH 118: Ask learners to take an idea and generalize it over various contexts.
-- SH 118: Use compare and contrast to help learners transfer knowledge to appriopriate contexts.
-- SH 119: "Specify Context and Ask Students to Identify Relevant Skills or Knowledge" and "Specify Skills or Knowledge and Ask Students to Identify Contexts in Which They Apply"
-- SH 131: One-on-one tutoring can greatly help teachers to identify a correct level of challenge for the learner.
-    - Cites Anderson, Corbett, Koedinger, & Pelletier, 1995; Bloom, 1984; Merrill, Reiser, Ranney, & Trafton, 1992
-- SH 131: Teachers who regularly adjust the challenge level at the group level improve learning outcomes.
-    - Cites Clarke, Ayres, and Sweller 2005
-- SH 133-136: Effective practice requires both quality and quantity. Often, beginning students are given too great a challenge, while advanced learners are given too little challenge.
-    - Cites Healy, Clawson, & McNamara, 1993; Martin, Klein, & Sullivan, 2007
-- SH 146: Find opportunities to build more, and smaller scale, practice into the course.
-- SH 147: Set expectations for how much practice is necessary to achieve the goal.
-- SH 147: When there is a pattern of misinterpretation of the goals, explicitly show what you do not want.
-- SH 147: Adjust the goals and criteria over the period of the course to the learners.
-- SH 149: Let learners also see their areas of strength and improvement to support motivation; learners are often unaware of their own progress.
-- SE 188: A casual tone does not have to be overly personal, it only has to be conversational.
-- SE 188: People interact with computers as if they are human. Human voices do better than machine voices.
-    - Cites Reeves and Nass 1996; Mayer, Sobko, and Mautone 2003; Atkinson, Mayer, and Merrill 2005; Nass and Brave 2005
-- SE 189: Learners tend to learn better from male or female voices based on the stereotype of the subject (tech, relationships...); some contradictory evidence exists.
-    - Cites Nass & Brave, 2005;  Linek, Gerjets, and Scheiter 2010
-- SE 190: Polite wording improves learning, such as asking to continue instead of demanding it.
-    - Cites Brown and Levinson 1987; Mayer, Johnson, Shaw, and Sandhu 2006;  Wang, Johnson, Mayer, Rizzo, Shaw, and Collins 2008; McLaren, DeLeeuw, and Mayer 2011
-- SE 191-194: Teaching agents improve learning outcomes.
-    - Cites Cassell, Sullivan, Prevost, & Churchill, 2000; Graesser, Jeon, & Duffy, 2008; Moreno, 2005; Moreno, Mayer, Spires, & Lester, 2001; Atkinson, 2002; Atkinson, Mayer, & Merrill, 2005; Rickel & Johnson, 2000; Lester, Towns, Callaway, Voerman, & Fitzgerald, 2000; Atkinson, 2002; Graesser, Jeon, & Duffy, 2008; Moreno, 2005; Moreno & Mayer, 2000b; Moreno, Mayer, Spires, & Lester, 2001; Wouters, Paas, & van Merrienboer, 2008
-- SE 195: Learning agents do not need to be realistic; their behaviors are important however.
-    - Cites Moreno, Mayer, Spires, & Lester, 2001; Craig, Gholson, & Driscoll, 2002; Lusk and Atkinson 2007; Louwerse, Graesser, McNamara, and Lu 2009
-- SE 195-196: Learning agents need a realistic voice.
-    - Cites Moreno, Mayer, Spires, & Lester, 2001; Moreno & Mayer, 2004; Moreno and Mayer, 2000b; Atkinson, 2002; Atkinson, Mayer, and Merrill, 2005
-- SE 197-201: Make the author of the content visible to the learner. This aids learner motivation.
-    - Cites Nolen, 1995; Paxton, 2002; Beck, McKeown, Sandora, Kucan, and Worthy, 1996; Inglese, Mayer, & Rigotti, 2007
-- SE 207-212: Break up large blocks of content into small, learner-controlled segments. Continuous presentation leads to cognitive overload.
-    - Cites Moreno and Mayer, 1999a; Mayer and Chandler 2001; Moreno, 2007; Mayer, Dow, & Mayer, 2003; Schar and Zimmermann 2007
-- SE 212-218: Before presenting processes, present the key concepts of the lesson first.
-    - Cites Clark and Kwinn, 2007; Mayer, Mathias, and Wetzell, 2002; Kester, Kirshner, & van Merrienboer, 2006; Pollock, Chandler, & Sweller, 2002
-- SB 168-169: Activities that focus on behavior do not produce as quality of results as a focus on cognitive processes.
-    - Cites Craig et al 2006
-- SB 178-181: Use a conversational language and learning agent to support building mental models.
-    - Cites Clark and Mayer 2008; Moreno and Mayer 2000b, 2004
-- SB 181-182: Learning agents do not have to be realistic to be effective.
-    - Cites Moreno, Mayer, Spires, & Lester, 2001
-- SB 189-191: Show how processes work to help build mental models.
-    - Cites Kieras and Bovair, 1984
-- SB 191-192: Experts often do not need the cognitive support to build mental models that novices require.
-    - Cites Mayer and Gallini 1990; Kalyuga, Ayers, Chandler, and Sweller 2003
-- SB 199-200: Simluations can greatly improve longer term learning outcomes.
-    - Cites Taylor and Chi, 2006
-- SB 212: Behavioral activity can actually interfere with learning, such as asking learning to generate their own organizers.
-    - Cites Stull and Mayer 2007
-- SB 217-219: Instead of focusing on fact-based questions, ask questions that connect information to help build mental models.
-    - Cites Gall & Artero-Bonare, 1995
-- SB 220-221: Ask learners to explicitly explain the concepts in their own words.
-    - Cites De Bruin, Rikers, and Schmidt 2007
-- SB 226-227: Note taking, and other purely behavioral activities, often removes focus from the learning event, and should be minimized. Instead, offer notes at the end of the lecture. Encourage elaborate rehearsal after lecture instead of route memorization.
-    - Cites Kiewra, 1989; Kobayashi, 2005; Benton, Kiewra, Whitefill, and Dennison 1993
-- SB 233-234: Transfer of learning is rare.
-    - Cites Haskell 2001
-- SB 235-237: There are four major reasons why transfer of learning fails:
-    - 1) Poor organizational knowledge
-    - 2) Lack of specific creativity training
-    - 3) Not training why things are, just how
-    - 4) Not trained in context
-    - Cites Gick & Holyoak, 1980, 1983
-- SB 238-239: The environment of the expected performance must support transfer of learning.
-    - Cites Haskell 2001; Independent Commission Report, 1991
-- SB 239-240, 242: General problem solving activities do not improve problem solving in other contexts.
-    - Cites Mayer, 1999, 2004; Mayer and Wittrock 1996
-- SB 240-241, 242: Knowledge and skills tend to be context-specific.
-    - Cites Haskell 2001, Thorndike and Woodworth 1901
-- SB 243: Transfer is not hopeless. If learning are asked to explain reasoning, given good organizational knowledge, and shown multiple contexts, transfer is much more likely to happen.
-    - Cites Mayer & Wittrock, 2006
-- SB 243-247: Transfer exists at a variety of levels. There can be no transfer, near transfer (near-identical), moderate transfer (routine), and far transfer (adaptive).
-    - Cites Bransford et al 2006, Weisberg 2006
-- SB 248-249: Transfer is highly dependent on expertise; intelligence and talent are not significant factors.
-    - Cites Schraw, 2006; Cattell 1943; Neitfeld, Finney, Schraw, & McCrudden, 2007
-- SB 255: When teaching procedures, mimic the context of application.
-- SB 255-257: To promote transfer to specific context, use simulations of that context.
-    - Cites Issenberg 2005
-- SB 260: To promote moderate transfer, show how the specifics of the procedure can be generalized.
-    - Cites Mayer 2002
-- SB 260-262: To promote moderate transfer, teach how it works at the steps of the procedure.
-    - Cites Kieras and Bovair 1984
-- SB 263-265: To promote far transfer, practice in a variety of contexts.
-    - Cites Paas and van Merrienboer 1996; Quilici and Mayer 1996
-- SB 268-269: To promote far transfer, integrate why's and how's into the training.
-    - Cites Van Gog, Paas, and van Merrienboer 2004
-- SE 259: There is a power law to practice, the benefits diminish with more practice.
-    - Cites Crossman, 1959; Rosenbaum, Carlson, & Gilmore, 2001
-- SE 260-261: The amount of practice needs to reflect how critical the task is.
-    - Cites Schnackenberg, Sullivan, Leader, & Jones, 1998; Schnackenberg & Sullivan, 2000
-- SE 266: Focus learner attention to the task rather than themselves. “Praise usually contains little task-related information and is rarely converted into more engagement, commitment to the learning goals, enhanced self-efficacy, or understanding about the task”
-    - Cites Hattie and Gan (2011), Shute (1998), and Kluger and DeNisi (1996); Hattie and Gan (2011)
-- SH 156: "As educators we are primarily concerned with fostering intellectual and creative skills in our students, but we must recognize that students are not only intellectual but also social and emotional beings, and that these dimensions interact within the classroom climate to influence learning and performance."
-- SH 157: "A negative climate may impede learning and performance, but a positive climate can energize students’ learning"
-    - Cites Pascarella & Terenzini, 1991
-- SH 160+: The chickering model of student development accounts for factors beyond content.
-    - a) Competence
-    - b) Emotions
-    - c) Autonomy
-    - d) Self-identity
-    - e) Relationships
-    - f) Purpose
-    - g) Integrity
-    - Cites Chickering (1969); Howe & Strauss, 2000; Chickering & Reisser, 1993; Ambrose et al., 1997; Hall, 1982
-- SH 163+: The Perry model of intellectual development demonstrates the process often learners go through to attain expertise.
-    - a) Stage one: Everything is right or wrong, black or white, true or untrue
-    - b) Stage two: Everything is an opinion, subjective, everything is equal
-    - c) Stage three: Not all opinions are equal, some are more developed than others
-    - d) Stage four: Commitment to a foundation, informed and nuanced
-    - Cites Perry (1968); Belenky et al., 1986; Baxter-Magolda, 1992; Kohlberg (1976) and Gilligan (1977
-- SH 180: Support uncertainy and ambiguity. Resist a single fact or correct answer.
-- SH 181: Ask learners to give evidence of their opinions to foster a more supportive learning environment.
-- SH 181-182: Examine your own assumptions about learners.
-- SH 182: Avoid messages that suggest low-ability of the learner.
-- SH 182: Don't ask minorities to be spokespeople of their group. Focus on the individual
-- SH 182-183: Don't make learners feel anonymous; support the learning environment with involvement.
-- SH 183-184: To create a supportive social learning environment, establish ground rules for discussion.
-- SH 185-186: Address tensions early by turning discord into a learning opportunity. Encourage active listening.
-- SH 191: One of the greatest challenges of learning is managing one's own learning.
-    - Cites Pascarella & Terenzini, 2005
-- SH 192: Many models exist to describe metacognitive learning. All of which describe processes to monitor and control learning.
-    - Cites Brown et al., 1983; Butler, 1997; Pintrich, 2000; Winne & Hadwin, 1998; Zimmerman, 2001
-- SH 195: People are generally weak at evaluating their own strengths and weaknesses. Novice learners are more likely to evaluate themselves poorly than experts. This interferes with metacognitive processes.
-    - Cites Dunning, 2007; Hacker et al., 2000
-- SH 196: Learners are just as likely to plan incorrectly as we are to underplan.
-    - Cites Chi et al., 1989; Hayes & Flower, 1986; Schoenfeld, 1987; Carey et al., 1989
-- SH 197-198: Learners should be prompted regularly, either by themselves or externally, "Is this plan working, or would something else work better?" This greatly supports metacognitive processes.
-    - Cites Chi et al., 1989; Bielaczyc, Pirolli, & Brown, 1995; Chi et al., 1994; Palinscar & Brown, 1984
-- SH 199: Good problems solvers change strategies more frequently.
-    - Cites National Research Council, 2001, p. 78; Hayes & Flower, 1986
-- SH 199: Many learners will stick to a moderately successful strategy rather than using a new strategy.
-    - Cites Fu & Gray, 2004
-- SH 204: Be very explicit with assignments including the goals of the assignment.
-- SH 206: Give learners opportunities in the course to evaluate themselves.
-- SH 207: Try assignments where either learners are asked to a) only form a plan or b) implement a plan already provided.
-- SH 207: Make planning an explicit part of the assignment.
-- SH 208: Give learners a self-correction heuristic before submission to help support their metacognitive development.
-- SH 209-210: Have learners evaluate peer work to support their own metacognitive development. Ensure there is specific criteria for evaluation.
-- SH 210-211: Ask learners to complete a "exam wrapper" to evaluate their own study skills. Ask learners:
-    - What type of errors do you make?
-    - How did you study?
-    - What would you do differently?
-- SH 211: Show learners multiple strategies to the same issue to support metacogntive development.
-- SH 212: Directly intervene on student's beliefs about their own learning to support the idea that they are in control of their learning.
-- SH 212: Teach learners there is more to learning than memorizing facts, that there is declarative knowledge, procedural knowledge, and contextual knowledge.
-- SH 214: Show learners your own metacognitive processes.
-- SH 230: Concept Maps > Read Novak (1998)
-- SB 282: Problem-based learning is actually quite old.
-    - Cites Dewey (1916)
-- SB 283: Problem-centered design promotes transfer
-- SB 284: Learners rate problem-centered design more highly
-    - Cites Vernon and Blake (1993)
-- SB 284: Problems prompt learners to engage
-- SB 285: Problem-centered design can cause cognitive overload to novices
-    - Cites Kirschner, Sweller, & Clark. 2006
-- SB 285: Problem-centered design helps to integrate knowledge
-- SB 287-289: Problem-based learning: focused around investigation of a case. There are four criteria:
-    - Student-centered
-    - Problem presented first, before anything else
-    - Small group work to investigate
-    - Problem used to identify knowledge needed
-    - Cites Hmelo-Silver 2004, Norman 2004; Schmidt & Moust, 2000; Dochy, Segers, Van den Bossche, & Gijbels, 2003; Mamede, Schmidt, and Norman (2006)
-- SB 290: Problem-based learning doesn't yield better factual knowledge, but learners like it better and learn better problem sovling skills.
-    - Cites Dochy, Segers, Van den Bossche, & Gijbels, 2003; Hmelo-Silver 2004; Dolmans and Schmidt (2006)
-- SB 291-294: For problem-based learning, the problem should be open-ended, expert-guided, specified group tasks, available resources
-    - Cites Hmelo-Silver (2004); Dolmans and Schmidt (2006); Mamede, Schmidt, and Norman (2006); Kumta, Psang, Hung, and Chenge (2003)
-- SB 294: Four Component Instructional Design:
-    - a) Far-transfer tasks
-    - b) Supportive information
-    - c) Near-transfer tasks
-    - d) Drill and practice
-    - Cites Van Merrienboer (1997) and van Merrienboer and Kester (2005); van Merrienboer, Kester, & Paas, 2006; van Merrienboer & Sweller, 2005, Nadolski and others (2001)
-- SB 296: Four Component Instructional Design can impose cognitive overload.
-    - Cites van Merrienboer, Kester, and Paas (2006)
-- Case based learning
-    - Cites Srinivasan, Wilkes, Stevenson, Nguyen, & Slavin, 2007
-- SB 299: Sherlock > Read Gott & Lesgold, 2000
-- SB 300: Low complexity problem-based learning can be more practical and still effective.
-- SB 301: Other examples of problem based learning: cognitive task analysis (Cites Feldon 2007), simulation (cites Ericsson 2006), focusing on problem-solving processes.
-- SB 304: Some of the issues with problem-centered instruction include problem quality (cites Schmidy and Moust 2000), not enough supports, and no opportunites for reflection or collaboration.
-- SB 315: Routine expertise focuses on solving problems based on existing schemas. Adaptive expertise can reform schemas to problems.
-- SB 316: Defines four components of metacognitive skills: a) setting goals, b) planning, 3) monitoring, and 4) making adjustments.
-    - Cites Greene and Azevedo (2007)
-- SB 320: Metacognitive skills are not hopeless.
-    - Cites Hacker, Bol, Horgan, and Rakow (2000)
-- SB 324: Supporting metacognitive skills improves transfer.
-    - Cites Azevedo and Cromley, 2004
-- SB 327-328: Metacognitive skills are highly domain-specific.
-    - Cites Perkins & Saloman, 1989; Gott & Lesgold, 2000
-- SB 328: Experts vary greatly in their metacogntive processes; experts spend more time on analysis, planning, and verification whereas novices focus on exploring.
-    - Cites Schoenfeld, 1987
-- SB 330-331: Ask learners questions as they practice to develop their self-monitoring skills.
-- SB 331-332: To support metacognitive development, create an environment where mistakes are okay.
-    - Cites Gott & Lesgold, 2000
-- SE 330: Provide maps of the site and course. Use a simple hierarchical structure.
-    - Cites Nilsson and Mayer (2002); Potelle and Rouet, 2003; Neiderhauser, Reynolds, Salmen, and Skolmoski (2000); Shapiro (2005, 2008)
-- SB 338: Motivation is very important to learning outcomes.
-    - Cites Means, Jonassen, & Dwyer, 1997
-- SB 342: Learner place value into their goals, and can be grouped as attainment, intrinsic, or utility.
-- SB 342-343: The belief that you can accomplish your goal and are in control of it will greatly improve learning outcomes.
-    - Cites Robbins, Lauver, Le, Davis, Langley, & Carlstrom, 2004
-- SB 343-344: The type of learner interest in the goal will impact how the learner approaches their goal.
-    - Cites Eccles and Wigfield (2002); Hidi and Renninger (2006); Dickey (2005); Thiagarajan, 2006; Wacker & Silverman, 2003
-- SB 345: Highly emotional appeals tend to not motivate learners, or can distract them.
-    - Cites Clark & Mayer, 2008; Sadoski, Goetz, & Rodriguez, 2000; Schraw & Lehman, 2001
-- SB 348: Learner goals have a few dimensions: Challenge, Focus, Target, Achievement Orientation, & Drivers.
-- SB 350: Finding the right level of challenge for the learner's goal is critical to motivation.
-    - Cites Locke and Latham’s (2002); (Malone & Lepper, 1987)
-- SB 351-352: Focusing on mastery rather than performance leads to better learning strategies.
-    - Cites Schunk and Zimmerman (2006)
-- SB 352-353: Intrinsic goals lead to better commitment to the goal.
-    - Cites Greene & Azevedo, 2007; Vansteenkiste, Simons, Lens, Soenens, Matos, and Lacante (2004)
-- SB 360: To support self-confidence, provide tasks at the right challenge.
-- SB 360-361: To support self-confidence, match the learning architecture (e.g. directed, guided discovery) to the learner's background.
-    - Cites Kalyuga 2007
-- SB 362: To support self-confidence, include learning agents that describe their strategies.
-- SB 362: To support self-confidence, provide specific prerequisites.
-- SB 364-365: To support mastery-based goals, encourage learners to attribute success and failure to things within their control.
-
-
 
 
 
