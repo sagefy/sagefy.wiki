@@ -183,6 +183,14 @@ At first, there will only be video information with multiple choice questions wi
 - History
 - List Proposals
 - Discussions
+- - 
+- Create Component
+    - Five to eight minutes of information, 30-60 minutes of practice to bronze
+- Create/Edit Learning Objectives 
+    - Three to five learning objectives
+    - Allow subjectives
+    - Reordering
+
 
 ### View Proposal
 - Agree, Consent, Discuss, Dissent...
@@ -190,13 +198,5 @@ At first, there will only be video information with multiple choice questions wi
 ### Create Proposal
 
 ### Amend Proposal
-
-### Create Component
-- Five to eight minutes of information, 30-60 minutes of practice to bronze
-
-### Create Edit Learning Objectives 
-- Three to five learning objectives
-- Allow subjectives
-- Reordering
 
 ## Contributor Wireframes
