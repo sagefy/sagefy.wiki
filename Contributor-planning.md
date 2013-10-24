@@ -15,7 +15,6 @@ At first, there will only be video information with multiple choice questions wi
     - Agree, Consent, Discuss, Dissent...
 
 ## Contributor Models
-
 - _Versioning_
 - _Internationalization and Translation_
 - _Notifications_
@@ -171,17 +170,26 @@ At first, there will only be video information with multiple choice questions wi
 ## Contributor Screen Requirements
 
 ### Section Selector
+- Logo
+- Links to sections: Learn, Contribute...
+- Menu
+
 ### Contributor Home
+
 ### Contributor Search (Modules, Components, Information...)
+
 ### Object Overviews
-    - Children, Parents
-    - History
-    - List Proposals
-    - Discussions
+- Children, Parents
+- History
+- List Proposals
+- Discussions
+
 ### View Proposal
-    - Agree, Consent, Discuss, Dissent...
+- Agree, Consent, Discuss, Dissent...
+
 ### Create Proposal
-### Amend
+
+### Amend Proposal
 
 ### Create Component
 - Five to eight minutes of information, 30-60 minutes of practice to bronze
