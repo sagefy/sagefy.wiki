@@ -170,10 +170,23 @@ At first, there will only be video information with multiple choice questions wi
 
 ## Contributor Screen Requirements
 
-Create Component
+### Section Selector
+### Contributor Home
+### Contributor Search (Modules, Components, Information...)
+### Object Overviews
+    - Children, Parents
+    - History
+    - List Proposals
+    - Discussions
+### View Proposal
+    - Agree, Consent, Discuss, Dissent...
+### Create Proposal
+### Amend
+
+### Create Component
 - Five to eight minutes of information, 30-60 minutes of practice to bronze
 
-Create Edit Learning Objectives 
+### Create Edit Learning Objectives 
 - Three to five learning objectives
 - Allow subjectives
 - Reordering
