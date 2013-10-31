@@ -616,7 +616,11 @@ _File_
 
 **Question**: _When is a neutral point of view effective for learning?_
 
+- _Needs research_
+
 **Question**: _What situations require a non-neutral point of view?_
+
+- _Needs research_
 
 
 
@@ -1435,8 +1439,11 @@ _File_
 
 **Question**: _Will asking learners to contribute information and practice aid in their own learning?_
 
+- _Needs research_
+
 **Question**: _How effective is learning by teaching?_
 
+- _Needs research_
 
 
 
@@ -1626,17 +1633,22 @@ _File_
 
 ### Modules: Terminal assessment
 
+- SH 139: There are two major types of feedback: formative and summative. Formative feedback tries to support the learner in future practice, summative is the final assessment given.
+
 **Question**: _Is terminal assessment effective at evaluating learning outcomes?_
+
+- _Needs research_
 
 **Question**: _How does terminal assessment impact learner's desire to complete the module?_
 
+- SB 364: To support mastery-based goals, measure learners against the learning objectives rather than each other.
+- _Needs research_
+
 **Question**: _How does terminal assessment impact a student's long-term maintenance of memory?_
 
+- _Needs research_
 
-_File_
 
-- SB 364: To support mastery-based goals, measure learners against the learning objectives rather than each other.
-- SH 139: There are two major types of feedback: formative and summative. Formative feedback tries to support the learner in future practiec, summative is the final assessment given.
 
 
 
@@ -1737,11 +1749,19 @@ _File_
 
 **Question**: _Are decisions based on authority, majority-vote, or consensus most effective? What are the advantages and disadvantages of each?_
 
+- _Needs research_
+
 **Question**: _What consensus-based systems have proven effective in online systems?_
+
+- _Needs research_
 
 **Question**: _When is consensus not effective?_
 
+- _Needs research_
+
 **Question**: _How does consensus-based decision making impact information validity and accuracy?_
+
+- _Needs research_
 
 
 
@@ -1750,11 +1770,19 @@ _File_
 
 **Question**: _What methods can be used to determine learning outcomes of information?_
 
+- _Needs research_
+
 **Question**: _What methods can be used to determine learning outcomes of practice?_
+
+- _Needs research_
 
 **Question**: _What methods can be used to determine learning outcomes of projects?_
 
+- _Needs research_
+
 **Question**: _How do we know when a unit is effective or needs work?_
+
+- _Needs research_
 
 
 ## Games
