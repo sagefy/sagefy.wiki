@@ -47,7 +47,7 @@
         - i18n:
     - Script: 
         - BDD: [Cucumber.js](https://github.com/cucumber/cucumber-js)
-        - Unit: [CasperJS](http://casperjs.org/)/[Jasmine](http://pivotal.github.io/jasmine/)/[Mocha](http://visionmedia.github.io/mocha/)/[QUnit](http://qunitjs.com/) where needed
+        - Unit: [Mocha](http://visionmedia.github.io/mocha/)
         - Lint: ??? - See [JSHint](http://www.jshint.com/) & [Coffeescript Style Guide](https://github.com/polarmobile/coffeescript-style-guide)
         - Coverage: [Istanbul](https://github.com/gotwarlost/istanbul)
         - Mock:
