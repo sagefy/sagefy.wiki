@@ -13,51 +13,7 @@ _Adaptive, collaborative, and open learning platform._
 [Twitter]: http://twitter.com/descovrirorg
 [Google+]: https://plus.google.com/u/102422704401628739470/102422704401628739470
 
-
-## Table of Contents
-
 Currently in research and planning stage; all contents will change dramatically. Feel free to report issues and make suggestions in the issues tab!
-
-- **[[Overview]]** - 85%
-  - What descovrir is
-  - What descovrir is not
-  - Guiding principles
-  - Who will use it?
-- **[[Data structure]]** - 70%
-  - Components
-  - Integrations
-  - Modules
-- **[[User processes]]** - 50%
-  - Learner
-  - Contributor
-  - Mentor
-  - Moderator
-- **[[Survey of learning science research]]** - 20%
-  - Information
-  - Practice & Assessment
-  - Application & Projects
-  - Integration
-  - Expertise
-- **[[Machine learning application]]** - 1%
-  - Data structure
-  - Information
-  - Practice
-  - Application
-  - Integration
-  - Validity
-  - Module recommendation
-  - Discussion management
-- **[[Technology]]** - 60%
-  - Core (Model attributes and relationships)
-  - Learn UI
-  - Contribute UI
-  - Analyze UI
-  - Moderate UI
-  - Mentor UI
-- **[[Development Plan]]** - 10%
-  - Style guide
-  - Requirements and wireframes
-- **[[Reference]]** - 3%
 
 All contents are licensed under [AGPLv3](https://raw.github.com/heiskr/descovrir/master/license.txt).
 
