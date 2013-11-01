@@ -39,7 +39,7 @@
     - Python: 
         - BDD: [Behave](http://pythonhosted.org/behave/)
         - Unit: [unittest](http://docs.python.org/2/library/unittest.html) via [nose](https://nose.readthedocs.org/en/latest/)
-        - Lint: [pep8](http://www.python.org/dev/peps/pep-0008/) via [pep8.py](http://pep8.readthedocs.org/en/latest/intro.html) and [autopep8](https://github.com/hhatto/autopep8)
+        - Lint: [Flake8](https://pypi.python.org/pypi/flake8)
         - Coverage: [Coverage.py](http://nedbatchelder.com/code/coverage/)
         - Mock:
         - Performance:
