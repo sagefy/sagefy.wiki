@@ -1,5 +1,6 @@
 ## User Research and Experience
-- _100 Things Every Designer Needs to Know About People_ by Weinschenk
+- [100 Things Every Designer Needs to Know About People](http://www.amazon.com/dp/0321767535) by Weinschenk
+- [Good UI](http://goodui.org/)
 
 ## Learning Science
 - [Learning and Memory: From Brain to Behavior](http://www.amazon.com/Learning-Memory-From-Brain-Behavior/dp/0716786540) by Gluck, Mercado, Myers
@@ -30,6 +31,8 @@
 - [Hypertext Application Language](http://stateless.co/hal_specification.html)
 - [RAML](http://raml.org/index.html)
 - [Knewton Tech Blog](http://www.knewton.com/tech/blog/)
+- [Best Practices for Designing a Pragmatic RESTful API](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api) by Vinay Sahni
+- [Implementing a RESTful Web API with Python & Flask](http://blog.luisrei.com/articles/flaskrest.html) by Luis Rei
 
 ## Web UI development
 - [W3C CSS2 documentation](http://www.w3.org/TR/CSS2/cover.html#minitoc)
