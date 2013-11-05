@@ -63,7 +63,7 @@
     - Script frameworks - [Coffeescript](http://coffeescript.org/), [jQuery](http://jquery.com/), [Backbone.js](http://backbonejs.org/), [Require.js](http://requirejs.org/), [Modernizr](http://modernizr.com/)
     - Script utilities - [Select2](http://ivaynberg.github.io/select2/), [Moment](http://momentjs.com/), [Uglify](https://github.com/mishoo/UglifyJS), [Intro.js](http://usablica.github.io/intro.js/), [Selectize](http://brianreavis.github.io/selectize.js/), [Backgrid](http://backgridjs.com/)
     - Script data visualization - [D3.js](http://d3js.org/)
-    - Form validation plugin - [Parsely](http://parsleyjs.org/) or [jQuery Validation](http://jqueryvalidation.org/) or [h5validate](http://ericleads.com/h5validate/) or [happyjs](http://happyjs.com/) or [h5f](https://github.com/ryanseddon/H5F)
+    - Form validation plugin - [Parsely](http://parsleyjs.org/) or [jQuery Validation](http://jqueryvalidation.org/) or [h5validate](http://ericleads.com/h5validate/) or [happyjs](http://happyjs.com/) or [h5f](https://github.com/ryanseddon/H5F) or [backbone forms](https://github.com/powmedia/backbone-forms) or [backbone validation](https://github.com/thedersen/backbone.validation)
     - Script boilerplate - Custom built
     - Script documentation - [Docco](http://jashkenas.github.io/docco/)
     - Script templates - [Handlebars](http://handlebarsjs.com/)
