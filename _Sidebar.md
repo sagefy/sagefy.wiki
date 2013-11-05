@@ -3,7 +3,7 @@
 - [[Overview]]
 - [[Data structure]]
 - [[User processes]]
-- [[Survey of learning science research]]
+- [[Survey of Learning Research]]
 - [[Machine learning application]]
 - [[Technology]]
 - [[Development Plan]]
