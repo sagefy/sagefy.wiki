@@ -53,6 +53,7 @@
         - Mock:
         - Performance:
         - i18n:
+        - Error reporting:
     - Style:
         - Visual: [PhantomCSS](https://github.com/Huddle/PhantomCSS)
 - **Transactional email** - [Mandrill](http://mandrill.com/), then [Postfix](http://www.postfix.org/)
