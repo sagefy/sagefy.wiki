@@ -68,7 +68,7 @@
     - Script templates - [Handlebars](http://handlebarsjs.com/)
     - User content template system - [Markdown](http://daringfireball.net/projects/markdown/) 
         - Add extensions for Math, Footnotes, Tables, Code, Graphviz Dot, Media Embeds, and Definition Lists
-        - [EpicEditor](https://github.com/OscarGodson/EpicEditor) with [Marked](https://github.com/chjj/marked) and [MathJax](http://www.mathjax.org/)
+        - [EpicEditor](https://github.com/OscarGodson/EpicEditor) with [Marked](https://github.com/chjj/marked) and [MathJax](http://www.mathjax.org/) or [Ace](http://ace.c9.io/)
     - Compilation - [Grunt](http://gruntjs.com/) & [Bower](http://sindresorhus.com/bower-components/)
     - Search engine access - [Node seo server](https://npmjs.org/package/seoserver)
 - **Monitoring** - [Pingdom](https://www.pingdom.com/), [New Relic](http://newrelic.com/) (Free)
