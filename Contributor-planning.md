@@ -20,54 +20,26 @@ At first, there will only be video information with multiple choice questions wi
 - _Notifications_
 - _Flagging_
 - _Discussion_
-- _No prereq cycles_
-- _Split and merge_
-
-### Proposal
-- id
-- created
-- modified
-- object_id
-- object_type
-- subject (title, name)
-- body (description)
-- type (create, update, delete)
-- fields (changes, updates)
-- -
-- votes (agree, consent, discuss, disagree...)
-- amendments
-
-### Component
-- id
-- created
-- modified
-- name (title, topic, subject)
-- prerequisite_ids (array)
-
-### Integration
-- id
-- created
-- modified
-- name (title, topic, subject)
-- left_type
-- left_id
-- right_type
-- right_id
-- -
-- no learning objectives
 
 ### Module
 - id
 - created
 - modified
-- name (title, topic, subject)
-- body (description)
+- name (aka title, topic, subject)
+- body (aka description)
 - component_ids (array)
-- submodule_ids (array)
-- -
-- and/or logic?
-- learner reviews
-- duration est
+- module_ids (array)
+    - !! ensure no prereq cycles
+
+### Component (or Integration)
+- id
+- created
+- modified
+- name (aka title, topic, subject)
+- prerequisite_ids (array)
+    - !! ensure no prereq cycles
+- type (component, integration)
+    - !! ensure integration has no learning objectives
 
 ### Learning Objective
 - id
@@ -75,11 +47,9 @@ At first, there will only be video information with multiple choice questions wi
 - modified
 - parent_id
 - parent_type
-- body (copy, text)
+- body (aka copy, text)
+    - languages (en, es, jp)
 - ordinal (order)
-- -
-- Internationalization?
-- Subobjective?
 
 ### Information
 - id
@@ -87,8 +57,8 @@ At first, there will only be video information with multiple choice questions wi
 - modified
 - format
 - learning_objective_id
-- categories (worked example, application, motivational, compare and contrast...)
-- Internationalization?
+- categories (eg worked example, application, motivational, compare and contrast...)
+- language
 
 #### Information: Video Format
 - id
@@ -96,50 +66,31 @@ At first, there will only be video information with multiple choice questions wi
 - modified
 - duration
 - url
-- - 
-- Question interjection?
 
 ### Practice
 - id
 - created
 - modified
 - learning_objective_id
-- -
-- number of attempts allowed
+- language
 
-### Practice: Question
+### Practice: Question > Textual
 - id
+- practice_id
 - created
-- modified
-
-### Practice: Question: Textual
-- id
-- created
+- attempts_allowed
 - modified
 - question
 
-### Practice: Answer
+### Practice: Answer > Selection
 - id
-- created
-- modified
-
-### Practice: Answer: Multiple Choice
-- id
+- practice_id
 - created
 - modified
 - answers
-- correct_answer
-- radio v checkbox
-
-### Practice: Feedback
-- id
-- created
-- modified
-
-### Practice: Feedback: Multiple Choice: Textual
-- id
-- created
-- modified
+    - correct_answer
+    - feedback
+- single_or_multiple
 
 ### Practice Set
 - id
@@ -154,18 +105,54 @@ At first, there will only be video information with multiple choice questions wi
 - parent_type (component, integration, module)
 - parent_id
 - -
-- proposal (information formats), assess (practice formats), evaluate (practice formats), plan (practice formats), act (practice formats), evaluate (practice formats), review (practice formats), reflect (practice formats)
+- stages
 - rubrics
 - est duration
 - learner reviews
 - tech requirements
 
-### Discussion
+### Proposal
 - id
 - created
 - modified
-- Threads?
-- Related Object?
+- object_id
+- object_type
+- subject (title, name)
+- body (description)
+- type (create, update, delete, split, merge)
+- fields (changes, updates)
+- status (active, pending, accepted, declined, can't accept)
+
+### Proposal: Votes
+- id
+- created
+- modified
+- type (agree, consent, discuss, disagree...)
+
+### Proposal: Amendments
+- id
+- created
+- modified
+
+### Discussion > Message
+- id
+- created
+- modified
+- user_id
+- object_id
+- object_type
+- body (aka message, copy)
+- reply_to (id)
+- thread_id
+
+### Discussion > Thread
+- id
+- created
+- modified
+- object_id
+- object_type
+- name
+- body (aka description)
 
 ## Contributor Screen Requirements
 
