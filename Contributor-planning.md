@@ -47,29 +47,30 @@ At first, there will only be video information with multiple choice questions wi
 - created
 - modified
 - parent_id
-- parent_type
 - body (aka copy, text)
     - languages (en, es, jp)
 - ordinal (order)
 
 ### Information
 - id
+- component_id
 - created
 - modified
-- format
+- format_type
+- format_id
 - learning_objective_id
 - categories (eg worked example, application, motivational, compare and contrast...)
 - language
 
 #### Information: Video Format
 - id
-- created
-- modified
+- parent_id
 - duration
 - url
 
 ### Practice
 - id
+- component_id
 - created
 - modified
 - learning_objective_id
@@ -102,6 +103,7 @@ At first, there will only be video information with multiple choice questions wi
 - id
 - created
 - modified
+- component_id
 - practice_ids (array)
 
 ### Application
@@ -140,17 +142,6 @@ At first, there will only be video information with multiple choice questions wi
 - created
 - modified
 
-### Discussion > Message
-- id
-- created
-- modified
-- user_id
-- object_id
-- object_type
-- body (aka message, copy)
-- reply_to (id)
-- thread_id
-
 ### Discussion > Thread
 - id
 - created
@@ -159,6 +150,17 @@ At first, there will only be video information with multiple choice questions wi
 - object_type
 - name
 - body (aka description)
+
+### Discussion > Message
+- id
+- created
+- modified
+- user_id
+- object_id
+- object_type
+- body (aka message, copy)
+- reply_to (message_id)
+- thread_id
 
 ## Contributor Screen Requirements
 
