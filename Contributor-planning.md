@@ -73,6 +73,10 @@ At first, there will only be video information with multiple choice questions wi
 - modified
 - learning_objective_id
 - language
+- question_id
+- question_type
+- answer_id
+- answer_type
 
 ### Practice: Question > Textual
 - id
@@ -88,6 +92,7 @@ At first, there will only be video information with multiple choice questions wi
 - created
 - modified
 - answers
+    - formats
     - correct_answer
     - feedback
 - single_or_multiple
