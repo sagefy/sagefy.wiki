@@ -20,7 +20,7 @@
 - Add more formats for information and practice
     - [[Formats Planning]]
 - Add applications
-    - [[Application]]
+    - [[Application Planning]]
 - Build mentor API & UI (MVP)
     - [[Mentor Planning]]
 - Refine mentor API & UI
