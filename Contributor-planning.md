@@ -36,6 +36,7 @@ At first, there will only be video information with multiple choice questions wi
 - created
 - modified
 - name (aka title, topic, subject)
+- body (aka description)
 - prerequisite_ids (array)
     - !! ensure no prereq cycles
 - type (component, integration)
