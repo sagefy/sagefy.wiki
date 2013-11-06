@@ -99,26 +99,6 @@ At first, there will only be video information with multiple choice questions wi
     - feedback
 - single_or_multiple
 
-### Practice Set
-- id
-- created
-- modified
-- component_id
-- practice_ids (array)
-
-### Application
-- id
-- created
-- modified
-- parent_type (component, integration, module)
-- parent_id
-- -
-- stages
-- rubrics
-- est duration
-- learner reviews
-- tech requirements
-
 ### Proposal
 - id
 - created
