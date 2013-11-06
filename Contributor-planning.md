@@ -25,6 +25,7 @@ At first, there will only be video information with multiple choice questions wi
 - id
 - created
 - modified
+- version
 - name (aka title, topic, subject)
 - body (aka description)
 - component_ids (array)
@@ -35,6 +36,7 @@ At first, there will only be video information with multiple choice questions wi
 - id
 - created
 - modified
+- version
 - name (aka title, topic, subject)
 - body (aka description)
 - prerequisite_ids (array)
@@ -46,6 +48,7 @@ At first, there will only be video information with multiple choice questions wi
 - id
 - created
 - modified
+- version
 - component_id
 - body (aka copy, text)
     - languages (en, es, jp)
@@ -54,6 +57,7 @@ At first, there will only be video information with multiple choice questions wi
 ### Information
 - id
 - component_id
+- version
 - created
 - modified
 - format_type
@@ -71,6 +75,7 @@ At first, there will only be video information with multiple choice questions wi
 ### Practice
 - id
 - component_id
+- version
 - created
 - modified
 - learning_objective_id
@@ -105,22 +110,32 @@ At first, there will only be video information with multiple choice questions wi
 - modified
 - object_id
 - object_type
-- subject (title, name)
+- name (aka title, subject)
 - body (description)
 - type (create, update, delete, split, merge)
 - fields (changes, updates)
 - status (active, pending, accepted, declined, can't accept)
+- version (based on)
 
 ### Proposal: Votes
 - id
 - created
 - modified
+- user_id
+- object_id
+- object_id
 - type (agree, consent, discuss, disagree...)
 
 ### Proposal: Amendments
 - id
 - created
 - modified
+- proposal_id
+- status
+- name
+- body
+- type
+- fields
 
 ### Discussion > Thread
 - id
