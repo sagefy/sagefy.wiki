@@ -46,7 +46,7 @@ At first, there will only be video information with multiple choice questions wi
 - id
 - created
 - modified
-- parent_id
+- component_id
 - body (aka copy, text)
     - languages (en, es, jp)
 - ordinal (order)
