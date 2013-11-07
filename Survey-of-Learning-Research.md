@@ -1649,32 +1649,29 @@ _File_
 
 ## Community and Discussion
 
+**Question**: _Do learners learn more in a community or individually?_
+
+- SE 184-188: A formal tone does not indicate the seriousness of the subject. Learners are more effective when they feel they are in a conversation with a partner. Social presence engages deeper cognitive processes.
+    - Cites Beck, McKeown, Sandora, Kucan, & Worthy, 1996; Mayer, 2005d; Moreno and Mayer 2000b, Moreno and Mayer 2004; Mayer, Fennell, Farmer, & Campbell 2004; Kartel 2010
+- SE 293: Group learning is more suitable when there is no single correct answer.
+    - Cites Jonassen, Lee, Yang, and Laffey (2005); Uribe, Klein, and Sullivan (2003)
+- SH 166+: Social development is part of intellectual development. A positive self-identity is the goal of social development.
+    -  Cites Erikson, 1950; Marcia, 1966; (Cross, 1995), Kim, 1981; Hayes-Bautista, 1974; Kandel, 1986; Adams et al., 1997; Cass, 1979; Onken & Slaten, 2000
+- SH 156: "As educators we are primarily concerned with fostering intellectual and creative skills in our students, but we must recognize that students are not only intellectual but also social and emotional beings, and that these dimensions interact within the classroom climate to influence learning and performance."
+- SH 157: "A negative climate may impede learning and performance, but a positive climate can energize students’ learning"
+    - Cites Pascarella & Terenzini, 1991
+
 **Question**: _Does anonymity or self-identification more effective for learning?_
+
+- SH 182-183: Don't make learners feel anonymous; support the learning environment with involvement.
 
 **Question**: _How can we promote inclusive, productive discussion?_
 
-**Question**: _How do we reduce trolling and nonproductive negative discussion?_
-
-**Question**: _How do we effectively manage sensitive topics?_
-
-**Question**: _What be done in debate to produce learning?_
-
-**Question**: _Is synchronous or asynchronous communication more effective?_
-
-
-_File_
-
-
 - SH 178-180: Course content can impact the learning environment. If only the majority view is shown, or the majority view dominates, this can adversely impact outcomes.
     - Cites Marchesani and Adams (1992); Seymour and Hewitt (1997); Astin 1993
-- SE 184-188: A formal tone does not indicate the seriousness of the subject. Learners are more effective when they feel they are in a conversation with a partner. Social presence engages deeper cognitive processes.
-    - Cites Beck, McKeown, Sandora, Kucan, & Worthy, 1996; Mayer, 2005d; Moreno and Mayer 2000b, Moreno and Mayer 2004; Mayer, Fennell, Farmer, & Campbell 2004; Kartel 2010
 - SH 174-176: Stereotypes can be very damaging to the learning environment.
     - Cites Steele & Aronson, 1995; Gonzales, Blanton, & Williams, 2002; Shih et al., 1999; Inzlicht & Ben-Zeev, 2000; Levy, 1996; Croizet & Claire, 1998; Major et al., 1998
-- SE 293: Group learning is more suitable when there is no single correct answer.
-    - Cites Jonassen, Lee, Yang, and Laffey (2005); Uribe, Klein, and Sullivan (2003)
 - SH 184: Establish feedback channels on the social learning environment.
-- SH 250: Discussion ground rules > Read Brookfield & Preskill (2005)
 - SH 171-174: There is a continuum between supportive and marginalizing learning environments.
     - Cites DeSurra and Church (1994), focused on LGBT learners
     - a) Explicitly marginalizing > hostile and unwelcoming
@@ -1682,8 +1679,6 @@ _File_
     - c) Implicitly centralizing > unplanned messages that validate minority-based perspectives
     - d) Explicitly centralizing > minority-based perspectives are integrated
     - Also cites (other groups) Hall, 1982; Hall & Sandler, 1984; and Sandler & Hall, 1986; Hall, 1982; Watson et al., 2002, and Hurtado et al., 1999); Pascarella and others (1997); Whitt and others (1999)
-- SH 166+: Social development is part of intellectual development. A positive self-identity is the goal of social development.
-    -  Cites Erikson, 1950; Marcia, 1966; (Cross, 1995), Kim, 1981; Hayes-Bautista, 1974; Kandel, 1986; Adams et al., 1997; Cass, 1979; Onken & Slaten, 2000
 - SH 167-170: The Hardiman and Jackson model of social development breaks up people into two groups; dominant and minority learners. Their development mirrors
     - Cites Hardiman and Jackson 1992
     - a) Early childhood: Naive, unconcerned with social groupings
@@ -1692,21 +1687,30 @@ _File_
     - d) Immersion, withdrawing to ones own grouping
         - Cites Fries-Britt (2000); Beverly Daniel Tatum (1997); Helms (1993); D’Augelli (1994); Rankin (2003)
     - e) Redefinition and Internalization, moving beyond majority/minority categories
+
+**Question**: _How do we reduce trolling and nonproductive negative discussion?_
+
+- SH 184: Establish feedback channels on the social learning environment.
 - SH 176-177: Tone can also impact the learning environment, even as early as the syllabus. Punitive, scolding, sarcasm, denigration, and ridicule will damage learning outcomes.
     - Cites Ishiyama and Hartlaub (2002); Rubin (1985); Seymour and Hewitt (1997); Boice (1998)
 - SE 190: Polite wording improves learning, such as asking to continue instead of demanding it.
     - Cites Brown and Levinson 1987; Mayer, Johnson, Shaw, and Sandhu 2006;  Wang, Johnson, Mayer, Rizzo, Shaw, and Collins 2008; McLaren, DeLeeuw, and Mayer 2011
-- SH 156: "As educators we are primarily concerned with fostering intellectual and creative skills in our students, but we must recognize that students are not only intellectual but also social and emotional beings, and that these dimensions interact within the classroom climate to influence learning and performance."
-- SH 157: "A negative climate may impede learning and performance, but a positive climate can energize students’ learning"
-    - Cites Pascarella & Terenzini, 1991
-- SH 182: Don't ask minorities to be spokespeople of their group. Focus on the individual
-- SH 182-183: Don't make learners feel anonymous; support the learning environment with involvement.
 - SH 183-184: To create a supportive social learning environment, establish ground rules for discussion.
+
+**Question**: _How do we effectively manage sensitive topics?_
+
+- SH 184: Establish feedback channels on the social learning environment.
+- SH 182: Don't ask minorities to be spokespeople of their group. Focus on the individual
+- SH 183-184: To create a supportive social learning environment, establish ground rules for discussion.
+
+**Question**: _What be done in debate to produce learning?_
+
+- SH 250: Discussion ground rules > Read Brookfield & Preskill (2005)
 - SH 185-186: Address tensions early by turning discord into a learning opportunity. Encourage active listening.
 
+**Question**: _Is synchronous or asynchronous communication more effective?_
 
-
-
+- _Needs research_
 
 
 ### Community and Discussion: Mentoring
