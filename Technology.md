@@ -84,7 +84,7 @@
     - [Surveying](http://surveymonkey.com)
     - Web Analytics - Google Analytics
     - Wireframes & diagrams
-- _hold_ Analytics Databases (Mongo? PostgreSQL? Hadoop? Neo4J? Riak?)
+- _hold_ Analytics Databases (Mongo? PostgreSQL? Hadoop? Neo4J? Riak? http://influxdb.org/?)
 
 ## Sections
 
