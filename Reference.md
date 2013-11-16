@@ -62,7 +62,6 @@
 - Desire2Learn
 - TalentLMS
 - CanvasLMS
-- Articulate
+- Articulate Storyline
 - Captivate
-- Storyline
 - [TopXY](http://interactyx.com/)
