@@ -40,3 +40,29 @@
 
 ## Marketing
 - [Online Marketing Tips for Nonprofits - Moz](http://moz.com/blog/online-marketing-tips-for-nonprofits)
+
+## Learning platforms
+- Wikipedia
+- Khan Academy
+- EdX
+- Coursera
+- Udacity
+- Knewton
+- [ScootPad](https://scootpad.com/)
+- Duolingo
+- Cerego
+- Memrise
+- Quizlet
+- Quora
+- Udemy
+- SnapWiz
+- SmartSparrow
+- Membean
+- Lingualia
+- Desire2Learn
+- TalentLMS
+- CanvasLMS
+- Articulate
+- Captivate
+- Storyline
+- [TopXY](http://interactyx.com/)
