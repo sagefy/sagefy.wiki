@@ -15,6 +15,7 @@ This document serves as a list of major use cases for Sagefy's functionality. It
 - [x] As a user in order to navigate Sagefy I want to use the menu.
 - [x] As a user to perform relevant actions I want the menu to show items relevant to being logged out.
 - [x] As a user to perform relevant actions I want the menu to show items relevant to being logged in.
+- [ ] As a user to protect my privacy I want to delete my account.
 
 ### 2) Discussion
 
