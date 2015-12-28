@@ -8,6 +8,7 @@ _An open-content adaptive learning platform._
 - [Contributing](https://github.com/heiskr/sagefy/blob/master/CONTRIBUTING.md)
 - [[Planning]]
 - [[Reference]]
+- [[Web API]]
 
 ---
 
