@@ -1,0 +1,1 @@
+© Copyright Sagefy 2015. All contents are licensed under [Apache-2.0](http://www.apache.org/licenses/LICENSE-2.0">[)
