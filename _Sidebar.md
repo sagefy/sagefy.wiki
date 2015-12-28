@@ -13,5 +13,3 @@ _An open-content adaptive learning platform._
 
 [Github](https://github.com/heiskr/sagefy)
 [Twitter](https://twitter.com/sagefyorg)
-
-© Copyright Sagefy 2015. All contents are licensed under [Apache-2.0](http://www.apache.org/licenses/LICENSE-2.0">[)
