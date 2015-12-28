@@ -42,13 +42,13 @@ This document serves as a list of major use cases for Sagefy's functionality. It
 - [x] As a contributor to get context I want to view an entity's change history.
 - [ ] As a contributor to improve Sagefy I want to propose a new entity.
 - [ ] As a contributor to improve Sagefy I want to propose changes to an existing entity.
-- [ ] As a contributor to help improve Sagefy I want to vote a on proposal.
+- [x] As a contributor to help improve Sagefy I want to vote a on proposal.
 - [ ] As a contributor to improve Sagefy I want to flag an entity for removal.
 
 ### 4) Learn
 
-- [ ] As a learner to perform relevant actions I want the menu to show items relevant to my selected set.
-- [ ] As a learner to perform relevant actions I want the menu to show items relevant to my current unit and card.
+- [x] As a learner to perform relevant actions I want the menu to show items relevant to my selected set.
+- [x] As a learner to perform relevant actions I want the menu to show items relevant to my current unit and card.
 - [x] As a learner to manage my sets (courses) I want to view the list of my sets.
 - [x] As a learner to find new sets I want to search through sets.
 - [x] As a learner to start new courses I want to add a set to my sets.
