@@ -1,6 +1,11 @@
-This document covers a rough list in the order of which things will be built. It updates frequently.
-
 - [[Planning: User Accounts]]
+    - [[Planning: Menu Items]]
 - [[Planning: Contributors MVP]]
+    - [[Planning: Contributor Ratings]]
+    - [[Planning: Markdown Features]]
 - [[Planning: Learners MVP]]
+    - [[Planning: Machine Learning Requirements]]
+    - [[Planning: Sequencer]]
+    - [[Planning: Sequencer Background]]
+    - [[Planning: Sequencer Guess Slip]]
 - [[Planning: First Use Case]]
