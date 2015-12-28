@@ -1,5 +1,3 @@
-![Sagefy Logo](https://raw.githubusercontent.com/heiskr/sagefy/master/client/app/images/astrolabe.svg)
-
 ### Sagefy
 _An open-content adaptive learning platform._
 
