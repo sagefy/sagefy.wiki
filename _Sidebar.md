@@ -9,8 +9,3 @@ _An open-content adaptive learning platform._
 - [[Planning]]
 - [[Reference]]
 - [[Web API]]
-
----
-
-[Github](https://github.com/heiskr/sagefy)
-[Twitter](https://twitter.com/sagefyorg)
