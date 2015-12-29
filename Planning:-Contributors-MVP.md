@@ -178,9 +178,9 @@ Contributor Screen Requirements & Wireframes
     - **Create/Edit Set**
         - (Set, )Name, Language, Body, Tags, Members
 - **Flag**
-    - Reason
+    - Reason 'offensive', 'irrelevant', 'incorrect', 'unpublished', 'duplicate', 'inaccessible'
 - **Vote**
-    - Response (Yes, No, Discuss)
+    - Response (Yes, No)
 
 ### Search View
 
