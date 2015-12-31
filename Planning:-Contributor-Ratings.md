@@ -13,7 +13,7 @@ To accept a proposal, the proposal requires `log2(number_of_learners)` in "yes" 
 
 To block a proposal, the proposal requires `log100(number_of_learners)` in "no" vote power.
 
-To unblock a proposal, the amount must be reduced below this amount.
+To unblock a proposal, the amount must be reduced below this amount. Otherwise, the proposer can decline their proposal.
 
 ### Example
 
