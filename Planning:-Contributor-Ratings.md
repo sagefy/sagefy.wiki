@@ -1,57 +1,41 @@
+The decision for a proposal to become the accepted version is a calculation of a few factors: the reputation of the proposer and voters and the usage of the entity.
 
-<script
-src="//cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
-</script>
-
-Contributor Rating
+Entity Calculation
 ------------------
 
-We consider contributor rating based on **proposals** and **votes**.
+"Yes" vote power is calculated as the sum of the proposer and the "yes" voters' vote power.
 
-- ` 0`: I create a proposal
-- `-1`: I create a proposal, and it's blocked
-- ` 0`: I create a proposal, and I decline it
-- `+1`: I create a proposal, and it's accepted
-- ` 0`: I vote for a proposal
-- `-1`: I vote for a proposal, and it's blocked
-- ` 0`: I vote for a proposal, but it's declined
-- `+1`: I vote for a proposal, and it's accepted
-- ` 0`: I vote against a proposal, and it's blocked
-- `+1`: I vote against a proposal, and it's declined by its creator
+"No" vote power is calculated as the sum of the "no" voters' vote power.
 
-Note that these are _per status_, not per action. For example, I create a proposal, it's blocked, then I decline it, the result is the 0, not -1.
+To accept a proposal, the proposal requires `log2(number_of_learners)` in "yes" vote power. 
 
-Proposals V1
-------------
+To block a proposal, the proposal requires `log100(number_of_learners)` in "no" vote power.
 
-A proposal requires two "yes" votes after the initial proposal to be accepted.
+To unblock a proposal, the amount must be reduced below this amount.
 
-A single "no" vote will change the status of the proposal to blocked. One of two things unblock the proposal: the "no" votes changes their vote to "discuss" or "yes", or the original proposer declines their proposal.
+### Example
 
-![State diagram](https://docs.google.com/drawings/d/1YEmyN7elZebEoPOquy31CTZTP1wnTUjgqMGP4ywpeqM/pub?w=641&h=394)
+- Number of Learners, To Accept, To Block
+- 1, 0, 0
+- 10, 3.32, 0.5
+- 100, 6.64, 1
+- 1000, 9.97, 1.5
+- 10000, 13.28, 2
+- 100000, 16.61, 2.5
 
-Proposal V2: Friction
----------------------
+Contributor Calculation
+-----------------------
 
-All proposals require at least two yes votes in addition to the original proposal.
+Each proposal and vote for a proposal in accepted state counts as +1 point. The vote power is calculated as `1 - e ^ (-points / 40)`.
 
-The following criteria could be considered:
+### Example
 
-- The number of contributors voting "yes": $$c$$
-- The sum of contributor scores: $$s$$
-- The number of learners impacted: $$l$$
-- The quality of the entity: $$q$$
-
-The number of contributors should grow linearly, while other factors should consider some form of exponential.
-
-A simple formulation may be:
-
-$$s=2^c$$
-
-$$l=3^c$$
-
-$$log_{2}s=log_{3}l$$
-
-$$s=2^{log_{3}l}$$
-
-$$l=3^{log_{2}s}$$
+- Points: Power
+- 0: 0
+- 5: 0.12
+- 10: 0.22
+- 20: 0.39
+- 50: 0.71
+- 100: 0.91
+- 150: 0.97
+- 200: 0.99
