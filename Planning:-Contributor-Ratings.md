@@ -1,5 +1,7 @@
 The decision for a proposal to become the accepted version is a calculation of a few factors: the reputation of the proposer and voters and the usage of the entity.
 
+![State diagram](https://docs.google.com/drawings/d/1YEmyN7elZebEoPOquy31CTZTP1wnTUjgqMGP4ywpeqM/pub?w=641&h=394)
+
 Entity Calculation
 ------------------
 
