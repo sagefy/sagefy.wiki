@@ -3,13 +3,14 @@ Requirements
 ------------
 
 - All entities must have a name.
+- All entities are language specific.
 
 ### Cards
 
-- Cards are language specific.
 - A card must belong to a single unit.
 - A card must belong to a single unit of the same language.
 - A card can have requires (prerequisites). Requires cannot form a cycle.
+- Each card kind has its own set of requirements.
 
 ### Unit
 
@@ -20,6 +21,8 @@ Requirements
 
 ### Set
 
+- A set must have a written goal.
+- A set's goal can be anywhere from narrow to broad.
 - A set must contain at least one unit or set.
 - Sets may only contain units and sets of the same language.
 - Sets, unlike cards and units, cannot have requires.
