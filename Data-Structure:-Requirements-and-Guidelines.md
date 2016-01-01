@@ -26,7 +26,7 @@ Requirements
 - A set's goal can be anywhere from narrow to broad.
 - A set must contain at least one unit or set.
 - Sets may only contain units and sets of the same language.
-- Sets, unlike cards and units, cannot have requires.
+- Sets, unlike cards and units, cannot have requires. Instead, sets have members. Membership cannot form a cycle.
 
 Guidelines
 ----------
