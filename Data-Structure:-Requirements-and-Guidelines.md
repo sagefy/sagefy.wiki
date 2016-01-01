@@ -5,7 +5,7 @@ Requirements
 - All entities must have a name.
 - All entities are language specific.
 
-### Cards
+### Card
 
 - A card must belong to a single unit.
 - A card must belong to a single unit of the same language.
@@ -30,7 +30,7 @@ Requirements
 Guidelines
 ----------
 
-### Cards
+### Card
 
 - Cards should be shorter than 3 minutes, but may vary in length.
 - Based on kind, cards can vary greatly in the fields they contain.
@@ -39,4 +39,7 @@ Guidelines
 
 - A unit may also represent an **integration** of other units.
 - Some unit tags may include [Bloom's Taxonomy](https://en.wikipedia.org/wiki/Bloom's_taxonomy).
+
+### Set
+
 - Most sets should be described as either a collection of units or a collection of sets.
