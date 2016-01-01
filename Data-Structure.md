@@ -4,7 +4,7 @@ This document covers the overall architecture of Sagefy's data structure. This d
 
 There are three types of entities in Sagefy: cards, units, and sets.
 
-**Card**. A card is a single learning activity. Examples include a short video, a multiple choice question, or a single math problem. For more card kinds, see [[Data Structure: Card Kinds]]. Cards are the smallest entity in the Sagefy data structure system. A card always belongs to a single unit.
+**Card**. A card is a single learning activity. Examples include a short video, a multiple choice question, or a single math problem. Cards are the smallest entity in the Sagefy data structure system. A card always belongs to a single unit.
 
 **Unit**. A unit is a single learning goal. A unit is similar to an hour long daily lesson, though probably smaller in scope. An example would be, "describe the differences between mean, median, and mode." A unit is the medium size entity in the Sagefy data structure system. A single unit has many cards. A unit belongs to many sets.
 
