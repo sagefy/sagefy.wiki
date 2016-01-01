@@ -8,4 +8,4 @@ This document covers the overall architecture of Sagefy's data structure. This d
 
 **Set**. A set is a collection of units and other sets. Sets are like classes or courses, and vary greatly in scale. Examples could be, "learn central tendency", "descriptive statistics", or "introduction to statistics". A set is the large size in the Sagefy system. A set contains many units and other sets.
 
-[[Data Structure: Requirements and Guidelines]]
+Also see [[Data Structure: Requirements and Guidelines]].
