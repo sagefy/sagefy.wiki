@@ -8,7 +8,7 @@ Sagefy is _open-content_. Anyone can contribute. A _consensus decision-making pr
 
 Sagefy is open-source. The content and the code are freely available.
 
-All contents in this project are licensed under [Apache-2.0](http://www.apache.org/licenses/LICENSE-2.0).
+All contents in this project are licensed under [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0).
 
     Sagefy, open-content adaptive learning platform.
     Copyright 2015 Kevin Heis and [contributors](https://github.com/heiskr/sagefy/graphs/contributors)
