@@ -4,34 +4,34 @@
 - [ ] Log into your account
 - [ ] Change your password
 - [ ] Change your user name
-- ---
+- -
 - [ ] Find the set on "Basic Math"
 - [ ] Find the unit on addition
 - [ ] View the change history of the unit
 - [ ] Find the video card on addition
-- ---
+- -
 - [ ] Find and view the user "Doris"
 - [ ] Find the topic under "Basic Math" set
 - [ ] Follow the topic
 - [ ] Write a post in the "Basic Math" topic
 - [ ] Update the content of the post
 - [ ] Write a reply to an existing post
-- ---
+- -
 - [ ] Find the plus unit
 - [ ] Vote on an existing proposal for the plus unit
-- ---
+- -
 - [ ] Start a new topic called "Rename Basic Math"
 - [ ] Change the name of the topic
 - [ ] Create a proposal to change the unit name
-- ---
+- -
 - [ ] Start a new topic
 - [ ] Create a proposal to create a new unit "Modulus"
-- ---
+- -
 - [ ] Read my notices
 - [ ] Mark a notice as read
 - [ ] Go to "manage what I follow"
 - [ ] Unfollow the "Basic Math" topic
-- ---
+- -
 - [ ] Find the empty list of "my sets"
 - [ ] Find the "Basic Math" set
 - [ ] Add the set to "My Sets"
@@ -39,7 +39,7 @@
 - [ ] Engage "Basic Math"
 - [ ] View the set tree
 - [ ] Play with some cards
-- ---
+- -
 - [ ] Log out
 - [ ] Log in as user doris / example1
 - [ ] Engage "Basic Math"
