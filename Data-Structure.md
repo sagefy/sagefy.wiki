@@ -11,3 +11,5 @@ There are three types of entities in Sagefy: cards, units, and sets.
 **Set**. A set is a collection of units and other sets. Sets are like classes or courses, anything from like a short workshop to an entire degree program. Examples could be, "measures of central tendency", "descriptive statistics", or "first statistics course". A set is the large size in the Sagefy system. A set contains many units and other sets.
 
 Also see [[Data Structure: Requirements and Guidelines]].
+
+Also see [YouTube Video](https://www.youtube.com/watch?v=LKUMexJXGDQ).
