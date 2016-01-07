@@ -39,9 +39,3 @@
 - [ ] Engage "Basic Math"
 - [ ] View the set tree
 - [ ] Play with some cards
-- -
-- [ ] Log out
-- [ ] Log in as user doris / example1
-- [ ] Engage "Basic Math"
-- [ ] Choose a unit
-- [ ] Play with some cards
