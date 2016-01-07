@@ -58,5 +58,5 @@ This document serves as a list of major use cases for Sagefy's functionality. It
 - [x] As a learner to learn I want to use a (non-assessment) card.
 - [x] As a learner to learn I want to use an assessment type card.
 - [ ] As a learner to stay motivated I want to remember which unit I'm currently working on.
-- [ ] As a learner to stay motivated I want to see my progress in the unit as I work on cards.
+- [x] As a learner to stay motivated I want to see my progress in the unit as I work on cards.
 - [ ] As a learner to review my past I would like to see my previous responses for a given unit.
