@@ -12,4 +12,4 @@ There are three types of entities in Sagefy: cards, units, and sets.
 
 Also see [[Data Structure: Requirements and Guidelines]].
 
-Also see [YouTube Video](https://www.youtube.com/watch?v=LKUMexJXGDQ).
+Also see [YouTube Video](https://www.youtube.com/watch?v=HVwfwTOdnOE).
