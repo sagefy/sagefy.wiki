@@ -5,7 +5,7 @@ src="//cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
 
 This document covers the terms, parameters, flow, and formula for the primary learning engine of Sagefy.
 
-Also see [Sequencer Background](/f_planning/sequencer_background).
+Also see [[Planning: Sequencer Background]] and [[Planning: Sequencer Guess Slip]].
 
 Terms
 -----
