@@ -10,5 +10,6 @@ _An open-content adaptive learning platform._
 - [[Technology Stack]]
 - [Contributing](https://github.com/heiskr/sagefy/blob/master/CONTRIBUTING.md)
 - [[Planning]]
+- [[How to Build a Course in Sagefy]]
 - [[Reference]]
 - [[Web API]]
