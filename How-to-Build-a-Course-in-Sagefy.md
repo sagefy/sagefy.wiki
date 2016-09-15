@@ -54,6 +54,38 @@ So I would start here.
 5. Create a goal for each unit.
 6. For each unit, write down what units are required to happen *before* that unit.
 
+Here's a sample from my own planning document:
+
+
+    Set - Foundation
+
+    A small taste of the basics of electronic music. These units serve as the basis for topics on creating and changing sound.
+
+    https://sagefy.org/sets/CgDRJPfzJuTR916HdmosA3A8
+
+    -------
+
+    ### 01 Electronic Music
+    https://sagefy.org/units/bH8bQhEm0s1bnFiyrbIUochk
+
+    Define electronic music and the subjects electronic music covers
+
+    - Requires: None
+
+    ### 02 Sound Parameters
+    https://sagefy.org/units/iMrZb5NbqVTiTBP8QD8lr6SJ
+
+    Describe the basic parameters of sound: amplitude, frequency, duration, phase, and timbre.
+
+    - Requires: 01 Electronic Music
+
+    ### 03 Human Hearing
+    https://sagefy.org/units/PNmRDSiLwO9lFnCAKl5fUS2L
+
+    Describe common properties of human hearing, as hearing pertains to electronic music. (Frequency, Amplitude, Spatialization, Hidden Fundamental...)
+
+    - Requires: 02 Sound Parameters
+
 ------
 
 I'll keep working on this document over the coming days, and I'll include the following:
