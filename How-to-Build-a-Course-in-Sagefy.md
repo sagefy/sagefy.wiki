@@ -47,7 +47,7 @@ Some of the units require knowledge from other units. For example, the "Sound Pa
 
 So I would start here.
 
-1. Break down your course into a list of small topics.
+1. Break down your course into a list of small topics. It should be broken down so each topic would be about 3-5 minutes of video.
 2. Group those topics as you'd like.
 3. Figure out what sets you'd like to make based on those groupings. You can making groupings as deep or as shallow as you'd like. Maybe for your content, it makes sense to only have one overall set. Maybe it makes sense to have one parent set and 5 child sets. Or maybe 1 grandparent, 3 parents, and 10 children. Whatever makes sense for your content. 
 4. Write a description for each set, and indicate which set belongs to which set.
