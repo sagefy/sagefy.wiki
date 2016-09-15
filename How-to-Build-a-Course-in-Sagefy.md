@@ -37,11 +37,11 @@ For each unit, I've created a single video and several multiple choice questions
 
 Each set will require a description of the set, and each unit will require a specific learning goal. The "Foundation"'s set description is:
 
-  A small taste of the basics of electronic music. These units serve as the basis for topics on creating and changing sound.
+    A small taste of the basics of electronic music. These units serve as the basis for topics on creating and changing sound.
 
 And then each unit has a specific learning goal. For example the goal for the "Sound Parameters" unit is:
 
-  Describe the basic parameters of sound: amplitude, frequency, pitch, phase, and timbre.
+    Describe the basic parameters of sound: amplitude, frequency, pitch, phase, and timbre.
 
 Some of the units require knowledge from other units. For example, the "Sound Parameters" requires the "What is Electronic Music?" unit.
 
