@@ -88,11 +88,30 @@ Here's a sample from my own planning document:
 
 ------
 
-I'll keep working on this document over the coming days, and I'll include the following:
+2. Proposing your first unit
 
-- Making a proposal and getting it approved
+So to start you'll have to propose creating a unit for your course. The way to do this current is to go to the 'mother unit':
+https://sagefy.org/units/1rk0jS5EGEavSG4NBxRvPkZf
+
+![The mother unit - Sagefy](http://i.imgur.com/Sr584d0.png)
+
+From here, click "Create a New Topic". Change the post kind to "proposal". Change the entity kind to "unit". Fill out the rest of the form, including the name of your course in the topic and proposal name. Make sure to include the unit goal. For now you can skip the 'unit requires'.
+
+![Create a proposal](http://i.imgur.com/bH36ZLT.png)
+
+Your unit will not be 'live' as soon as you click "Create Topic", but it will create the topic. You will need two approvals for the unit to be approved. For now, email <support@sagefy.org> and I will happily grant you two approvals.
+
+------
+
+Afterwards, continue to make each of your sets. For the unit requires field, you will find the ID of the other units on the unit page.
+
+![The unit page](http://i.imgur.com/SVDxt6s.png)
+
+----------
+
+I'll continue to work on this document in the coming days, and will include:
+
 - Creating sets
 - Creating subsets
-- Creating units
 - Creating cards
 - Verifying your work
