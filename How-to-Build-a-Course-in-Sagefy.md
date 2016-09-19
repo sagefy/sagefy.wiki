@@ -103,7 +103,7 @@ Your unit will not be 'live' as soon as you click "Create Topic", but it will cr
 
 ------
 
-Afterwards, continue to make each of your sets. For the unit requires field, you will find the ID of the other units on the unit page.
+Afterwards, continue to make each of your units. For the unit requires field, you will find the ID of the other units on the unit page.
 
 ![The unit page](http://i.imgur.com/SVDxt6s.png)
 
