@@ -8,6 +8,15 @@ For this page, I'm going to talk about the "Introduction to Electronic Music" co
 
 ### 1. Planning your units and sets
 
+For this part, you'll need to break down your course into units. Here's the process I followed:
+
+1. Break down your course into a list of small topics. It should be broken down so each topic would be about 3-5 minutes of video.
+2. Group those topics as you'd like.
+3. Figure out what sets you'd like to make based on those groupings. You can make groupings as deep or as shallow as you'd like. Maybe for your content, it makes sense to only have one overall set. Maybe it makes sense to have one parent set and 5 child sets. Or maybe 1 grandparent, 3 parents, and 10 children. Whatever makes sense for your content. 
+4. Write a description for each set, and indicate which set belongs to which set.
+5. Create a goal for each unit.
+6. For each unit, write down what units are required to happen *before* that unit.
+
 So the first thing I did when I wanted to create my "Introduction to Electronic Music" course was I listed out the topics I wanted to cover. So for this course, my list is:
 
 1. Introduction to Electronic Music [Set]
@@ -44,15 +53,6 @@ And then each unit has a specific learning goal. For example the goal for the "S
     Describe the basic parameters of sound: amplitude, frequency, pitch, phase, and timbre.
 
 Some of the units require knowledge from other units. For example, the "Sound Parameters" requires the "What is Electronic Music?" unit.
-
-So I would start here.
-
-1. Break down your course into a list of small topics. It should be broken down so each topic would be about 3-5 minutes of video.
-2. Group those topics as you'd like.
-3. Figure out what sets you'd like to make based on those groupings. You can make groupings as deep or as shallow as you'd like. Maybe for your content, it makes sense to only have one overall set. Maybe it makes sense to have one parent set and 5 child sets. Or maybe 1 grandparent, 3 parents, and 10 children. Whatever makes sense for your content. 
-4. Write a description for each set, and indicate which set belongs to which set.
-5. Create a goal for each unit.
-6. For each unit, write down what units are required to happen *before* that unit.
 
 Here's a sample from my own planning document:
 
