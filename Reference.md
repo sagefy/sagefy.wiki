@@ -72,6 +72,8 @@ Server Development
     - [Page](http://www.mediawiki.org/wiki/Manual:Page_table)
     - [Text](http://www.mediawiki.org/wiki/Manual:Text_table)
 - [Writing RESTful Web Services With Flask](https://speakerdeck.com/miguelgrinberg/writing-restful-web-services-with-flask-pycon-2014) – PyCon 2014 by Miguel Grinberg
+- [The Security Checklist](https://github.com/FallibleInc/security-guide-for-developers/blob/master/security-checklist.md)
+- [Internet Scale Services Checklist](https://gist.github.com/acolyer/95ef23802803cb8b4eb5)
 
 Web Client development
 ------------------
